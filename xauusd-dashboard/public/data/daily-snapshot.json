@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-27T23:50:41.671Z",
+  "generatedAt": "2026-11-30T17:51:08.141Z",
   "yields": {
     "US10Y": 4.85,
     "US2Y": 4.61,
@@ -22,8 +22,8 @@
     "probHike": 100
   },
   "marketVolatility": {
-    "GVZ": 35.84,
-    "VIX": 26.8
+    "GVZ": 31.78,
+    "VIX": 23.81
   },
   "positioning": {
     "cotNetLong": 157208,
@@ -34,26 +34,26 @@
     "openInterestChange": 22541
   },
   "etfFlows": {
-    "gldTonnes": 1114.9,
-    "gldWoWChange": -5,
-    "trend3W": "OUTFLOW"
+    "gldTonnes": 1120.2,
+    "gldWoWChange": 5.3,
+    "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3654.62,
-    "XAGUSD": 43.743,
-    "EURUSD": 1.09325,
-    "USDJPY": 159.5765,
-    "USDCHF": 0.83626,
-    "USDCNH": 6.65505,
-    "GBPUSD": 1.30951,
-    "USDCAD": 1.42494,
-    "USDSEK": 10.26528,
-    "US500": 7295.9,
-    "GER40": 25497.8,
-    "UK100": 10728.25,
-    "ADR_14day": 110.7,
-    "ADR_usedToday": 127.7,
-    "goldSilverRatio": 83.5
+    "XAUUSD": 3637.34,
+    "XAGUSD": 43.183,
+    "EURUSD": 1.08702,
+    "USDJPY": 159.7085,
+    "USDCHF": 0.84253,
+    "USDCNH": 6.65288,
+    "GBPUSD": 1.30261,
+    "USDCAD": 1.42758,
+    "USDSEK": 10.31018,
+    "US500": 7352,
+    "GER40": 25474.15,
+    "UK100": 10737.05,
+    "ADR_14day": 114.2,
+    "ADR_usedToday": 96.2,
+    "goldSilverRatio": 84.2
   },
   "dollarLiquidity": {
     "stlfsi": -0.0697,
@@ -64,25 +64,6 @@
     "gprDate": "2026-10"
   },
   "economicCalendar": [],
-  "newsItems": [
-    {
-      "headline": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "source": "CNBC",
-      "publishedAt": "2026-11-27T11:00:01.000Z",
-      "hoursAgo": 12.8
-    },
-    {
-      "headline": "Gold pares gains as Fed-hike risks linger, eyes first weekly rise in three weeks - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-11-27T03:28:00.000Z",
-      "hoursAgo": 20.4
-    },
-    {
-      "headline": "Australia sanctions alleged Iranian agents suspected of directing antisemitic attacks - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-11-27T03:17:00.000Z",
-      "hoursAgo": 20.6
-    }
-  ],
+  "newsItems": [],
   "briefing": null
 }
