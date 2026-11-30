@@ -24,8 +24,8 @@ lineWidth   = input.int(1, "Line width",  minval=1, maxval=4,  group=g0, display
 styleIn     = input.string("Solid", "Line style", options=["Solid","Dashed","Dotted"], group=g0, display=display.none)
 extendBars  = input.int(3, "Extend right (bars)", minval=0, maxval=50, group=g0, display=display.none)
 labelStep   = input.int(6, "Stagger coincident labels (bars)", minval=0, maxval=40, group=g0,
-     tooltip="When two levels sit at the same price their labels would print on top of each other — "
-             "the 5m and 15m opening range share a high whenever it is set in the first five minutes. "
+     tooltip="When two levels sit at the same price their labels would print on top of each other. " +
+             "The 5m and 15m opening range share a high whenever it is set in the first five minutes. " +
              "Each clashing label is pushed this many bars further right. Set to 0 to disable.",
      display=display.none)
 
