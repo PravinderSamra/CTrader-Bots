@@ -9,7 +9,9 @@
 //    OFF  = only the current session is drawn   <- day-to-day default
 //    ON   = every session is kept for review
 // ═══════════════════════════════════════════════════════════════════════
-indicator("VS Key Levels", shorttitle="VS Key Levels", overlay=true,
+// No shorttitle: TradingView caps it at 10 characters, and with none set the
+// chart legend falls back to the title, which has no limit.
+indicator("VS Key Levels", overlay=true,
      max_lines_count=500, max_labels_count=500)
 
 // ─────────────────────────── Display ───────────────────────────
