@@ -9,20 +9,20 @@
 //    OFF  = only the current session is drawn   <- day-to-day default
 //    ON   = every session is kept for review
 // ═══════════════════════════════════════════════════════════════════════
-indicator("Key Levels", shorttitle="Key Levels", overlay=true,
+indicator("VS Key Levels", shorttitle="VS Key Levels", overlay=true,
      max_lines_count=500, max_labels_count=500)
 
 // ─────────────────────────── Display ───────────────────────────
 g0 = "Display"
 showHistory = input.bool(false, "Show previous days' levels", group=g0,
      tooltip="OFF: only the current session's levels are on the chart. " +
-             "ON: every session's levels are kept so you can review history.")
-showLabels  = input.bool(true,  "Show labels",            group=g0)
-showPrice   = input.bool(true,  "Include price in label", group=g0)
-labSizeIn   = input.string("Small", "Label size", options=["Tiny","Small","Normal","Large"], group=g0)
-lineWidth   = input.int(1, "Line width",  minval=1, maxval=4,  group=g0)
-styleIn     = input.string("Solid", "Line style", options=["Solid","Dashed","Dotted"], group=g0)
-extendBars  = input.int(3, "Extend right (bars)", minval=0, maxval=50, group=g0)
+             "ON: every session's levels are kept so you can review history.", display=display.none)
+showLabels  = input.bool(true,  "Show labels",            group=g0, display=display.none)
+showPrice   = input.bool(true,  "Include price in label", group=g0, display=display.none)
+labSizeIn   = input.string("Small", "Label size", options=["Tiny","Small","Normal","Large"], group=g0, display=display.none)
+lineWidth   = input.int(1, "Line width",  minval=1, maxval=4,  group=g0, display=display.none)
+styleIn     = input.string("Solid", "Line style", options=["Solid","Dashed","Dotted"], group=g0, display=display.none)
+extendBars  = input.int(3, "Extend right (bars)", minval=0, maxval=50, group=g0, display=display.none)
 
 lnStyle = styleIn == "Dashed" ? line.style_dashed : styleIn == "Dotted" ? line.style_dotted : line.style_solid
 labSize = labSizeIn == "Tiny" ? size.tiny : labSizeIn == "Normal" ? size.normal : labSizeIn == "Large" ? size.large : size.small
@@ -30,65 +30,65 @@ labSize = labSizeIn == "Tiny" ? size.tiny : labSizeIn == "Normal" ? size.normal 
 // ─────────────────────────── Sessions ───────────────────────────
 g1 = "Sessions"
 tz       = input.string("America/New_York", "Timezone", group=g1,
-     tooltip="Sessions below are read in this timezone, whatever your chart is set to.")
+     tooltip="Sessions below are read in this timezone, whatever your chart is set to.", display=display.none)
 pmSess   = input.session("1800-0930", "Premarket / overnight window", group=g1,
      tooltip="Default is the full ES overnight session, 18:00-09:30 New York. " +
-             "For a cash-equity style premarket use 0400-0930.")
-rthSess  = input.session("0930-1600", "Regular trading hours", group=g1)
-orAMins  = input.int(5,  "Opening range A (minutes)", minval=1, maxval=240, group=g1)
-orBMins  = input.int(15, "Opening range B (minutes)", minval=1, maxval=240, group=g1)
+             "For a cash-equity style premarket use 0400-0930.", display=display.none)
+rthSess  = input.session("0930-1600", "Regular trading hours", group=g1, display=display.none)
+orAMins  = input.int(5,  "Opening range A (minutes)", minval=1, maxval=240, group=g1, display=display.none)
+orBMins  = input.int(15, "Opening range B (minutes)", minval=1, maxval=240, group=g1, display=display.none)
 
 // ───────────────────── Levels: one row each ─────────────────────
 // row = [on/off] [colour] [label text]
 g2 = "Previous day"
-sPDH = input.bool(true,  "Previous day high",  inline="pdh", group=g2)
-cPDH = input.color(color.new(#FF9800, 0), "", inline="pdh", group=g2)
-tPDH = input.string("PDH", "",               inline="pdh", group=g2)
+sPDH = input.bool(true,  "Previous day high",  inline="pdh", group=g2, display=display.none)
+cPDH = input.color(color.new(#FF9800, 0), "", inline="pdh", group=g2, display=display.none)
+tPDH = input.string("PDH", "",               inline="pdh", group=g2, display=display.none)
 
-sPDL = input.bool(true,  "Previous day low",   inline="pdl", group=g2)
-cPDL = input.color(color.new(#FF9800, 0), "", inline="pdl", group=g2)
-tPDL = input.string("PDL", "",               inline="pdl", group=g2)
+sPDL = input.bool(true,  "Previous day low",   inline="pdl", group=g2, display=display.none)
+cPDL = input.color(color.new(#FF9800, 0), "", inline="pdl", group=g2, display=display.none)
+tPDL = input.string("PDL", "",               inline="pdl", group=g2, display=display.none)
 
 sPDC = input.bool(false, "Previous day close", inline="pdc", group=g2,
      tooltip="Off by default. It is a settlement reference, not a liquidity pool — " +
-             "nothing is resting there. Turn it on when you want gap context at the open.")
-cPDC = input.color(color.new(#9E9E9E, 0), "", inline="pdc", group=g2)
-tPDC = input.string("PDC", "",               inline="pdc", group=g2)
+             "nothing is resting there. Turn it on when you want gap context at the open.", display=display.none)
+cPDC = input.color(color.new(#9E9E9E, 0), "", inline="pdc", group=g2, display=display.none)
+tPDC = input.string("PDC", "",               inline="pdc", group=g2, display=display.none)
 
 g3 = "Premarket / overnight"
-sPMH = input.bool(true,  "Premarket high",     inline="pmh", group=g3)
-cPMH = input.color(color.new(#AB47BC, 0), "", inline="pmh", group=g3)
-tPMH = input.string("PMH", "",               inline="pmh", group=g3)
+sPMH = input.bool(true,  "Premarket high",     inline="pmh", group=g3, display=display.none)
+cPMH = input.color(color.new(#AB47BC, 0), "", inline="pmh", group=g3, display=display.none)
+tPMH = input.string("PMH", "",               inline="pmh", group=g3, display=display.none)
 
-sPML = input.bool(true,  "Premarket low",      inline="pml", group=g3)
-cPML = input.color(color.new(#AB47BC, 0), "", inline="pml", group=g3)
-tPML = input.string("PML", "",               inline="pml", group=g3)
+sPML = input.bool(true,  "Premarket low",      inline="pml", group=g3, display=display.none)
+cPML = input.color(color.new(#AB47BC, 0), "", inline="pml", group=g3, display=display.none)
+tPML = input.string("PML", "",               inline="pml", group=g3, display=display.none)
 
 g4 = "Opening range A"
-sOAH = input.bool(true,  "Range A high",       inline="oah", group=g4)
-cOAH = input.color(color.new(#26A69A, 0), "", inline="oah", group=g4)
-tOAH = input.string("5m ORH", "",            inline="oah", group=g4)
+sOAH = input.bool(true,  "Range A high",       inline="oah", group=g4, display=display.none)
+cOAH = input.color(color.new(#26A69A, 0), "", inline="oah", group=g4, display=display.none)
+tOAH = input.string("5m ORH", "",            inline="oah", group=g4, display=display.none)
 
-sOAL = input.bool(true,  "Range A low",        inline="oal", group=g4)
-cOAL = input.color(color.new(#26A69A, 0), "", inline="oal", group=g4)
-tOAL = input.string("5m ORL", "",            inline="oal", group=g4)
+sOAL = input.bool(true,  "Range A low",        inline="oal", group=g4, display=display.none)
+cOAL = input.color(color.new(#26A69A, 0), "", inline="oal", group=g4, display=display.none)
+tOAL = input.string("5m ORL", "",            inline="oal", group=g4, display=display.none)
 
 g5 = "Opening range B"
-sOBH = input.bool(true,  "Range B high",       inline="obh", group=g5)
-cOBH = input.color(color.new(#2196F3, 0), "", inline="obh", group=g5)
-tOBH = input.string("15m ORH", "",           inline="obh", group=g5)
+sOBH = input.bool(true,  "Range B high",       inline="obh", group=g5, display=display.none)
+cOBH = input.color(color.new(#2196F3, 0), "", inline="obh", group=g5, display=display.none)
+tOBH = input.string("15m ORH", "",           inline="obh", group=g5, display=display.none)
 
-sOBL = input.bool(true,  "Range B low",        inline="obl", group=g5)
-cOBL = input.color(color.new(#2196F3, 0), "", inline="obl", group=g5)
-tOBL = input.string("15m ORL", "",           inline="obl", group=g5)
+sOBL = input.bool(true,  "Range B low",        inline="obl", group=g5, display=display.none)
+cOBL = input.color(color.new(#2196F3, 0), "", inline="obl", group=g5, display=display.none)
+tOBL = input.string("15m ORL", "",           inline="obl", group=g5, display=display.none)
 
 g6 = "VWAP"
 sVWAP = input.bool(false, "Session VWAP",      inline="vw", group=g6,
      tooltip="Off by default: VWAP was not in the original script, so you are probably " +
              "already running TradingView's built-in one. Turn this on only if you are not. " +
              "It plots continuously and is not governed by the 'show previous days' switch, " +
-             "because it hugs price rather than stacking horizontal lines.")
-cVWAP = input.color(color.new(#607D8B, 0), "", inline="vw", group=g6)
+             "because it hugs price rather than stacking horizontal lines.", display=display.none)
+cVWAP = input.color(color.new(#607D8B, 0), "", inline="vw", group=g6, display=display.none)
 
 // ─────────────────────── Session detection ───────────────────────
 inPM   = not na(time(timeframe.period, pmSess,  tz))
