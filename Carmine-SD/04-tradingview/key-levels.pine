@@ -25,11 +25,6 @@ labSizeIn   = input.string("Small", "Label size", options=["Tiny","Small","Norma
 lineWidth   = input.int(1, "Line width",  minval=1, maxval=4,  group=g0, display=display.none)
 styleIn     = input.string("Solid", "Line style", options=["Solid","Dashed","Dotted"], group=g0, display=display.none)
 extendBars  = input.int(3, "Extend right (bars)", minval=0, maxval=50, group=g0, display=display.none)
-labelStep   = input.int(6, "Stagger coincident labels (bars)", minval=0, maxval=40, group=g0,
-     tooltip="When two levels sit at the same price their labels would print on top of each other. " +
-             "The 5m and 15m opening range share a high whenever it is set in the first five minutes. " +
-             "Each clashing label is pushed this many bars further right. Set to 0 to disable.",
-     display=display.none)
 
 lnStyle = styleIn == "Dashed" ? line.style_dashed : styleIn == "Dotted" ? line.style_dotted : line.style_solid
 labSize = labSizeIn == "Tiny" ? size.tiny : labSizeIn == "Normal" ? size.normal : labSizeIn == "Large" ? size.large : size.small
@@ -197,19 +192,35 @@ if newDay
         array.set(lns, i, na)
         array.set(lbs, i, na)
 
+// Levels at the same price share one label, so nothing prints on top of
+// anything else. The 5m and 15m opening range share a high whenever it is set
+// in the first five minutes, and that reads "5m ORH / 15m ORH  7342.00".
+// owner[i] == i means level i draws the label; otherwise its name was merged
+// into an earlier level's and it draws none.
+owner = array.new_int(9, -1)
+names = array.new_string(9, "")
 for i = 0 to 8
     px = array.get(prices, i)
     if array.get(shows, i) and array.get(valids, i) and not na(px)
-        col = array.get(cols, i)
-        // Push a label right once for each earlier level at the same price, so
-        // coincident labels cannot stack. Normally bump is 0 and nothing moves.
-        bump = 0
+        int o = -1
         if i > 0
             for j = 0 to i - 1
-                pj = array.get(prices, j)
-                if array.get(shows, j) and array.get(valids, j) and not na(pj) and math.abs(pj - px) <= labelTol
-                    bump += 1
-        x2  = bar_index + extendBars + bump * labelStep
+                // o == -1 keeps the FIRST match, so no break is needed
+                if o == -1 and array.get(owner, j) == j and math.abs(array.get(prices, j) - px) <= labelTol
+                    o := j
+        if o == -1
+            array.set(owner, i, i)
+            array.set(names, i, array.get(txts, i))
+        else
+            array.set(owner, i, o)
+            array.set(names, o, array.get(names, o) + " / " + array.get(txts, i))
+
+for i = 0 to 8
+    px = array.get(prices, i)
+    lb = array.get(lbs, i)
+    if array.get(shows, i) and array.get(valids, i) and not na(px)
+        col = array.get(cols, i)
+        x2  = bar_index + extendBars
         ln  = array.get(lns, i)
         float y = px
         if na(ln)
@@ -226,9 +237,8 @@ for i = 0 to 8
             line.set_color(ln, col)
             line.set_width(ln, lineWidth)
             line.set_style(ln, lnStyle)
-        if showLabels
-            txt = array.get(txts, i) + (showPrice ? "  " + str.tostring(y, format.mintick) : "")
-            lb  = array.get(lbs, i)
+        if showLabels and array.get(owner, i) == i
+            txt = array.get(names, i) + (showPrice ? "  " + str.tostring(y, format.mintick) : "")
             if na(lb)
                 lb := label.new(x2, y, txt, xloc=xloc.bar_index,
                      style=label.style_label_left, color=color.new(col, 100),
@@ -239,6 +249,9 @@ for i = 0 to 8
                 label.set_text(lb, txt)
                 label.set_textcolor(lb, col)
                 label.set_color(lb, color.new(col, 100))
+        else if not na(lb)
+            label.delete(lb)
+            array.set(lbs, i, na)
 
 // ──────────────────────────── VWAP ────────────────────────────
 plot(sVWAP ? ta.vwap(hlc3) : na, "VWAP", color=cVWAP, linewidth=lineWidth)
