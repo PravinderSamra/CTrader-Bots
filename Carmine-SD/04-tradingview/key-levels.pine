@@ -75,19 +75,20 @@ tOAL = input.string("5m ORL", "",            inline="oal", group=g4)
 
 g5 = "Opening range B"
 sOBH = input.bool(true,  "Range B high",       inline="obh", group=g5)
-cOBH = input.color(color.new(#9E9E9E, 0), "", inline="obh", group=g5)
+cOBH = input.color(color.new(#2196F3, 0), "", inline="obh", group=g5)
 tOBH = input.string("15m ORH", "",           inline="obh", group=g5)
 
 sOBL = input.bool(true,  "Range B low",        inline="obl", group=g5)
-cOBL = input.color(color.new(#9E9E9E, 0), "", inline="obl", group=g5)
+cOBL = input.color(color.new(#2196F3, 0), "", inline="obl", group=g5)
 tOBL = input.string("15m ORL", "",           inline="obl", group=g5)
 
 g6 = "VWAP"
-sVWAP = input.bool(true, "Session VWAP",       inline="vw", group=g6,
-     tooltip="VWAP plots continuously and is not governed by the 'show previous days' switch — " +
-             "it hugs price rather than stacking horizontal lines, so it does not clutter. " +
-             "Untick here to remove it.")
-cVWAP = input.color(color.new(#2196F3, 0), "", inline="vw", group=g6)
+sVWAP = input.bool(false, "Session VWAP",      inline="vw", group=g6,
+     tooltip="Off by default: VWAP was not in the original script, so you are probably " +
+             "already running TradingView's built-in one. Turn this on only if you are not. " +
+             "It plots continuously and is not governed by the 'show previous days' switch, " +
+             "because it hugs price rather than stacking horizontal lines.")
+cVWAP = input.color(color.new(#607D8B, 0), "", inline="vw", group=g6)
 
 // ─────────────────────── Session detection ───────────────────────
 inPM   = not na(time(timeframe.period, pmSess,  tz))
@@ -98,9 +99,28 @@ dStart = time("D")
 newDay = not na(dStart) and (na(dStart[1]) or dStart != dStart[1])
 
 // ──────────────────────── Previous day ────────────────────────
-pdH = request.security(syminfo.tickerid, "D", high[1],  lookahead=barmerge.lookahead_on)
-pdL = request.security(syminfo.tickerid, "D", low[1],   lookahead=barmerge.lookahead_on)
-pdC = request.security(syminfo.tickerid, "D", close[1], lookahead=barmerge.lookahead_on)
+// Regular session only (09:30-16:00 NY): track the day, publish it at the close.
+// NOT the exchange daily bar, which on ES runs 18:00-17:00 and would fold the
+// overnight into the high and low.
+var float rthH = na
+var float rthL = na
+var float rthC = na
+var float pdH  = na
+var float pdL  = na
+var float pdC  = na
+
+if inRTH and not inRTH[1]
+    rthH := high
+    rthL := low
+else if inRTH
+    rthH := math.max(rthH, high)
+    rthL := math.min(rthL, low)
+if inRTH
+    rthC := close
+if not inRTH and inRTH[1]
+    pdH := rthH
+    pdL := rthL
+    pdC := rthC
 
 // ───────────────────── Premarket high / low ─────────────────────
 var float pmH     = na
@@ -154,6 +174,8 @@ shows  = array.from(sPDH, sPDL, sPDC, sPMH,    sPML,    sOAH,    sOAL,    sOBH, 
 cols   = array.from(cPDH, cPDL, cPDC, cPMH,    cPML,    cOAH,    cOAL,    cOBH,    cOBL)
 txts   = array.from(tPDH, tPDL, tPDC, tPMH,    tPML,    tOAH,    tOAL,    tOBH,    tOBL)
 valids = array.from(true, true, true, pmValid, pmValid, oAValid, oAValid, oBValid, oBValid)
+// step levels settle once per day; the rest accumulate and may move their line
+steps  = array.from(true, true, true, false,   false,   false,   false,   false,   false)
 
 var line[]  lns = array.new_line(9,  na)
 var label[] lbs = array.new_label(9, na)
@@ -172,26 +194,31 @@ for i = 0 to 8
         col = array.get(cols, i)
         x2  = bar_index + extendBars
         ln  = array.get(lns, i)
+        float y = px
         if na(ln)
             ln := line.new(bar_index, px, x2, px, xloc=xloc.bar_index,
                  color=col, width=lineWidth, style=lnStyle)
             array.set(lns, i, ln)
         else
-            line.set_xy1(ln, line.get_x1(ln), px)
-            line.set_xy2(ln, x2, px)
+            if not array.get(steps, i)
+                y := px
+                line.set_xy1(ln, line.get_x1(ln), y)
+            else
+                y := line.get_y1(ln)
+            line.set_xy2(ln, x2, y)
             line.set_color(ln, col)
             line.set_width(ln, lineWidth)
             line.set_style(ln, lnStyle)
         if showLabels
-            txt = array.get(txts, i) + (showPrice ? "  " + str.tostring(px, format.mintick) : "")
+            txt = array.get(txts, i) + (showPrice ? "  " + str.tostring(y, format.mintick) : "")
             lb  = array.get(lbs, i)
             if na(lb)
-                lb := label.new(x2, px, txt, xloc=xloc.bar_index,
+                lb := label.new(x2, y, txt, xloc=xloc.bar_index,
                      style=label.style_label_left, color=color.new(col, 100),
                      textcolor=col, size=labSize)
                 array.set(lbs, i, lb)
             else
-                label.set_xy(lb, x2, px)
+                label.set_xy(lb, x2, y)
                 label.set_text(lb, txt)
                 label.set_textcolor(lb, col)
                 label.set_color(lb, color.new(col, 100))
