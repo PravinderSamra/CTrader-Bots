@@ -55,6 +55,15 @@ Three years of 5-minute data on US30 and NAS100. The original specification is
 not viable; the refined version is promising and still needs a clean
 out-of-sample test.
 
+### [`Cbots/`](Cbots/) — shared, runs on the trading machine
+Shared with Prav, and may hold both our historical data. Mine in here:
+
+- [**`ORB Volume Breakout v3.2 AutoLadder/`**](Cbots/ORB%20Volume%20Breakout%20v3.2%20AutoLadder/)
+  — **the NASbot.** London range 02:00–09:30, New York execution, volume and
+  trend filtered breakout, adds to winners, sets daily risk from account
+  balance. The one that trades NAS100 intraday and waits for a volume pop at
+  1.2 before it enters.
+
 ---
 
 ## Gamma and dealer positioning
@@ -106,9 +115,23 @@ Skills and commands live under [`.claude/`](.claude/) so Claude Code finds them.
 
 ---
 
-## Not mine
+## Where new work goes
 
-`Liquidity Trap/`, `Cbots/` (shared deployment folder for the trading machine),
-`3 Down Days/`, `Chart-Analysis-Agent/`, `News-Straddle-Bot/`, `Trade Picker/`,
-`ICT-SMC-Local-Agent/`, `ICT-SMC-Remote-Agent/`, `video-test/`,
-`cloudflare-proxy/`, `tools/`, `XAUUSD historical Pricing data/`.
+**New projects are created under [`Vanessa/`](Vanessa/) from here on.** That
+folder is the home for anything started from now; this page stays the index and
+gets a new entry each time.
+
+Work that extends something already listed above stays with its own project —
+the TradingView indicator belongs beside the Carmine syllabus it came from, not
+in a separate folder. Splitting those apart would make both harder to find.
+
+---
+
+## Prav's, or shared
+
+`Liquidity Trap/`, `3 Down Days/`, `Chart-Analysis-Agent/`,
+`News-Straddle-Bot/`, `Trade Picker/`, `ICT-SMC-Local-Agent/`,
+`ICT-SMC-Remote-Agent/`, `video-test/`, `cloudflare-proxy/`, `tools/`,
+`XAUUSD historical Pricing data/`.
+
+`Cbots/` is shared and listed above, since the NASbot lives in it.
