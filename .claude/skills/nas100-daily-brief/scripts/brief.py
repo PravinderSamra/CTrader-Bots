@@ -10,7 +10,7 @@ numbers a script can compute exactly.
     python3 brief.py            # markdown brief
     python3 brief.py --json     # full structured payload
 """
-import json, sys
+import json, os, sys
 from datetime import datetime, timezone
 
 import macro_probe, levels_fuel, gex_levels, bias_engine, session_context, journal
@@ -22,10 +22,141 @@ def gather(last_scan_iso=None):
         return {"error": "cTrader unavailable", "detail": lv}
     mc = macro_probe.run()
     gx = gex_levels.build(lv["price"])
-    bs = bias_engine.score(mc, lv, gx)
-    gx["expiry_structure"] = gex_levels.expiry_structure(gx)
+    # ctx must be resolved BEFORE scoring: the session window decides whether
+    # the flip-derived gamma votes count (H7).
     ctx = session_context.context(last_scan_iso=last_scan_iso)
-    return {"levels": lv, "macro": mc, "gex": gx, "bias": bs, "context": ctx}
+    bs = bias_engine.score(mc, lv, gx, session=ctx.get("session_window"))
+    gx["expiry_structure"] = gex_levels.expiry_structure(gx)
+    # H7, decided 2026-09-09: OVERNIGHT scans picked the wrong strategy 3 of 3,
+    # because the flip they read it from is not stable across the roll -- on
+    # 08-24 it moved 389pts while price moved 259, and two scans two minutes
+    # apart published opposite regime labels. Suppress the regime CALL and the
+    # strategy pick on that window; the levels, walls and fuel still stand, and
+    # the direction call is untouched (overnight direction was 2 right / 1
+    # wrong, so this must not be generalised into "overnight is useless").
+    if (ctx.get("session_window") or "").upper() == "OVERNIGHT":
+        bs["strategy_suppressed"] = True
+        bs["strategy_call_withheld"] = bs.get("strategy_call")
+        bs["strategy_call"] = (
+            "NO STRATEGY CALL on an overnight scan. The flip this would be "
+            "chosen from is not stable across the 21:00 roll: measured over "
+            "5 sessions it moved up to 389pts while price moved 259, and every "
+            "multi-scan day contradicted its own regime label. Overnight "
+            "strategy picks were wrong 3 times out of 3. Mark the levels below "
+            "and choose the model from the first in-session scan.")
+    # GEXBot is ADDITIVE and OPTIONAL. It informs nothing above it — not the
+    # bias score, not the level board, not the flip. If the token is missing or
+    # the feed is down, `gexbot` is None and the brief is byte-identical to
+    # what it was before. A paid feed must never be able to cost us a scan.
+    gb = None
+    try:
+        import gexbot
+        if gexbot.available():
+            gb = gexbot_block(gx, lv["price"])
+    except Exception as e:
+        gb = {"error": f"{type(e).__name__}: {e}"}
+    return {"levels": lv, "macro": mc, "gex": gx, "bias": bs, "context": ctx,
+            "gexbot": gb}
+
+
+def gexbot_block(gx, cfd_price):
+    """GEXBot's view of the same book, in our CFD price space.
+
+    Their levels are in NDX space; we shift by (our CFD price - their spot) so
+    everything lands on the trader's chart. Their field names are kept as
+    THEIRS — `major_neg` is the most negative strike anywhere, which is not our
+    put wall, and renaming it would repeat D4.
+    """
+    import gexbot
+    full = gexbot.levels("NDX", "gex_full")
+    if not full:
+        return {"error": gexbot.last_error() or "unavailable"}
+    # The offset must be measured between two prices from the SAME MOMENT.
+    #
+    # Subtracting GEXBot's spot from the LIVE CFD looks right and is wrong
+    # whenever the feed is behind: the difference then contains every point
+    # price has moved since the feed's timestamp, and that error lands on
+    # every level equally. Measured 2026-09-05 against a 1,160-minute-old feed
+    # it was 14.5pts, on a quiet weekend; through a gap it would be far worse.
+    # Same defect as the stale NDX cash print that once inverted a trade call,
+    # fixed the same way — by pairing like with like.
+    off, basis = round(cfd_price - full["spot"], 1), "live"
+    if (full.get("age_min") or 0) > 10:
+        try:
+            import ctrader_http as _ct, datetime as _dt
+            feed = (gexbot.fetch("NDX", "gex_full") or {}).get("timestamp")
+            if feed:
+                when = _dt.datetime.fromtimestamp(feed, _dt.timezone.utc)
+                bars = _ct.fetch_ohlcv_paged("NAS100", "M_5", days=4) or []
+                if bars:
+                    near = min(bars, key=lambda b: abs((b["time"] - when).total_seconds()))
+                    gap = abs((near["time"] - when).total_seconds()) / 60
+                    if gap <= 30:
+                        off = round(near["close"] - full["spot"], 1)
+                        basis = f"matched to feed time {when:%Y-%m-%d %H:%M}Z"
+                    else:
+                        basis = "UNMATCHED - no CFD bar near the feed time"
+        except Exception as e:
+            basis = f"match failed ({type(e).__name__}) - using live offset"
+    out = {"offset_applied": off, "offset_basis": basis,
+           "age_min": full["age_min"],
+           "our_flip": (gx.get("gamma_flip") or {}).get("nas100")}
+    for cat in ("gex_full", "gex_zero"):
+        lv = gexbot.levels("NDX", cat, offset=off)
+        if lv:
+            out[cat] = lv
+    out["drift"] = gexbot.wall_drift("NDX", "gex_full")
+    lad = gexbot.ladder("NDX", "gex_full", offset=off, span=400)
+    if lad:
+        out["ladder"] = lad
+        # Where the two lenses disagree is the whole point of having both —
+        # but only where the disagreement is MATERIAL. Without a magnitude
+        # floor the list fills with rows like "-2 by OI vs +2 by volume",
+        # which is noise wearing the costume of a signal and would bury the
+        # one row that mattered (29,472: -213 by OI against 44,814 by volume).
+        peak = max((abs(r["gex_vol"]) for r in lad), default=0) or 1
+        floor = peak * 0.02
+        dis = [r for r in lad
+               if r["gex_vol"] and r["gex_oi"]
+               and (r["gex_vol"] > 0) != (r["gex_oi"] > 0)
+               and abs(r["gex_vol"]) >= floor]
+        dis.sort(key=lambda r: -abs(r["gex_vol"]))
+        out["disagreements"] = dis[:5]
+        out["disagreement_floor"] = round(floor, 1)
+    # Persist BOTH lenses each scan. This is the raw material for H12: the same
+    # source, ranked two ways, graded by the same rule as our own ladder.
+    #
+    # NAS100_NO_PERSIST exists for test runs. test_consistency.py's LIVE half
+    # calls gather(), so every suite run used to drop two ladder files into
+    # research/gexbot/ladders — harmless while that directory was never staged,
+    # but D11 added it to sync_archive's PATHS, and from then on a test run
+    # followed by a real scan would have swept test artefacts into the evidence
+    # archive as though they were observations.
+    if os.environ.get("NAS100_NO_PERSIST"):
+        out["saved"] = None
+    else:
+        try:
+            out["saved"] = [gexbot.persist_ladder(offset=off, cfd_price=cfd_price,
+                                                  weight=w) for w in ("vol", "oi")]
+        except Exception as e:
+            out["saved_error"] = f"{type(e).__name__}: {e}"
+    return out
+
+
+def far_line(far, cap=6):
+    """Render the out-of-budget footnote WITHOUT letting a wall fall off it.
+
+    far[:6] silently dropped the CALL WALL on 2026-09-09: six liquidity levels
+    sorted ahead of it, so the strongest ceiling on the chain (1.32bn, 18.8k
+    contracts, and the 45-day call wall too) appeared nowhere in the brief --
+    not on the board, not in the footnote. The board is the only thing the
+    trader marks, and the strategy this skill serves is wall-to-wall, so a
+    vanishing wall is the one truncation that must never happen.
+    """
+    NEVER_DROP = ("CALL WALL", "PUT WALL", "GAMMA FLIP", "MAX PAIN")
+    walls = [r for r in far if any(k in r["name"] for k in NEVER_DROP)]
+    rest = [r for r in far if r not in walls]
+    return walls + rest[:max(0, cap - len(walls))]
 
 
 def level_board(d):
@@ -93,7 +224,21 @@ def level_board(d):
     flip_px = gf.get("nas100")
     # We KNOW which regime we're in, so state what applies today rather than
     # printing both branches and making the reader work out which is live.
-    long_gamma = flip_px is not None and px > flip_px
+    # H14, 2026-09-10. This used to be `px > flip_px` alone, while the strategy
+    # selector in bias_engine requires `px > flip AND net > 0` before it will
+    # recommend fading. Two definitions of "long gamma" in one document, and on
+    # 2026-09-10 08:12 they disagreed: price was 48pts above the flip with week
+    # net GEX at -0.058, so the strategy line refused to commit while the board
+    # confidently told the reader to expect a bounce and a long-sweep at the put
+    # wall. Neither put wall floored anything that day; both became resistance,
+    # and a long at 29,397 would have sat through a 379pt drawdown.
+    #
+    # Same test as the strategy selector now. When they disagree the book is
+    # CONFLICTED, and the notes below say so rather than promising a bounce.
+    net_wk = (gx["buckets"].get("this_week") or {}).get("net_gex_$bn_per_1pct")
+    above_flip = flip_px is not None and px > flip_px
+    long_gamma = above_flip and (net_wk or 0) > 0
+    conflicted = above_flip and not long_gamma
     push("GAMMA FLIP", flip_px, "gamma",
          ("The line where the big desks switch from damping moves to pushing "
           "them. We're ABOVE it: they're damping, so fades work. Lose this and "
@@ -165,6 +310,12 @@ def level_board(d):
              pw["nas100"], "gamma",
              (f"Heaviest floor this week ({oi_short(pw['oi'])} contracts) — "
               f"expect a bounce and a good long-sweep here.{extra}" if long_gamma
+              else
+              f"Heaviest floor this week ({oi_short(pw['oi'])} contracts), but "
+              f"the book is CONFLICTED — price is above the flip while the "
+              f"week's net gamma is negative. Do not treat this as a reliable "
+              f"floor: if it goes, it can accelerate. Wait for a reaction "
+              f"rather than buying into it.{extra}" if conflicted
               else
               f"Heaviest floor this week ({oi_short(pw['oi'])} contracts), BUT "
               f"today the desks are pushing moves along — if it breaks, expect "
@@ -243,8 +394,25 @@ def level_board(d):
     # away against a 156pt budget — technically out of budget, but it is the
     # level most likely to be swept all day. Core levels stay on the board and
     # get flagged as a stretch instead; only genuinely distant things drop out.
-    CORE = ("PDH", "PDL", "PWH", "PWL", "High", "Low", "GAMMA FLIP",
-            "CALL WALL", "PUT WALL")
+    CORE = ("PDH", "PDL", "PWH", "PWL", "High", "Low")
+    # D7, decided 2026-09-10 after three instances. A wall is a price at which
+    # dealers MUST hedge; the range budget forecasts how much further the day's
+    # RANGE can grow. Unrelated quantities, so filtering one by the other is a
+    # category error -- and it fails hardest exactly when the day is most
+    # volatile, because that is when the budget is most exhausted.
+    #
+    # 09-08: put wall, max pain and the flip dropped; the session low landed
+    #        7.4pts BELOW that put wall, where the 177pt bounce began.
+    # 09-09: the call wall dropped at +140 against a 112pt cap while the put
+    #        wall survived by 2pts -- an asymmetry that tracked where price
+    #        happened to sit, nothing about the walls.
+    # 09-10: budget 0.0 (range 132.8% of ADR) -> cap 0 -> the board shipped TWO
+    #        rows. The 29,194 put wall went to the "don't mark" footnote and was
+    #        then respected to 4.8pts across three re-tests.
+    #
+    # This is the same reasoning secondary_walls() already documents for its own
+    # ADR window; the board simply never got it.
+    ALWAYS = ("CALL WALL", "PUT WALL", "GAMMA FLIP", "MAX PAIN")
     def keep(r):
         if r["reach"] == "intraday":
             return True
@@ -253,6 +421,12 @@ def level_board(d):
         # point of them.
         if r["kind"] == "structural":
             return True
+        # Dealer-hedging boundaries: always on the board, tagged _(stretch)_ when
+        # far. Distance is information, not grounds for removal.
+        if any(k in r["name"] for k in ALWAYS):
+            return True
+        # Session extremes and PD/PW levels DO keep the budget rule: those are
+        # genuine reachability claims, so the rule fits them.
         core = any(c in r["name"] for c in CORE)
         return core and abs(r["dist"]) <= budget * 1.75
     board = [r for r in merged if keep(r)]
@@ -321,6 +495,21 @@ def path_read(d):
     gx, lv = d["gex"], d["levels"]
     px = lv["price"]; budget = lv["fuel"]["remaining_budget"]
     adr = lv["fuel"]["adr14"] or 1
+    # D15: this compared brake distance against the RANGE BUDGET alone. On an
+    # EXHAUSTED day the budget is 0, every distance is "beyond" it, and the
+    # comparison stops carrying information -- 2026-09-11 printed "DOWNSIDE
+    # path: mostly clear, first real brake is 29398.0 (6pts away), which is
+    # beyond today's 0pt budget" while the secondary table on the same page
+    # listed that strike as the largest concentration on the chain.
+    #
+    # The budget forecasts how much further the day's RANGE can grow. Whether
+    # price can REACH a level is a different question, and the answer is never
+    # zero: the smallest full-session traversal recorded is ~0.35x ADR, and on
+    # 2026-09-10 price travelled 463pts against a 206pt budget. So the reach
+    # yardstick is floored at a quarter of ADR -- conservative against that
+    # 0.35 -- rather than trusting a budget the evidence says over-forecasts
+    # (H1: negative on 6 of 7 days when measured).
+    reach = max(budget, adr * 0.25)
     wk = gx["buckets"].get("this_week", {})
     shelves = wk.get("largest_abs_gex") or []
     out = {}
@@ -345,9 +534,9 @@ def path_read(d):
             "corridor_end": far["nas100"],
             "corridor_pts": round(dist_to_far, 0),
             "corridor_adr": round(dist_to_far / adr, 2),
-            "in_budget": dist_to_far <= budget,
+            "in_budget": dist_to_far <= reach,
             "friction": "NONE" if brake is None else
-                        ("LOW" if brake and abs(brake["nas100"] - px) > budget else "SOME"),
+                        ("LOW" if brake and abs(brake["nas100"] - px) > reach else "SOME"),
         }
     return out
 
@@ -378,7 +567,7 @@ def markdown_levels_only(d):
               f"Don't fade it.")
         elif r["friction"] == "LOW":
             A(f"- **{label} path mostly clear** \u2014 first brake "
-              f"{r['first_brake']} is beyond today's budget.")
+              f"{r['first_brake']} is out of reach today.")
         else:
             A(f"- **{label} stalls at {r['first_brake']}** "
               f"({r['brake_dist']:.0f}pts) \u2014 partials into it.")
@@ -402,7 +591,7 @@ def markdown_levels_only(d):
         A(f"| **{r['level']}** | {dist} | {r['name']}{star}{tag} | {r['note']} |")
     if far:
         A("\n_Beyond today's range (context only, don't mark): "
-          + " \u00b7 ".join(f"{r['level']:.0f} {r['name']}" for r in far[:6]) + "_")
+          + " \u00b7 ".join(f"{r['level']:.0f} {r['name']}" for r in far_line(far)) + "_")
     sw = secondary_walls_md(d, board)
     if sw:
         A("")
@@ -521,6 +710,112 @@ def secondary_walls_md(d, board):
     return o
 
 
+
+def gexbot_md(d):
+    """The volume-weighted view, rendered as enrichment beside our own board.
+
+    Framed around ONE question the CBOE pipeline cannot answer: our levels come
+    from open interest, which is yesterday's positioning published overnight.
+    This is the same book weighted by TODAY's trading. Where the two disagree is
+    where positioning has moved since the OCC last published — and that is the
+    only reason this section exists.
+    """
+    gb = d.get("gexbot")
+    if not gb:
+        return []
+    if gb.get("error"):
+        return [f"_[volume-weighted view unavailable: {gb['error']}]_\n"]
+    full = gb.get("gex_full")
+    if not full:
+        return []
+    o = ["## 7. Volume-weighted gamma — what TODAY's trading is building\n",
+         "_Every level above comes from **open interest**: yesterday's "
+         "positioning, published overnight by the OCC. The figures below are the "
+         "same option book weighted by **today's actual volume**. Where the two "
+         "disagree is where positioning has moved since the OCC last published — "
+         "which our own board structurally cannot see._\n"]
+    age = full.get("age_min")
+    if age is not None and age > 45:
+        o.append(f"> ⚠️ **This feed is {age:.0f} minutes old** — outside RTH it "
+                 f"holds the last close. Treat as context, not a live read.\n")
+    bas = gb.get("offset_basis")
+    if bas and bas != "live":
+        o.append(f"> _Converted to your CFD chart with an offset of "
+                 f"**{gb['offset_applied']:+,.1f}**, {bas} — not against the live "
+                 f"price, which would fold the intervening move into every "
+                 f"level._\n")
+    # D14: a volume field of 0 means "no volume has traded yet", not a price.
+    # gexbot.levels() now returns None for those; render the absence.
+    def cell(v, bold=False):
+        if v is None:
+            return "—"
+        return f"**{v:,.0f}**" if bold else f"{v:,.0f}"
+
+    if full.get("volume_fields_absent"):
+        o.append("> ⚠️ **No volume has traded yet today** — the US cash session "
+                 "is not open, so every volume-weighted figure below is empty "
+                 "rather than zero. The open-interest column still stands.\n")
+
+    o.append("| | by OPEN INTEREST | by VOLUME (today) |")
+    o.append("|---|---|---|")
+    o.append(f"| Heaviest **positive** gamma | {cell(full['major_pos_oi'])} | "
+             f"{cell(full['major_pos_vol'], True)} |")
+    o.append(f"| Heaviest **negative** gamma | {cell(full['major_neg_oi'])} | "
+             f"{cell(full['major_neg_vol'], True)} |")
+    zero = gb.get("gex_zero")
+    if zero:
+        o.append(f"| 0DTE heaviest positive | {cell(zero['major_pos_oi'])} | "
+                 f"{cell(zero['major_pos_vol'], True)} |")
+    o.append("")
+    o.append(f"_These are GEXBot's own definitions: \"heaviest negative\" is the "
+             f"most negative strike **anywhere**, not a put wall below spot. It is "
+             f"not the same object as the PUT WALL on the board above._\n")
+
+    dr = gb.get("drift")
+    if dr and dr.get("distinct_strikes"):
+        if dr.get("moved"):
+            o.append(f"**The dominant strike is MOVING** — over the last "
+                     f"{len(dr['samples'])} samples it has sat at "
+                     f"{', '.join(f'{s:,.0f}' for s in dr['distinct_strikes'])} "
+                     f"(a {dr['range_pts']:.0f}pt spread). Walls are being built "
+                     f"or unwound; the board above is a snapshot and cannot show "
+                     f"this.\n")
+        else:
+            o.append(f"**The dominant strike is stable** at "
+                     f"{dr['distinct_strikes'][0]:,.0f} across "
+                     f"{len(dr['samples'])} samples — positioning is settled "
+                     f"there.\n")
+
+    dis = gb.get("disagreements") or []
+    if dis:
+        o.append("**Strikes where the two lenses disagree on SIGN** — open "
+                 "interest says one thing, today's trading says the other:\n")
+        o.append("| level | by OI | by volume | read |")
+        o.append("|---|---|---|---|")
+        for r in dis:
+            read = ("fresh BUYING of gamma here — acts as a brake that "
+                    "yesterday's book does not show"
+                    if r["gex_vol"] > 0 else
+                    "gamma being SOLD here — an accelerant the board above "
+                    "still shows as support")
+            o.append(f"| **{r['price']:,.0f}** | {r['gex_oi']:,.0f} | "
+                     f"{r['gex_vol']:,.0f} | {read} |")
+        o.append("")
+
+    ours = gb.get("our_flip")
+    if ours and full.get("zero_gamma"):
+        gap = full["zero_gamma"] - ours
+        flag = (" \u2014 **theirs equals their own spot exactly, which is "
+                "unverified (H13); do not trade off it**"
+                if full.get("zero_gamma_equals_spot") else "")
+        o.append(f"_Flip cross-check: ours **{ours:,.0f}**, theirs "
+                 f"**{full['zero_gamma']:,.0f}** ({gap:+,.0f}pts apart){flag}. "
+                 f"The board above uses OURS._\n")
+    o.append("_Research only — H12 and H13 are open. Nothing here feeds the "
+             "call, the level board or the fuel model._\n")
+    return o
+
+
 def markdown(d):
     lv, mc, gx, bs = d["levels"], d["macro"], d["gex"], d["bias"]
     px, f = lv["price"], lv["fuel"]
@@ -572,7 +867,17 @@ def markdown(d):
     A(f"**Gamma:** flip at **{flip}**, price {px} \u2192 "
       f"**{gx['gamma_flip']['spot_position']}** \u00b7 "
       f"this week's net GEX **{net} $bn per 1% move**\n")
-    if long_gamma:
+    if (d.get("bias") or {}).get("strategy_suppressed"):
+        A(f"> ⚠️ **No regime call on an overnight scan.** Price is "
+          f"{'above' if long_gamma else 'below'} the flip *as computed now*, but "
+          f"that reading has not survived the roll: over 5 sessions this number "
+          f"moved as much as **389pts while price moved 259**, and on every day "
+          f"with more than one scan it named both regimes. Overnight strategy "
+          f"picks were **wrong 3 times out of 3**.\n"
+          f">\n"
+          f"> ➤ **Mark the levels. Do not pick a model from this scan** — take "
+          f"that from the first in-session read, when the chain has settled.\n")
+    elif long_gamma:
         A(f"> The big options desks are **leaning against** today's move. When "
           f"price runs up they sell into it; when it dips they buy. That squashes "
           f"the range and makes moves fade back.\n"
@@ -597,8 +902,17 @@ def markdown(d):
     vxn = v["vxn_nasdaq_ivol"].get("last"); vxn_c = v["vxn_nasdaq_ivol"].get("chg_pct")
     term = v.get("vix9d_over_vix"); vixl = v["vix"].get("last")
     implied = round(px * (vxn / 100) / (252 ** 0.5)) if vxn else None
+    # term_read is None whenever the VIX9D/VIX ratio could not be formed, and
+    # that is a NORMAL upstream state, not an error: on 2026-09-21 CBOE served
+    # _VIX9D with `last: None` and no error at all, and on 2026-09-14 a 429
+    # lost the same quote mid-scan. This line used to call .split() on it
+    # unconditionally and took the ENTIRE brief down with an AttributeError --
+    # while the paragraph twelve lines below already reads `if term is not
+    # None`. One absent vol series must degrade one clause, never the document.
+    term_txt = (v["term_read"].split(" — ")[0] if v.get("term_read")
+                else "n/a (VIX9D unavailable)")
     A(f"**Volatility:** VXN **{vxn}** ({vxn_c:+.1f}%) \u00b7 VIX {vixl} \u00b7 "
-      f"VIX9D/VIX **{term}** \u2192 {v['term_read'].split(' — ')[0]} \u00b7 "
+      f"VIX9D/VIX **{term if term is not None else 'n/a'}** \u2192 {term_txt} \u00b7 "
       f"VVIX {v['vvix'].get('last')}\n")
     A(f"> **VXN is the Nasdaq's own fear gauge.** At {vxn} it's "
       f"{'down' if (vxn_c or 0) < 0 else 'up'} {abs(vxn_c or 0):.1f}% \u2014 "
@@ -704,9 +1018,8 @@ def markdown(d):
               f"fade it.")
         elif r["friction"] == "LOW":
             A(f"- **{label} path: mostly clear.** First real brake is "
-              f"{r['first_brake']} ({r['brake_dist']:.0f}pts away), which is "
-              f"beyond today's {budget_txt(d)} budget — so inside today's range "
-              f"there is little to stop a {verb}.")
+              f"{r['first_brake']} ({r['brake_dist']:.0f}pts away) — far enough "
+              f"that little stands in the way of a {verb} before it.")
         else:
             A(f"- **{label} path: has friction.** Expect a stall at "
               f"{r['first_brake']} ({r['brake_dist']:.0f}pts away) — take "
@@ -738,11 +1051,14 @@ def markdown(d):
     A("")
     if far:
         A("_Beyond today's range (context only, don't mark): "
-          + " · ".join(f"{r['level']:.0f} {r['name']}" for r in far[:6]) + "_\n")
+          + " · ".join(f"{r['level']:.0f} {r['name']}" for r in far_line(far)) + "_\n")
 
     for line in secondary_walls_md(d, board):
         A(line)
     A("")
+
+    for line in gexbot_md(d):
+        A(line)
 
     A("## 5. Events\n")
     up = mc["calendar"].get("upcoming_next_24h") or []
@@ -800,13 +1116,67 @@ def markdown(d):
     return "\n".join(o)
 
 
+USAGE = """brief.py — build the NAS100 daily brief.
+
+    python3 brief.py                        full brief to stdout, journalled
+    python3 brief.py --chart PATH.svg       also draw the gamma chart
+    python3 brief.py --no-journal           build but do not record an observation
+    python3 brief.py --levels               level board only
+    python3 brief.py --json                 raw scan dict
+
+Every run WITHOUT --no-journal writes a journal entry and pushes it. That is a
+real observation in the evidence register, so it is not a thing to do casually.
+"""
+
+_FLAGS = {"--chart", "--no-journal", "--levels", "--json"}
+
 if __name__ == "__main__":
+    # Unknown flags used to be ignored, which meant `brief.py --help` did not
+    # print help — it ran a full scan and committed a journal entry, and so did
+    # any typo of --no-journal. A flag the program does not understand must
+    # never fall through into recording an observation.
+    _bad = [a for a in sys.argv[1:]
+            if a.startswith("--") and a not in _FLAGS]
+    if "--help" in sys.argv or "-h" in sys.argv:
+        print(USAGE); sys.exit(0)
+    if _bad:
+        print(USAGE, file=sys.stderr)
+        print(f"unknown option(s): {' '.join(_bad)}", file=sys.stderr)
+        sys.exit(2)
+
     # Chain scans together: the previous scan's timestamp is what lets the
     # brief say "new trading day" vs "continuation".
     d = gather(last_scan_iso=journal.last_scan_utc())
     if "error" in d:
         print(json.dumps(d, indent=2, default=str)); sys.exit(1)
+
+    def _chart():
+        """Draw the gamma chart from THIS scan's build, not a fresh one.
+
+        Running gex_chart.py as a separate process re-fetched and re-derived
+        everything. On 2026-08-27 the two ran 16 seconds apart, spot moved
+        4.6pts, and the CFD offset shifted with it — so the brief published a
+        flip of 28,966.9 and the chart drew 28,972.0, and every level on the
+        chart sat 5.1pts off its counterpart in the brief. Two files delivered
+        as one scan have to come from one computation.
+        """
+        try:
+            import gex_chart
+            i = sys.argv.index("--chart")
+            out = (sys.argv[i + 1] if len(sys.argv) > i + 1
+                   and not sys.argv[i + 1].startswith("--") else "/tmp/nas100-gex.svg")
+            c = gex_chart.collect(d=d, book="week")
+            gex_chart.render(c, out)
+            gex_chart.persist(c)
+            print(f"\n_[chart: {out}]_", file=sys.stderr)
+            return out
+        except Exception as e:
+            print(f"\n_[chart FAILED: {type(e).__name__}: {e}]_", file=sys.stderr)
+            return None
+
     if "--levels" in sys.argv:
+        if "--chart" in sys.argv:
+            _chart()
         print(markdown_levels_only(d)); sys.exit(0)
     if "--json" in sys.argv:
         d["level_board"], d["level_board_far"] = level_board(d)
@@ -814,8 +1184,62 @@ if __name__ == "__main__":
     else:
         text = markdown(d)
         print(text)
+        # Chart BEFORE the journal and the archive commit, for two reasons.
+        #
+        # 1. It writes research/chart-ladders/<stamp>.json, and sync_archive
+        #    carries that directory. Drawn last, the ladder was created after
+        #    the commit had already been made, so it was left untracked every
+        #    single scan and had to be committed by hand (2026-09-11, -09-14).
+        #    Writing a path the archive does not carry is D11's defect exactly.
+        # 2. It re-reads the option chain from the in-process cache. Running it
+        #    after the journal write and a push that retries means minutes can
+        #    pass first, and a lapsed cache sends it back to a rate-limited
+        #    CBOE — which is how the chart died on 09-15 and 09-16.
+        #
+        # It stays inside its own try/except, so a failed picture still cannot
+        # cost us the observation.
+        if "--chart" in sys.argv:
+            _chart()
         # Journal AFTER rendering, and never let a write failure break output.
         d.setdefault("level_board", level_board(d)[0])
-        res = journal.write(d, text)
-        if isinstance(res, dict):
+        # A scan run to VERIFY CODE is not an observation of the market.
+        #
+        # On 2026-08-27 five journal entries were written for one real scan:
+        # four came from re-running the brief while fixing the wall-label bugs.
+        # track.py's 15-minute dedupe collapses only the closest pair, so three
+        # would have entered the evidence as independent observations of a
+        # market state that was sampled once. Exactly the inflation the dedupe
+        # was built to stop, caused this time from the inside.
+        res = ({"_skipped": "no-journal"} if "--no-journal" in sys.argv
+               else journal.write(d, text))
+        if isinstance(res, dict) and "_error" in res:
             print(f"\n_[journal write failed: {res['_error']}]_", file=sys.stderr)
+        elif isinstance(res, dict):
+            print("\n_[journal skipped: --no-journal]_", file=sys.stderr)
+        else:
+            # Persist the archive immediately. The container is ephemeral, and
+            # a journal entry that is written but never pushed dies with it —
+            # silently, which is the worst kind. Nothing else commits it: the
+            # stop hook only asks. Scoped to the archive paths, never code.
+            try:
+                import sync_archive
+                r = sync_archive.sync()
+                if not r.get("ok"):
+                    print(f"\n_[ARCHIVE NOT SAVED: {r.get('why')} — commit by "
+                          f"hand or this scan is lost]_", file=sys.stderr)
+                elif r.get("committed") and not r.get("pushed"):
+                    # Committed locally but not on origin is the same outcome
+                    # as never running: the container is reclaimed and the
+                    # observation goes with it. This used to print as a quiet
+                    # `pushed=False` at the end of a successful-looking line,
+                    # which is exactly how it got missed.
+                    print(f"\n_[ARCHIVE NOT PUSHED: {r['committed']} file(s) "
+                          f"committed locally as {r.get('head')} but NOT on "
+                          f"origin — {r.get('why')}. This scan is lost unless "
+                          f"you push it by hand.]_", file=sys.stderr)
+                elif r.get("committed"):
+                    print(f"\n_[archive: {r['committed']} file(s) committed, "
+                          f"pushed=True ({r.get('head')})]_", file=sys.stderr)
+            except Exception as e:
+                print(f"\n_[ARCHIVE SYNC ERROR: {type(e).__name__}: {e}]_",
+                      file=sys.stderr)

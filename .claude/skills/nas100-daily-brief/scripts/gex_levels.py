@@ -18,7 +18,7 @@ import cboe_gex as G
 
 
 _CHAIN_CACHE = {}
-_CHAIN_TTL = 90          # seconds
+_CHAIN_TTL = 900         # seconds
 
 
 def load_combined(max_dte=45, _cache=True):
@@ -28,15 +28,42 @@ def load_combined(max_dte=45, _cache=True):
     rows for the per-strike bars, which loaded it again — four HTTP round trips
     to CBOE for one picture, and enough to earn a 429. The chain does not
     change inside a single scan, so serve it from a short TTL cache instead.
+
+    The cache is keyed by max_dte, and that alone did NOT stop the re-fetch.
+    build() takes the 45-day book and the chart draws the WEEK book, so the two
+    callers in one scan asked for keys 45 and 7, missed each other every single
+    time, and the picture cost a second full download of both chains. That is
+    what actually spent the rate-limit budget: the chart failed with HTTP 429 on
+    2026-09-15 and 2026-09-16 while the brief beside it succeeded.
+
+    A chain loaded for 45 days CONTAINS every row a 7-day load would return —
+    load_chain's only dte rule is `dte > max_dte -> drop`. So a cached superset
+    is served by filtering it, never by going back to CBOE. Downstream is
+    unchanged by this: bucket() re-applies `r["dte"] > dte_max` itself, so the
+    filter here is belt-and-braces rather than a new behaviour.
+
+    TTL is 900s, not 90s. The chart is drawn after the journal write, and a
+    90-second window could expire during that gap on a slow scan — a TTL that
+    lapses mid-scan reintroduces exactly the fetch it exists to prevent. The
+    chain is published on a delay and does not move within one scan.
     """
     import time
-    key = max_dte
-    if _cache and key in _CHAIN_CACHE:
-        ts, payload = _CHAIN_CACHE[key]
-        if time.time() - ts < _CHAIN_TTL:
-            return payload
+    now = time.time()
+    if _cache:
+        hit = _CHAIN_CACHE.get(max_dte)
+        if hit and now - hit[0] < _CHAIN_TTL:
+            return hit[1]
+        # No exact entry — any FRESHER-OR-EQUAL, WIDER book already in hand
+        # answers this request. Smallest adequate superset, so the filter does
+        # the least work.
+        for key in sorted(k for k in _CHAIN_CACHE if k > max_dte):
+            ts, payload = _CHAIN_CACHE[key]
+            if now - ts < _CHAIN_TTL:
+                rows, S_ndx, S_qqq, ratio, asof = payload
+                return ([r for r in rows if r["dte"] <= max_dte],
+                        S_ndx, S_qqq, ratio, asof)
     payload = _load_combined_uncached(max_dte)
-    _CHAIN_CACHE[key] = (time.time(), payload)
+    _CHAIN_CACHE[max_dte] = (time.time(), payload)
     return payload
 
 
@@ -191,6 +218,33 @@ def _nq_implied_cash(cash_close):
         return None, None
 
 
+# Two independent prints of the same index should agree within feed jitter.
+# 25pts on a ~29,400 index is 0.085% -- far above the few points that separate
+# two live sources, far below the 100pt+ gap a lagging feed opens up.
+CASH_DIVERGENCE_TOL = 25.0
+
+
+def _ndx_live_yahoo():
+    """An independent live NDX print, for cross-checking CBOE's. -> px or None.
+
+    CBOE's _NDX quote can carry a FRESH timestamp on a STALE price: on
+    2026-09-09 it returned last_trade_time 16 minutes old alongside 29,510.7
+    while the index was actually at 29,376 -- a value already below the same
+    quote's own reported session low. A timestamp check cannot see that, so the
+    board shifted every options level 128pts and inverted the regime call.
+    """
+    try:
+        u = ("https://query1.finance.yahoo.com/v8/finance/chart/"
+             "%5ENDX?range=1d&interval=5m")
+        req = urllib.request.Request(u, headers=G.UA)
+        with urllib.request.urlopen(req, timeout=20, context=ssl.create_default_context()) as r:
+            m = json.loads(r.read().decode())["chart"]["result"][0]["meta"]
+        px = m.get("regularMarketPrice")
+        return float(px) if px else None
+    except Exception:
+        return None
+
+
 def _cash_is_stale(quote, max_age_min=30):
     """-> (stale, age_minutes, last_trade_iso)."""
     ts = quote.get("last_trade_time")
@@ -214,6 +268,29 @@ def build(cfd_price, max_dte=45):
     stale, age_min, last_trade = _cash_is_stale(quote)
     basis = {"method": "live_cash", "ndx_reference": round(S_ndx, 1),
              "cash_last_trade": last_trade, "cash_age_min": age_min}
+
+    # A fresh timestamp does not make the PRICE fresh. Cross-check the value
+    # against an independent live print; when they disagree by more than feed
+    # jitter, CBOE's number is wrong however recent it claims to be.
+    ref = _ndx_live_yahoo()
+    if ref:
+        div = round(S_ndx - ref, 1)
+        basis["cash_divergence_vs_yahoo"] = div
+        if abs(div) > CASH_DIVERGENCE_TOL:
+            basis = {"method": "live_cash_divergence_corrected",
+                     "cbo_cash": round(S_ndx, 1),
+                     "ndx_reference": round(ref, 1),
+                     "cash_last_trade": last_trade, "cash_age_min": age_min,
+                     "cash_divergence_vs_yahoo": div,
+                     "note": (f"CBOE _NDX quoted {S_ndx:.1f} with a "
+                              f"{age_min:.0f} min old timestamp, but an "
+                              f"independent live print reads {ref:.1f} "
+                              f"({div:+.1f}). Anchored to the independent "
+                              f"print — a timestamp check cannot see a stale "
+                              f"VALUE, and the gap shifts every level below.")}
+            S_ndx = ref
+            stale = False
+
     if stale:
         implied, fut_move = _nq_implied_cash(S_ndx)
         if implied:
@@ -253,14 +330,49 @@ def build(cfd_price, max_dte=45):
              "buckets": {}}
 
     for label, dte in (("near_expiry_0_2dte", 2), ("this_week", 7), ("full_45dte", max_dte)):
-        pack = bucket(rows, S_ndx, dte, reprice=stale)
+        # ALWAYS reprice. `reprice=stale` selected these walls from CBOE's
+        # published greeks on any live session, while gamma_flip() next door
+        # reprices unconditionally — so the board printed a repriced flip beside
+        # published-greek walls, two numbers computed at two different spots.
+        # `stale` also ages the CASH QUOTE, which says nothing about when CBOE
+        # last recomputed the greeks: measured mid-session on 2026-09-10 with
+        # stale=False, the greeks were stamped 29.4pts away from live spot.
+        # That drift inflates the bin nearest CBOE's spot and turned put-wall
+        # selection into a 0.094bn near-tie the chart won by 0.461bn — the whole
+        # of D12. Six A/B builds on one chain: reprice=stale failed 3/3,
+        # reprice=True passed 3/3.
+        pack = bucket(rows, S_ndx, dte, reprice=True)
         if not pack:
             continue
         net = sum(p["net_gex"] for p in pack)
         above = [p for p in pack if p["strike"] > S_ndx]
         below = [p for p in pack if p["strike"] < S_ndx]
-        cw = max(above, key=lambda p: p["call_gex"], default=None)
-        pw = max(below, key=lambda p: p["put_gex"], default=None)
+        # A wall must be DOMINATED by the side it is named after.
+        #
+        # `max(below, key=put_gex)` finds the strike carrying the most put
+        # gamma below spot — but never checks whether puts actually dominate
+        # it. On 2026-08-27 that returned 29,291, which held 45,880 call OI
+        # against 10,432 put OI (4.4:1 calls) and net +0.742bn — the THIRD
+        # LARGEST POSITIVE strike on the board. The brief called it "heaviest
+        # floor this week, expect a bounce and a good long-sweep here" and the
+        # chart stamped C3 on the same row. One strike, two contradictory
+        # labels, and a long recommended off a call-gamma brake.
+        #
+        # NDX makes this the normal case rather than an edge case: it carries
+        # far less protective put open interest than SPX, so on many days NO
+        # strike below spot is put-dominated. The honest answer then is that
+        # there is no put wall on this chain — not to promote whichever
+        # call-heavy strike happens to hold the most puts.
+        cands_c = [p for p in above if p["call_gex"] > p["put_gex"]]
+        cands_p = [p for p in below if p["put_gex"] > p["call_gex"]]
+        cw = max(cands_c, key=lambda p: p["call_gex"], default=None)
+        pw = max(cands_p, key=lambda p: p["put_gex"], default=None)
+        # NOT walls, and must never be used as walls. These are literally
+        # "the strike with the most call/put open interest on that side" with
+        # no dominance test — the exact trap that produced D4 when `put_wall`
+        # was computed this way. The names are honest; keep them that way and
+        # do not build a "floor" or "ceiling" claim on top of them without
+        # checking which side actually dominates the strike.
         cwo = max(above, key=lambda p: p["call_oi"], default=None)
         pwo = max(below, key=lambda p: p["put_oi"], default=None)
         board["buckets"][label] = {
@@ -307,8 +419,11 @@ def build(cfd_price, max_dte=45):
                            "nas100": cfd(flip),
                            "spot_position": ("ABOVE flip — long gamma" if flip and S_ndx > flip
                                              else "BELOW flip — short gamma" if flip else None)}
-    basis["greeks"] = ("repriced_bs_at_current_spot" if stale
-                       else "cboe_published")
+    # Unconditional, because every number on this board now is. The flip always
+    # repriced; as of the D12 fix the buckets do too. Leaving this conditional
+    # would print `cboe_published` over repriced walls — the same class of defect
+    # as D12 itself, a label describing a computation that no longer happens.
+    basis["greeks"] = "repriced_bs_at_current_spot"
     near = [r for r in rows if r["dte"] <= 7 and r["src"] == "NDX"]
     mp = G.max_pain(near)
     board["max_pain_week"] = {"ndx": mp, "nas100": cfd(mp)}

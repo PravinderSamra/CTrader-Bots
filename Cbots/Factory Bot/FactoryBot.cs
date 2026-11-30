@@ -1,4 +1,15 @@
-// Factory Bot v1.3.2 (Vanessa Algo Bots)
+// Factory Bot v1.3.5 (Vanessa Algo Bots)
+// v1.3.5: every ClosePosition is now checked. A rejected close is logged X| and the
+// position is NOT recorded as dealt with - previously a rejected weekend close still
+// parked the position for Monday's reopen, which would have doubled it, and a rejected
+// queued exit was dropped from the queue so nothing would ever close it. Closes always
+// succeed in a backtest, so before/after backtest results should be identical.
+// v1.3.4: stale-tick alarm. Logging only. Shouts once (log line + red chart banner)
+// when a symbol stops ticking while its market is open, and once when it resumes.
+// Threshold set by "Stale Tick Alarm (minutes)"; 0 turns it off.
+// v1.3.3: diagnostics only, no change to any trading decision. Logs C| at startup
+// (Server.Time vs Server.TimeInUtc) and F| every minute from 15:00 New York on a
+// Friday, naming every term the weekend close depends on.
 // v1.3.2: logs R|gap when the laptop slept or went
 // offline for more than 5 minutes.
 // v1.3.1: fixed the save key (letters, digits, spaces only).
@@ -107,6 +118,9 @@ namespace cAlgo.Robots
             MinValue = 1)]
         public int DelayMinutes { get; set; }
 
+        [Parameter("Stale Tick Alarm (minutes, 0 = off)", Group = "Other", DefaultValue = 20, MinValue = 0)]
+        public int StaleMinutes { get; set; }
+
         [Parameter("Label", Group = "Other", DefaultValue = "BOLL")]
         public string Label { get; set; }
 
@@ -119,6 +133,8 @@ namespace cAlgo.Robots
             public RelativeStrengthIndex Rsi2;
             public AverageTrueRange Atr;
             public DateTime LastTick = DateTime.MinValue, OpenSince = DateTime.MinValue;
+            public bool Stale;                 // stale-tick alarm: already shouted for this spell
+            public double StalePeak;           // longest quiet spell in minutes, for the all-clear line
             public int EntryBar = -1;
         }
 
@@ -191,9 +207,15 @@ namespace cAlgo.Robots
                 bars.BarOpened += args => OnDailyBar(b);
             }
             Timer.Start(TimeSpan.FromMinutes(1));
-            Print("Factory Bot v1.3.2 started: {0} {1} {2} {3} {4} {5} {6}"
+            Print("Factory Bot v1.3.5 started: {0} {1} {2} {3} {4} {5} {6}"
                 + " weekend flat {7}", Label, Entry, EntryP, Filter, Exit,
                 ExitP, _books.Count, WeekendFlat);
+            // DIAGNOSTIC (2026-11-09): NewYork() assumes its argument is UTC. If Server.Time is not
+            // UTC every session test is wrong by that offset, and nothing else in the bot would say so.
+            Print("C|Server.Time {0:yyyy-MM-dd HH:mm:ss}|TimeInUtc {1:yyyy-MM-dd HH:mm:ss}|diff {2:F2}h"
+                + "|NewYork {3:ddd yyyy-MM-dd HH:mm}|WeekendFlat {4}",
+                Server.Time, Server.TimeInUtc, (Server.Time - Server.TimeInUtc).TotalHours,
+                NewYork(Server.Time), WeekendFlat);
             if (Live) Restore();
         }
 
@@ -468,6 +490,21 @@ namespace cAlgo.Robots
 
         private double MoneyPerUnit(Symbol s) => s.TickValue / s.TickSize;
 
+        // ---------------- checked close ----------------
+        // Every close goes through here. A rejected close is logged as X| and returns
+        // false, and the caller must NOT record the position as dealt with. In a
+        // backtest ClosePosition always succeeds, so this changes nothing there - a
+        // before/after backtest should match exactly.
+        private bool Close(Position p, string why)
+        {
+            var r = ClosePosition(p);
+            if (r != null && r.IsSuccessful) return true;
+            Print("X|{0}|{1}|{2:yyyy-MM-dd HH:mm}|close REJECTED ({3}): {4}",
+                p.Label, p.SymbolName, Server.Time, why,
+                r == null ? "null result" : (r.Error.HasValue ? r.Error.Value.ToString() : "unknown"));
+            return false;
+        }
+
         // Share of one full-size position, stored in the trade comment.
         private static double Weight(Position q)
         {
@@ -530,8 +567,8 @@ namespace cAlgo.Robots
             var m2 = tgt.HasValue ? p.ModifyTakeProfitPrice(tgt) : m1;
             if (m1 == null || !m1.IsSuccessful || m2 == null || !m2.IsSuccessful)
             {
-                Print("X|{0}|{1}|could not set stop/target, closed", Label, s.Name);
-                ClosePosition(p);
+                Print("X|{0}|{1}|could not set stop/target, closing", Label, s.Name);
+                Close(p, "no stop/target");
                 return;
             }
             b.EntryBar = o.T;
@@ -598,8 +635,8 @@ namespace cAlgo.Robots
                 && (o.Tp <= 0 || (m2 != null && m2.IsSuccessful));
             if (!ok)
             {
-                Print("X|{0}|{1}|could not set stop/target, closed", Label, s.Name);
-                ClosePosition(p);
+                Print("X|{0}|{1}|could not set stop/target, closing", Label, s.Name);
+                Close(p, "no stop/target");
                 b.EntryBar = -1;
                 return;
             }
@@ -607,6 +644,27 @@ namespace cAlgo.Robots
             Print("W|{0}|{1}|{2}|{3:yyyy-MM-dd HH:mm}|reopened|{4}|{5}|SL {6}",
                 p.Id, Label, s.Name, p.EntryTime, p.VolumeInUnits,
                 p.EntryPrice, p.StopLoss);
+        }
+
+        // DIAGNOSTIC (2026-11-09, logging only - decides nothing, and runs whether or not
+        // WeekendFlat is set so the setting itself is visible). From 15:00 New York each Friday,
+        // print every term WeekendCheck depends on.
+        private void WeekendDiag()
+        {
+            var ny = NewYork(Server.Time);
+            if (ny.DayOfWeek != DayOfWeek.Friday || ny.Hour < 15) return;
+            var diag = new List<string>();
+            foreach (var p in Positions.Where(q => q.Label == Label))
+            {
+                var b = _books.FirstOrDefault(x => x.Sym.Name == p.SymbolName);
+                diag.Add(b == null ? p.SymbolName + ":no-book"
+                    : string.Format("{0}:tradable={1},friday={2},lastTick={3:F1}m",
+                        p.SymbolName, Tradable(b), FridayClose(b),
+                        (Server.Time - b.LastTick).TotalMinutes));
+            }
+            Print("F|{0:yyyy-MM-dd HH:mm}|ny {1:ddd HH:mm}|flat {2}|{3}",
+                Server.Time, ny, WeekendFlat,
+                diag.Count == 0 ? "no open positions" : string.Join(" ", diag));
         }
 
         private void WeekendCheck()
@@ -621,18 +679,24 @@ namespace cAlgo.Robots
                 _queue.RemoveAll(x => x.B == b);
                 if (exiting)
                 {
+                    var xSym = p.SymbolName;
+                    if (!Close(p, "exit rule")) continue;        // retried next minute
                     Print("C|{0}|{1}|{2:yyyy-MM-dd HH:mm}|exit rule",
-                        Label, p.SymbolName, Server.Time);
-                    ClosePosition(p);
+                        Label, xSym, Server.Time);
                     b.EntryBar = -1;
                     continue;
                 }
+                // v1.3.5: read the details, CLOSE, and only park it once confirmed. The old
+                // order parked it first, so a rejected close left the position open AND queued
+                // to reopen on Monday - a double position.
+                var wSym = p.SymbolName; var wUnits = p.VolumeInUnits;
+                var wSl = p.StopLoss ?? 0; var wTp = p.TakeProfit ?? 0;
+                var wW = Weight(p); var wBar = b.EntryBar;
+                if (!Close(p, "weekend")) continue;              // retried every minute until it works
                 _parked.Add(new Order { B = b, Reopen = true,
-                    Units = p.VolumeInUnits, Sl = p.StopLoss ?? 0,
-                    Tp = p.TakeProfit ?? 0, W = Weight(p), EntryBar = b.EntryBar });
+                    Units = wUnits, Sl = wSl, Tp = wTp, W = wW, EntryBar = wBar });
                 Print("W|{0}|{1}|{2:yyyy-MM-dd HH:mm}|closed for the weekend",
-                    Label, p.SymbolName, Server.Time);
-                ClosePosition(p);
+                    Label, wSym, Server.Time);
                 b.EntryBar = -1;
                 Save();
             }
@@ -652,9 +716,58 @@ namespace cAlgo.Robots
             _lastBeat = now;
         }
 
+        // ---------------- stale-tick alarm (live only) ----------------
+        // The bot cannot trade a market it cannot see: Tradable() is false while a symbol's
+        // ticks are stale, so entries, exits and the weekend close all wait. On 12 Nov 2026
+        // the feed died at 17:58 UTC in the middle of the session and nothing said so until
+        // Monday's log was read. This shouts once when a symbol goes quiet while its market
+        // is open, puts a red banner on the chart, and shouts once when ticks come back.
+        // Logging only - it decides nothing and sends no orders.
+        private void TickWatch()
+        {
+            if (!Live || StaleMinutes <= 0) return;
+            var loud = new List<string>();
+            foreach (var b in _books)
+            {
+                if (b.LastTick == DateTime.MinValue) continue;        // never ticked yet
+                bool open;
+                try { open = b.Sym.MarketHours.IsOpened(); } catch { open = true; }
+                double quiet = (Server.Time - b.LastTick).TotalMinutes;
+
+                if (open && quiet >= StaleMinutes)
+                {
+                    b.StalePeak = Math.Max(b.StalePeak, quiet);
+                    loud.Add(string.Format("{0} {1:F0}m", b.Sym.Name, quiet));
+                    if (!b.Stale)
+                    {
+                        b.Stale = true;
+                        Print("ALARM|{0}|{1:yyyy-MM-dd HH:mm}|no ticks for {2:F0} minutes while the"
+                            + " market is open|this bot cannot trade it - restart cTrader",
+                            b.Sym.Name, Server.Time, quiet);
+                    }
+                }
+                else if (b.Stale && quiet < 2)
+                {
+                    Print("ALARM|{0}|{1:yyyy-MM-dd HH:mm}|ticks resumed, quiet for {2:F0} minutes",
+                        b.Sym.Name, Server.Time, b.StalePeak);
+                    b.Stale = false;
+                    b.StalePeak = 0;
+                }
+            }
+            if (Chart == null) return;
+            if (loud.Count > 0)
+                Chart.DrawStaticText("staleTick", "FEED STALE: " + string.Join(", ", loud)
+                    + "\nthis bot cannot trade - restart cTrader",
+                    VerticalAlignment.Top, HorizontalAlignment.Center, Color.Red);
+            else
+                Chart.RemoveObject("staleTick");
+        }
+
         protected override void OnTimer()
         {
             Heartbeat();
+            TickWatch();
+            WeekendDiag();
             if (WeekendFlat) WeekendCheck();
             foreach (var o in _queue.Where(x => x.Due <= Server.Time
                 && Tradable(x.B) && !(WeekendFlat && FridayClose(x.B))).ToList())
@@ -664,8 +777,11 @@ namespace cAlgo.Robots
                 if (o.Close)
                 {
                     var p = PosOf(o.B);
-                    if (p != null) { Print("C|{0}|{1}|{2:yyyy-MM-dd HH:mm}|exit rule",
-                        Label, o.B.Sym.Name, Server.Time); ClosePosition(p); }
+                    // v1.3.5: the order was already removed from the queue, so a rejected close
+                    // would silently drop the exit. Put it back and retry next minute.
+                    if (p != null && !Close(p, "exit rule")) { _queue.Add(o); continue; }
+                    if (p != null) Print("C|{0}|{1}|{2:yyyy-MM-dd HH:mm}|exit rule",
+                        Label, o.B.Sym.Name, Server.Time);
                     o.B.EntryBar = -1;
                     continue;
                 }

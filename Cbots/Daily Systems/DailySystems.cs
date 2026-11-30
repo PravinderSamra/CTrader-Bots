@@ -1,4 +1,15 @@
-// Daily Systems cBot v1.4.2 (Vanessa Algo Bots)
+// Daily Systems cBot v1.4.5 (Vanessa Algo Bots)
+// v1.4.5: every ClosePosition is now checked. A rejected close is logged X| and the
+// position is NOT recorded as dealt with - previously a rejected weekend close still
+// parked the position for Monday's reopen, which would have doubled it, and a rejected
+// queued exit was dropped from the queue so nothing would ever close it. Closes always
+// succeed in a backtest, so before/after backtest results should be identical.
+// v1.4.4: stale-tick alarm. Logging only. Shouts once (log line + red chart banner)
+// when a symbol stops ticking while its market is open, and once when it resumes.
+// Threshold set by "Stale Tick Alarm (minutes)"; 0 turns it off.
+// v1.4.3: diagnostics only, no change to any trading decision. Logs C| at startup
+// (Server.Time vs Server.TimeInUtc) and F| every minute from 15:00 New York on a
+// Friday, naming every term the weekend close depends on.
 // v1.4.2: logs R|gap when the laptop slept or went offline for more than 5 minutes.
 // v1.4.1: fixed the save key (cTrader allows letters, digits and spaces only).
 // v1.4: crash-safe. Live only (not in backtests), the bot saves its
@@ -73,6 +84,9 @@ namespace cAlgo.Robots
         [Parameter("Order Delay (minutes)", Group = "Other", DefaultValue = 60, MinValue = 1)]
         public int DelayMinutes { get; set; }
 
+        [Parameter("Stale Tick Alarm (minutes, 0 = off)", Group = "Other", DefaultValue = 20, MinValue = 0)]
+        public int StaleMinutes { get; set; }
+
         [Parameter("Label", Group = "Other", DefaultValue = "DSY")]
         public string Label { get; set; }
 
@@ -84,6 +98,8 @@ namespace cAlgo.Robots
             public RelativeStrengthIndex Rsi2;
             public AverageTrueRange Atr20;
             public DateTime LastTick = DateTime.MinValue, OpenSince = DateTime.MinValue;
+            public bool Stale;                 // stale-tick alarm: already shouted for this spell
+            public double StalePeak;           // longest quiet spell in minutes, for the all-clear line
         }
 
         private class Action
@@ -155,7 +171,13 @@ namespace cAlgo.Robots
                 if (args.Position.Label != null && args.Position.Label.StartsWith(Label + "-")) _closedCum += args.Position.NetProfit;
             };
             Timer.Start(TimeSpan.FromMinutes(1));
-            Print("Daily Systems v1.4.2 started: {0} symbols, notional ${1} per position.", _books.Count, Notional);
+            Print("Daily Systems v1.4.5 started: {0} symbols, notional ${1} per position.", _books.Count, Notional);
+            // DIAGNOSTIC (2026-11-09): NewYork() assumes its argument is UTC. If Server.Time is not
+            // UTC every session test is wrong by that offset, and nothing else in the bot would say so.
+            Print("C|Server.Time {0:yyyy-MM-dd HH:mm:ss}|TimeInUtc {1:yyyy-MM-dd HH:mm:ss}|diff {2:F2}h"
+                + "|NewYork {3:ddd yyyy-MM-dd HH:mm}|WeekendFlat {4}",
+                Server.Time, Server.TimeInUtc, (Server.Time - Server.TimeInUtc).TotalHours,
+                NewYork(Server.Time), WeekendFlat);
             if (Live) Restore();
         }
 
@@ -426,6 +448,21 @@ namespace cAlgo.Robots
 
         private Book BookOf(Position p) => _books.FirstOrDefault(x => x.Sym.Name == p.SymbolName);
 
+        // ---------------- checked close ----------------
+        // Every close goes through here. A rejected close is logged as X| and returns
+        // false, and the caller must NOT record the position as dealt with. In a
+        // backtest ClosePosition always succeeds, so this changes nothing there - a
+        // before/after backtest should match exactly.
+        private bool Close(Position p, string why)
+        {
+            var r = ClosePosition(p);
+            if (r != null && r.IsSuccessful) return true;
+            Print("X|{0}|{1}|{2:yyyy-MM-dd HH:mm}|close REJECTED ({3}): {4}",
+                p.Label, p.SymbolName, Server.Time, why,
+                r == null ? "null result" : (r.Error.HasValue ? r.Error.Value.ToString() : "unknown"));
+            return false;
+        }
+
         // Live only: log any gap in the timer (laptop asleep or offline).
         private DateTime _lastBeat = DateTime.MinValue;
         private void Heartbeat()
@@ -440,9 +477,57 @@ namespace cAlgo.Robots
             _lastBeat = now;
         }
 
+        // ---------------- stale-tick alarm (live only) ----------------
+        // The bot cannot trade a market it cannot see: Tradable() is false while a symbol's
+        // ticks are stale, so entries, exits and the weekend close all wait. On 12 Nov 2026
+        // the feed died at 17:58 UTC in the middle of the session and nothing said so until
+        // Monday's log was read. This shouts once when a symbol goes quiet while its market
+        // is open, puts a red banner on the chart, and shouts once when ticks come back.
+        // Logging only - it decides nothing and sends no orders.
+        private void TickWatch()
+        {
+            if (!Live || StaleMinutes <= 0) return;
+            var loud = new List<string>();
+            foreach (var b in _books)
+            {
+                if (b.LastTick == DateTime.MinValue) continue;        // never ticked yet
+                bool open;
+                try { open = b.Sym.MarketHours.IsOpened(); } catch { open = true; }
+                double quiet = (Server.Time - b.LastTick).TotalMinutes;
+
+                if (open && quiet >= StaleMinutes)
+                {
+                    b.StalePeak = Math.Max(b.StalePeak, quiet);
+                    loud.Add(string.Format("{0} {1:F0}m", b.Sym.Name, quiet));
+                    if (!b.Stale)
+                    {
+                        b.Stale = true;
+                        Print("ALARM|{0}|{1:yyyy-MM-dd HH:mm}|no ticks for {2:F0} minutes while the"
+                            + " market is open|this bot cannot trade it - restart cTrader",
+                            b.Sym.Name, Server.Time, quiet);
+                    }
+                }
+                else if (b.Stale && quiet < 2)
+                {
+                    Print("ALARM|{0}|{1:yyyy-MM-dd HH:mm}|ticks resumed, quiet for {2:F0} minutes",
+                        b.Sym.Name, Server.Time, b.StalePeak);
+                    b.Stale = false;
+                    b.StalePeak = 0;
+                }
+            }
+            if (Chart == null) return;
+            if (loud.Count > 0)
+                Chart.DrawStaticText("staleTick", "FEED STALE: " + string.Join(", ", loud)
+                    + "\nthis bot cannot trade - restart cTrader",
+                    VerticalAlignment.Top, HorizontalAlignment.Center, Color.Red);
+            else
+                Chart.RemoveObject("staleTick");
+        }
+
         protected override void OnTimer()
         {
             Heartbeat();
+            TickWatch();
             var day = PragueDay(Server.Time);
             double botEq = _closedCum + Mine.Sum(p => p.NetProfit);
             if (day != _day)
@@ -458,10 +543,32 @@ namespace cAlgo.Robots
                 Print("G|{0:yyyy-MM-dd HH:mm}|daily guard hit {1:F0}, closing all", Server.Time, botEq - _dayStartEq);
             }
             if (_haltedDay == day)
-                foreach (var p in Mine.ToList()) { var bk = BookOf(p); if (bk != null && Tradable(bk)) ClosePosition(p); }
+                foreach (var p in Mine.ToList()) { var bk = BookOf(p); if (bk != null && Tradable(bk)) Close(p, "daily guard"); }
 
             var ny = NewYork(Server.Time);
-            if (WeekendFlat && ny.DayOfWeek == DayOfWeek.Friday && ny.Hour * 60 + ny.Minute >= 15 * 60 + 30)
+            bool fridayWindow = ny.DayOfWeek == DayOfWeek.Friday && ny.Hour * 60 + ny.Minute >= 15 * 60 + 30;
+
+            // DIAGNOSTIC (2026-11-09, logging only - decides nothing). From 15:00 New York each
+            // Friday, print every term the weekend close depends on, so a close that does not
+            // happen says WHY instead of leaving a hole in the log.
+            if (ny.DayOfWeek == DayOfWeek.Friday && ny.Hour >= 15)
+            {
+                var diag = new List<string>();
+                foreach (var p in Mine)
+                {
+                    var bk = BookOf(p);
+                    diag.Add(bk == null ? p.SymbolName + ":no-book"
+                        : string.Format("{0}:tradable={1},lastTick={2:F1}m,open={3:F0}m",
+                            p.SymbolName, Tradable(bk),
+                            (Server.Time - bk.LastTick).TotalMinutes,
+                            (Server.Time - bk.OpenSince).TotalMinutes));
+                }
+                Print("F|{0:yyyy-MM-dd HH:mm}|ny {1:ddd HH:mm}|flat {2}|window {3}|{4}",
+                    Server.Time, ny, WeekendFlat, fridayWindow,
+                    diag.Count == 0 ? "no open positions" : string.Join(" ", diag));
+            }
+
+            if (WeekendFlat && fridayWindow)
             {
                 foreach (var p in Mine.ToList())       // retried every minute until each market can be closed
                 {
@@ -469,10 +576,15 @@ namespace cAlgo.Robots
                     if (b == null || !Tradable(b)) continue;
                     DateTime st;
                     var sig = _sig.TryGetValue(p.Id, out st) ? st : b.D.OpenTimes[Math.Max(0, b.D.OpenTimes.GetIndexByTime(p.EntryTime) - 1)];
-                    _parked.Add(new Action { B = b, Sys = p.Label[p.Label.Length - 1], Side = p.TradeType, Reopen = true, Units = p.VolumeInUnits,
-                        Sl = p.StopLoss ?? 0, Tp = p.TakeProfit ?? 0, Sig = sig });
-                    Print("W|{0}|{1}|{2:yyyy-MM-dd HH:mm}|closed for the weekend", p.Label, p.SymbolName, Server.Time);
-                    ClosePosition(p);
+                    // v1.4.5: read the position's details, then CLOSE, and only park it once the
+                    // close is confirmed. The old order parked it first, so a rejected close left
+                    // the position open AND queued to reopen on Monday - a double position.
+                    var wLbl = p.Label; var wSym = p.SymbolName; var wUnits = p.VolumeInUnits;
+                    var wSl = p.StopLoss ?? 0; var wTp = p.TakeProfit ?? 0; var wSide = p.TradeType;
+                    if (!Close(p, "weekend")) continue;          // retried every minute until it works
+                    _parked.Add(new Action { B = b, Sys = wLbl[wLbl.Length - 1], Side = wSide, Reopen = true, Units = wUnits,
+                        Sl = wSl, Tp = wTp, Sig = sig });
+                    Print("W|{0}|{1}|{2:yyyy-MM-dd HH:mm}|closed for the weekend", wLbl, wSym, Server.Time);
                     Save();
                 }
             }
@@ -483,7 +595,9 @@ namespace cAlgo.Robots
                 if (a.Close)
                 {
                     var p = PosOf(a.B, a.Sys);
-                    if (p != null) ClosePosition(p);
+                    // v1.4.5: the action was already removed from the queue above, so a rejected
+                    // close would silently drop the exit. Put it back and retry next minute.
+                    if (p != null && !Close(p, "exit rule")) _queue.Add(a);
                     continue;
                 }
                 Open(a, day);
@@ -536,12 +650,12 @@ namespace cAlgo.Robots
             var p = res.Position;
             _sig[p.Id] = a.Reopen ? a.Sig : b.D.OpenTimes[a.T];
             var m1 = sl.HasValue ? p.ModifyStopLossPrice(sl) : null;
-            if (m1 == null) { Print("X|{0}|{1}|{2:yyyy-MM-dd}|no stop, closed", tag, name, b.D.OpenTimes[a.T]); ClosePosition(p); return; }
+            if (m1 == null) { Print("X|{0}|{1}|{2:yyyy-MM-dd}|no stop, closing", tag, name, b.D.OpenTimes[a.T]); Close(p, "no stop"); return; }
             var m2 = tp.HasValue ? p.ModifyTakeProfitPrice(tp) : m1;
             if (!m1.IsSuccessful || !m2.IsSuccessful)
             {
-                Print("X|{0}|{1}|{2:yyyy-MM-dd}|could not set stop/target, closed", tag, name, b.D.OpenTimes[a.T]);
-                ClosePosition(p);
+                Print("X|{0}|{1}|{2:yyyy-MM-dd}|could not set stop/target, closing", tag, name, b.D.OpenTimes[a.T]);
+                Close(p, "no stop/target");
                 return;
             }
             Print("O|{0}|{1}|{2}|{3:yyyy-MM-dd HH:mm}|{4}|{5}|{6:F2}|{7}|{8}", p.Id, tag, name, p.EntryTime, p.TradeType,

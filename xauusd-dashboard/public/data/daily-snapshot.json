@@ -1,117 +1,87 @@
 {
-  "generatedAt": "2026-08-25T12:28:59.040Z",
+  "generatedAt": "2026-11-27T23:50:41.671Z",
   "yields": {
-    "US10Y": 4.74,
-    "US2Y": 4.24,
-    "realYield10Y": 2.4,
-    "realYield5Y": 2.09,
-    "curve2s10s": 50,
-    "breakeven10Y": 2.32,
-    "breakeven5Y": 2.32,
-    "forward5y5y": 2.32,
+    "US10Y": 4.85,
+    "US2Y": 4.61,
+    "realYield10Y": 2.73,
+    "realYield5Y": 2.52,
+    "curve2s10s": 24,
+    "breakeven10Y": 2.15,
+    "breakeven5Y": 2.16,
+    "forward5y5y": 2.14,
     "dayOverDay": {
-      "US10Y": 0.05,
-      "US2Y": 0.05,
-      "realYield10Y": 0.05
+      "US10Y": -0.06,
+      "US2Y": -0.02,
+      "realYield10Y": -0.06
     }
   },
   "fedExpectations": {
-    "nextMeeting": "2026-09-16",
+    "nextMeeting": "2026-12-09",
     "probCut": 0,
-    "probHold": 80,
-    "probHike": 20
+    "probHold": 0,
+    "probHike": 100
   },
   "marketVolatility": {
-    "GVZ": 27.29,
-    "VIX": 15.13
+    "GVZ": 35.84,
+    "VIX": 26.8
   },
   "positioning": {
-    "cotNetLong": 219495,
-    "cotWoWChange": 4639,
-    "crowding": "CROWDED_LONG",
-    "reportDate": "2026-08-18T00:00:00.000",
-    "openInterest": 561817,
-    "openInterestChange": -2768
+    "cotNetLong": 157208,
+    "cotWoWChange": -24469,
+    "crowding": "NEUTRAL",
+    "reportDate": "2026-11-17T00:00:00.000",
+    "openInterest": 569022,
+    "openInterestChange": 22541
   },
   "etfFlows": {
-    "gldTonnes": 874.1,
-    "gldWoWChange": 1.1,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1114.9,
+    "gldWoWChange": -5,
+    "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 4636.775,
-    "XAGUSD": 67.9665,
-    "EURUSD": 1.16639,
-    "USDJPY": 159.248,
-    "USDCHF": 0.80263,
-    "USDCNH": 6.71944,
-    "GBPUSD": 1.36337,
-    "USDCAD": 1.38607,
-    "USDSEK": 9.48584,
-    "US500": 7691.1,
-    "GER40": 26300.15,
-    "UK100": 10862.45,
-    "ADR_14day": 99.9,
-    "ADR_usedToday": 78.6,
-    "goldSilverRatio": 68.2
+    "XAUUSD": 3654.62,
+    "XAGUSD": 43.743,
+    "EURUSD": 1.09325,
+    "USDJPY": 159.5765,
+    "USDCHF": 0.83626,
+    "USDCNH": 6.65505,
+    "GBPUSD": 1.30951,
+    "USDCAD": 1.42494,
+    "USDSEK": 10.26528,
+    "US500": 7295.9,
+    "GER40": 25497.8,
+    "UK100": 10728.25,
+    "ADR_14day": 110.7,
+    "ADR_usedToday": 127.7,
+    "goldSilverRatio": 83.5
   },
   "dollarLiquidity": {
-    "stlfsi": -0.8285,
-    "nfci": -0.559
+    "stlfsi": -0.0697,
+    "nfci": -0.444
   },
   "geopoliticalRisk": {
-    "gpr": 152.7,
-    "gprDate": "2026-07"
+    "gpr": 150.5,
+    "gprDate": "2026-10"
   },
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "Iran war makes multibillion-dollar Tanzania LNG more attractive, Equinor says - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-08-25T09:08:55.000Z",
-      "hoursAgo": 3.3
-    },
-    {
-      "headline": "Treasury yields steady as traders await more economic data",
+      "headline": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
       "source": "CNBC",
-      "publishedAt": "2026-08-25T07:48:57.000Z",
-      "hoursAgo": 4.7
+      "publishedAt": "2026-11-27T11:00:01.000Z",
+      "hoursAgo": 12.8
     },
     {
-      "headline": "European shares climb on Iran sanctions relief, defence gains - Reuters",
+      "headline": "Gold pares gains as Fed-hike risks linger, eyes first weekly rise in three weeks - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-08-25T07:33:44.000Z",
-      "hoursAgo": 4.9
+      "publishedAt": "2026-11-27T03:28:00.000Z",
+      "hoursAgo": 20.4
     },
     {
-      "headline": "United States sanctions oil trader Wellbred over Iran links - Reuters",
+      "headline": "Australia sanctions alleged Iranian agents suspected of directing antisemitic attacks - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-08-25T03:40:00.000Z",
-      "hoursAgo": 8.8
-    },
-    {
-      "headline": "Gold slips on profit-taking after rally to over three-month high - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-08-25T02:10:00.000Z",
-      "hoursAgo": 10.3
-    },
-    {
-      "headline": "Dollar edges higher as investors weigh Iran sanctions, Treasury buybacks - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-08-25T01:31:00.000Z",
-      "hoursAgo": 11
-    },
-    {
-      "headline": "Investors shrug off US sanctions plan for Iran, bitcoin powers on - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-08-25T01:26:00.000Z",
-      "hoursAgo": 11
-    },
-    {
-      "headline": "Oil hits one-week low as investors shrug off US sanctions on Iran - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-08-25T01:16:00.000Z",
-      "hoursAgo": 11.2
+      "publishedAt": "2026-11-27T03:17:00.000Z",
+      "hoursAgo": 20.6
     }
   ],
   "briefing": null
