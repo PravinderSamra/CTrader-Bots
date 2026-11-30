@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:51:08.141Z",
+  "generatedAt": "2026-11-30T20:15:30.808Z",
   "yields": {
     "US10Y": 4.85,
     "US2Y": 4.61,
@@ -34,26 +34,26 @@
     "openInterestChange": 22541
   },
   "etfFlows": {
-    "gldTonnes": 1120.2,
-    "gldWoWChange": 5.3,
+    "gldTonnes": 1122.9,
+    "gldWoWChange": 2.7,
     "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3637.34,
-    "XAGUSD": 43.183,
-    "EURUSD": 1.08702,
-    "USDJPY": 159.7085,
-    "USDCHF": 0.84253,
-    "USDCNH": 6.65288,
-    "GBPUSD": 1.30261,
-    "USDCAD": 1.42758,
-    "USDSEK": 10.31018,
-    "US500": 7352,
-    "GER40": 25474.15,
-    "UK100": 10737.05,
+    "XAUUSD": 3628.47,
+    "XAGUSD": 42.992,
+    "EURUSD": 1.08859,
+    "USDJPY": 159.527,
+    "USDCHF": 0.8415,
+    "USDCNH": 6.6516,
+    "GBPUSD": 1.3039,
+    "USDCAD": 1.42803,
+    "USDSEK": 10.29159,
+    "US500": 7345.2,
+    "GER40": 25461.75,
+    "UK100": 10742.05,
     "ADR_14day": 114.2,
     "ADR_usedToday": 96.2,
-    "goldSilverRatio": 84.2
+    "goldSilverRatio": 84.4
   },
   "dollarLiquidity": {
     "stlfsi": -0.0697,
@@ -64,6 +64,25 @@
     "gprDate": "2026-10"
   },
   "economicCalendar": [],
-  "newsItems": [],
+  "newsItems": [
+    {
+      "headline": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "source": "CNBC",
+      "publishedAt": "2026-11-30T19:51:29.000Z",
+      "hoursAgo": 0.4
+    },
+    {
+      "headline": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982 - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-11-30T15:49:32.000Z",
+      "hoursAgo": 4.4
+    },
+    {
+      "headline": "Gold heads for third monthly drop on higher dollar, rate-hike bets - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-11-30T03:50:00.000Z",
+      "hoursAgo": 16.4
+    }
+  ],
   "briefing": null
 }

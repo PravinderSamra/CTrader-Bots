@@ -66,6 +66,65 @@
         "verdict": "UNSCORABLE",
         "signalVerdicts": []
       }
+    },
+    {
+      "at": "2026-11-30T20:15:37.047Z",
+      "londonTime": "20:15 GMT",
+      "mode": "CLOSED",
+      "price": 10742.05,
+      "stance": "LONG_FAVOURED",
+      "stanceLine": "Backdrop favours upside breaks — Past 13:30 with US futures +0.68% — the 14:30 US handoff argues for holding longs into the US open.",
+      "signals": [
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R9",
+          "text": "Past 13:30 with US futures +0.68% — the 14:30 US handoff argues for holding longs into the US open."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "FX",
+          "rule": "R10",
+          "text": "Sterling is at the 5th percentile of its 20-day range and falling — a weak-GBP tailwind for the index's dollar earners."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": 3,
+        "label": "BULLISH"
+      },
+      "orb": {
+        "orbHigh": 10765.7,
+        "orbLow": 10735.4,
+        "orbBrokenDirection": "DOWN",
+        "overnightHigh": 10768.6,
+        "overnightLow": 10727,
+        "priorDayHigh": 10742.7,
+        "priorDayLow": 10620.6,
+        "gapPct": 0.16,
+        "adr14": 142.3,
+        "adrUsedPct": 50
+      },
+      "outcome": {
+        "resolvedAt": "2026-11-30T20:15:38.871Z",
+        "fwd1hPct": null,
+        "fwd3hPct": null,
+        "toClosePct": 0,
+        "maxUpPct": 0,
+        "maxDownPct": 0,
+        "verdict": "UNSCORABLE",
+        "signalVerdicts": []
+      }
     }
   ]
 }
