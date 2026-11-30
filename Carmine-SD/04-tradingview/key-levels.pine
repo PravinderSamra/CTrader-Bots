@@ -23,6 +23,11 @@ labSizeIn   = input.string("Small", "Label size", options=["Tiny","Small","Norma
 lineWidth   = input.int(1, "Line width",  minval=1, maxval=4,  group=g0, display=display.none)
 styleIn     = input.string("Solid", "Line style", options=["Solid","Dashed","Dotted"], group=g0, display=display.none)
 extendBars  = input.int(3, "Extend right (bars)", minval=0, maxval=50, group=g0, display=display.none)
+labelStep   = input.int(6, "Stagger coincident labels (bars)", minval=0, maxval=40, group=g0,
+     tooltip="When two levels sit at the same price their labels would print on top of each other — "
+             "the 5m and 15m opening range share a high whenever it is set in the first five minutes. "
+             "Each clashing label is pushed this many bars further right. Set to 0 to disable.",
+     display=display.none)
 
 lnStyle = styleIn == "Dashed" ? line.style_dashed : styleIn == "Dotted" ? line.style_dotted : line.style_solid
 labSize = labSizeIn == "Tiny" ? size.tiny : labSizeIn == "Normal" ? size.normal : labSizeIn == "Large" ? size.large : size.small
@@ -177,6 +182,8 @@ valids = array.from(true, true, true, pmValid, pmValid, oAValid, oAValid, oBVali
 // step levels settle once per day; the rest accumulate and may move their line
 steps  = array.from(true, true, true, false,   false,   false,   false,   false,   false)
 
+labelTol = syminfo.mintick * 4
+
 var line[]  lns = array.new_line(9,  na)
 var label[] lbs = array.new_label(9, na)
 
@@ -192,7 +199,15 @@ for i = 0 to 8
     px = array.get(prices, i)
     if array.get(shows, i) and array.get(valids, i) and not na(px)
         col = array.get(cols, i)
-        x2  = bar_index + extendBars
+        // Push a label right once for each earlier level at the same price, so
+        // coincident labels cannot stack. Normally bump is 0 and nothing moves.
+        bump = 0
+        if i > 0
+            for j = 0 to i - 1
+                pj = array.get(prices, j)
+                if array.get(shows, j) and array.get(valids, j) and not na(pj) and math.abs(pj - px) <= labelTol
+                    bump += 1
+        x2  = bar_index + extendBars + bump * labelStep
         ln  = array.get(lns, i)
         float y = px
         if na(ln)
