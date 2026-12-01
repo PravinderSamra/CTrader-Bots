@@ -1,9 +1,24 @@
+TRADEZELLA TEMPLATES - ES FUTURES
+=================================
+
+Two templates. The first goes in the Daily Journal, once per day.
+The second goes on each trade, as a trade note.
+
+Copy from this file rather than from chat: pasting from a chat code block
+makes TradeZella create a code block, which will not accept an image.
+If it ever happens again, paste with Ctrl+Shift+V (Cmd+Shift+V on Mac).
+
+
+-------------------------------------------------------------------
+1. DAILY JOURNAL  -  one per day
+-------------------------------------------------------------------
+
 ES : [DATE]
 
 --- BEFORE THE OPEN ---
 Trend (D/4H): up / down / flat
 Market state: balanced / imbalanced
-Yesterday's zones: demand held / demand failed / supply held / supply failed
+Yesterday's zones: demand held / demand failed / supply held / supply failed / none tested
 News (ForexFactory): 
 Key level: 
 Scenario 1 (long): trigger ______ -> target ______
@@ -12,11 +27,56 @@ Scenario 2 (short): trigger ______ -> target ______
 --- AFTER THE CLOSE ---
 Reached level?: yes / no
 Level outcome: held / broke / neither
-Scenario triggered: 1 / 2 / neither
-Traded?: yes / no
+Scenario triggered: 1 / 2 / both / neither
+Traded?: yes / no        How many: 
+Day narrative: 
+Lesson: 
+
+
+-------------------------------------------------------------------
+2. TRADE NOTE  -  one per trade, attached to the trade record
+-------------------------------------------------------------------
+
+Direction: long / short
+Entry: 
+Stop: 
+Target: 
+Risk (points): 
+Planned R: 
+Required win rate:          (= 1 / (1 + R), as a percentage)
+MFE - best R reached while in the trade: 
+Result: 
+
 Strategy: 
 Plan followed?: yes / no
-Deviation: none / chased after missing entry / traded mid-range / was first buyer-seller / bought the breakout / took it without confirmation / other
-MAX R: 
+Deviation: none / traded counter-trend / chased after missing entry /
+  traded mid-range / was first buyer-seller / bought the breakout /
+  took it without confirmation / stop too tight for the level /
+  moved target mid-trade / wrong contract or size / other
+
+Tags applied: 
 Notes: 
-Visual Evidence: 
+Visual evidence: attached to trade record
+
+
+-------------------------------------------------------------------
+NOTES ON USE
+-------------------------------------------------------------------
+
+Required win rate = 1 / (1 + R). Quick reference:
+
+    R       needs better than
+    1:1          50.0%
+    2:1          33.3%
+    2.5:1        28.6%
+    3:1          25.0%
+    4:1          20.0%
+    5:1          16.7%
+    6:1          14.3%
+
+Anything you will want to COUNT later must be a tag, not prose.
+Reports filter on tags; they cannot read notes. "Counter-trend" in a
+sentence is invisible to the analytics, the same words as a tag are not.
+
+Log R rather than currency while the traded contract is not the
+intended one - R is the same on ES and MES, the dollar figure is 10x.
