@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-11-30T20:15:30.808Z",
+  "generatedAt": "2026-12-01T08:10:24.031Z",
   "yields": {
-    "US10Y": 4.85,
-    "US2Y": 4.61,
-    "realYield10Y": 2.73,
-    "realYield5Y": 2.52,
-    "curve2s10s": 24,
+    "US10Y": 4.94,
+    "US2Y": 4.69,
+    "realYield10Y": 2.79,
+    "realYield5Y": 2.58,
+    "curve2s10s": 25,
     "breakeven10Y": 2.15,
-    "breakeven5Y": 2.16,
-    "forward5y5y": 2.14,
+    "breakeven5Y": 2.17,
+    "forward5y5y": 2.13,
     "dayOverDay": {
-      "US10Y": -0.06,
-      "US2Y": -0.02,
-      "realYield10Y": -0.06
+      "US10Y": 0.09,
+      "US2Y": 0.08,
+      "realYield10Y": 0.06
     }
   },
   "fedExpectations": {
@@ -26,34 +26,34 @@
     "VIX": 23.81
   },
   "positioning": {
-    "cotNetLong": 157208,
-    "cotWoWChange": -24469,
+    "cotNetLong": 151385,
+    "cotWoWChange": -5823,
     "crowding": "NEUTRAL",
-    "reportDate": "2026-11-17T00:00:00.000",
-    "openInterest": 569022,
-    "openInterestChange": 22541
+    "reportDate": "2026-11-24T00:00:00.000",
+    "openInterest": 521746,
+    "openInterestChange": -47276
   },
   "etfFlows": {
-    "gldTonnes": 1122.9,
-    "gldWoWChange": 2.7,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1118.6,
+    "gldWoWChange": -4.3,
+    "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3628.47,
-    "XAGUSD": 42.992,
-    "EURUSD": 1.08859,
-    "USDJPY": 159.527,
-    "USDCHF": 0.8415,
-    "USDCNH": 6.6516,
-    "GBPUSD": 1.3039,
-    "USDCAD": 1.42803,
-    "USDSEK": 10.29159,
-    "US500": 7345.2,
-    "GER40": 25461.75,
-    "UK100": 10742.05,
-    "ADR_14day": 114.2,
-    "ADR_usedToday": 96.2,
-    "goldSilverRatio": 84.4
+    "XAUUSD": 3642.52,
+    "XAGUSD": 43.699,
+    "EURUSD": 1.09129,
+    "USDJPY": 159.775,
+    "USDCHF": 0.8384,
+    "USDCNH": 6.65445,
+    "GBPUSD": 1.30753,
+    "USDCAD": 1.42493,
+    "USDSEK": 10.24861,
+    "US500": 7360,
+    "GER40": 25522.05,
+    "UK100": 10770.75,
+    "ADR_14day": 112.6,
+    "ADR_usedToday": 64.7,
+    "goldSilverRatio": 83.4
   },
   "dollarLiquidity": {
     "stlfsi": -0.0697,
@@ -66,22 +66,46 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "SpaceX, others cut from Golden Dome software contracts, Bloomberg News reports - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-11-30T21:50:14.000Z",
+      "hoursAgo": 10.3
+    },
+    {
       "headline": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
       "source": "CNBC",
       "publishedAt": "2026-11-30T19:51:29.000Z",
-      "hoursAgo": 0.4
+      "hoursAgo": 12.3
+    },
+    {
+      "headline": "ECB's Lagarde urges governments to pick female central bankers - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-11-30T19:31:55.000Z",
+      "hoursAgo": 12.6
+    },
+    {
+      "headline": "Venezuela opposition targets $200 billion energy rebuild, eyes IMF-backed reserves boost - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-11-30T17:53:11.000Z",
+      "hoursAgo": 14.3
+    },
+    {
+      "headline": "Golden Pass LNG Train 2 unlikely to meet year-end completion target, sources say - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-11-30T17:26:19.000Z",
+      "hoursAgo": 14.7
     },
     {
       "headline": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982 - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-11-30T15:49:32.000Z",
-      "hoursAgo": 4.4
+      "hoursAgo": 16.3
     },
     {
-      "headline": "Gold heads for third monthly drop on higher dollar, rate-hike bets - Reuters",
+      "headline": "Cyber Monday sales reach up to $15.6 billion in US despite inflation woes, buoyed by new gadgets - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-11-30T03:50:00.000Z",
-      "hoursAgo": 16.4
+      "publishedAt": "2026-11-30T13:17:00.000Z",
+      "hoursAgo": 18.9
     }
   ],
   "briefing": null

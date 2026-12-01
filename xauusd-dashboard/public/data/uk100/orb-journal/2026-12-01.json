@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-01",
+  "entries": [
+    {
+      "at": "2026-12-01T08:10:28.650Z",
+      "londonTime": "08:10 GMT",
+      "mode": "ORB_FORMING",
+      "price": 10772.15,
+      "stance": "LONG_FAVOURED",
+      "stanceLine": "Backdrop favours upside breaks — Gap up in the bias direction with a tight overnight range — trend-day conditions; the first ORB break long carries the setup.",
+      "signals": [
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "GAP",
+          "rule": "R6",
+          "text": "Gap up in the bias direction with a tight overnight range — trend-day conditions; the first ORB break long carries the setup."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.29%) — the cross-market lean is up."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": 3,
+        "label": "BULLISH"
+      },
+      "orb": {
+        "orbHigh": null,
+        "orbLow": null,
+        "orbBrokenDirection": null,
+        "overnightHigh": 10783,
+        "overnightLow": 10731.3,
+        "priorDayHigh": 10768.6,
+        "priorDayLow": 10697.3,
+        "gapPct": 0.3,
+        "adr14": 138.4,
+        "adrUsedPct": 37
+      },
+      "outcome": null
+    }
+  ]
+}
