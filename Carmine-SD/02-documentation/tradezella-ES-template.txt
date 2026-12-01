@@ -1,16 +1,17 @@
-TRADEZELLA TEMPLATES - ES FUTURES
-=================================
+TRADEZELLA TEMPLATE - ES FUTURES
+================================
 
-Two templates. The first goes in the Daily Journal, once per day.
-The second goes on each trade, as a trade note.
+One template, for a TRADE NOTE (tied to the trade).
+Everything lives here. On a two-trade day, fill one per trade; the
+"before the open" block will be the same in both.
 
 Copy from this file rather than from chat: pasting from a chat code block
 makes TradeZella create a code block, which will not accept an image.
-If it ever happens again, paste with Ctrl+Shift+V (Cmd+Shift+V on Mac).
+If it happens anyway, paste with Ctrl+Shift+V (Cmd+Shift+V on Mac).
 
 
 -------------------------------------------------------------------
-1. DAILY JOURNAL  -  one per day
+TRADE NOTE
 -------------------------------------------------------------------
 
 ES : [DATE]
@@ -24,26 +25,13 @@ Key level:
 Scenario 1 (long): trigger ______ -> target ______
 Scenario 2 (short): trigger ______ -> target ______
 
---- AFTER THE CLOSE ---
-Reached level?: yes / no
-Level outcome: held / broke / neither
-Scenario triggered: 1 / 2 / both / neither
-Traded?: yes / no        How many: 
-Day narrative: 
-Lesson: 
-
-
--------------------------------------------------------------------
-2. TRADE NOTE  -  one per trade, attached to the trade record
--------------------------------------------------------------------
-
+--- THE TRADE ---
 Direction: long / short
 Entry: 
 Stop: 
 Target: 
 Risk (points): 
-Planned R: 
-Required win rate:          (= 1 / (1 + R), as a percentage)
+Planned R:                  Required win rate: 
 MFE - best R reached while in the trade: 
 Result: 
 
@@ -53,17 +41,33 @@ Deviation: none / traded counter-trend / chased after missing entry /
   traded mid-range / was first buyer-seller / bought the breakout /
   took it without confirmation / stop too tight for the level /
   moved target mid-trade / wrong contract or size / other
-
 Tags applied: 
+
+--- AFTER THE CLOSE ---
+Reached level?: yes / no
+Level outcome: held / broke / neither
+Scenario triggered: 1 / 2 / both / neither
 Notes: 
 Visual evidence: attached to trade record
 
 
 -------------------------------------------------------------------
-NOTES ON USE
+OPTIONAL - DAYS WITH NO TRADE
 -------------------------------------------------------------------
 
-Required win rate = 1 / (1 + R). Quick reference:
+A trade note needs a trade, so a day you watch and stand aside leaves no
+record. Those days still test the levels. Four lines in the Daily Journal
+keeps them:
+
+ES : [DATE]  -  no trade
+Key level: 
+Level outcome: held / broke / not reached
+Why no trade: 
+
+
+-------------------------------------------------------------------
+REQUIRED WIN RATE  =  1 / (1 + R)
+-------------------------------------------------------------------
 
     R       needs better than
     1:1          50.0%
@@ -75,8 +79,9 @@ Required win rate = 1 / (1 + R). Quick reference:
     6:1          14.3%
 
 Anything you will want to COUNT later must be a tag, not prose.
-Reports filter on tags; they cannot read notes. "Counter-trend" in a
-sentence is invisible to the analytics, the same words as a tag are not.
+Reports filter on tags; they cannot read notes. "Counter-trend" written
+in a sentence is invisible to the analytics; the same words as a tag
+are not.
 
-Log R rather than currency while the traded contract is not the
-intended one - R is the same on ES and MES, the dollar figure is 10x.
+Log R rather than currency while the traded contract is not the intended
+one - R is identical on ES and MES, the dollar figure is 10x.
