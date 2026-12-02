@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-01T08:10:24.031Z",
+  "generatedAt": "2026-12-02T04:30:27.025Z",
   "yields": {
-    "US10Y": 4.94,
-    "US2Y": 4.69,
-    "realYield10Y": 2.79,
-    "realYield5Y": 2.58,
-    "curve2s10s": 25,
+    "US10Y": 4.93,
+    "US2Y": 4.74,
+    "realYield10Y": 2.78,
+    "realYield5Y": 2.59,
+    "curve2s10s": 19,
     "breakeven10Y": 2.15,
     "breakeven5Y": 2.17,
     "forward5y5y": 2.13,
     "dayOverDay": {
-      "US10Y": 0.09,
-      "US2Y": 0.08,
-      "realYield10Y": 0.06
+      "US10Y": -0.01,
+      "US2Y": 0.05,
+      "realYield10Y": -0.01
     }
   },
   "fedExpectations": {
@@ -22,8 +22,8 @@
     "probHike": 100
   },
   "marketVolatility": {
-    "GVZ": 31.78,
-    "VIX": 23.81
+    "GVZ": 30.34,
+    "VIX": 21.96
   },
   "positioning": {
     "cotNetLong": 151385,
@@ -34,79 +34,36 @@
     "openInterestChange": -47276
   },
   "etfFlows": {
-    "gldTonnes": 1118.6,
-    "gldWoWChange": -4.3,
-    "trend3W": "OUTFLOW"
+    "gldTonnes": 1131.8,
+    "gldWoWChange": 13.2,
+    "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3642.52,
-    "XAGUSD": 43.699,
-    "EURUSD": 1.09129,
-    "USDJPY": 159.775,
-    "USDCHF": 0.8384,
-    "USDCNH": 6.65445,
-    "GBPUSD": 1.30753,
-    "USDCAD": 1.42493,
-    "USDSEK": 10.24861,
-    "US500": 7360,
-    "GER40": 25522.05,
-    "UK100": 10770.75,
-    "ADR_14day": 112.6,
-    "ADR_usedToday": 64.7,
-    "goldSilverRatio": 83.4
+    "XAUUSD": 3600.06,
+    "XAGUSD": 43.059,
+    "EURUSD": 1.08587,
+    "USDJPY": 160.736,
+    "USDCHF": 0.84701,
+    "USDCNH": 6.66308,
+    "GBPUSD": 1.30172,
+    "USDCAD": 1.4265,
+    "USDSEK": 10.31378,
+    "US500": 7385.5,
+    "GER40": 25636.55,
+    "UK100": 10813.95,
+    "ADR_14day": 110.7,
+    "ADR_usedToday": 39.3,
+    "goldSilverRatio": 83.6
   },
   "dollarLiquidity": {
     "stlfsi": -0.0697,
     "nfci": -0.444
   },
   "geopoliticalRisk": {
-    "gpr": 150.5,
-    "gprDate": "2026-10"
+    "gpr": 119,
+    "gprDate": "2026-11"
   },
   "economicCalendar": [],
-  "newsItems": [
-    {
-      "headline": "SpaceX, others cut from Golden Dome software contracts, Bloomberg News reports - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-11-30T21:50:14.000Z",
-      "hoursAgo": 10.3
-    },
-    {
-      "headline": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-      "source": "CNBC",
-      "publishedAt": "2026-11-30T19:51:29.000Z",
-      "hoursAgo": 12.3
-    },
-    {
-      "headline": "ECB's Lagarde urges governments to pick female central bankers - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-11-30T19:31:55.000Z",
-      "hoursAgo": 12.6
-    },
-    {
-      "headline": "Venezuela opposition targets $200 billion energy rebuild, eyes IMF-backed reserves boost - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-11-30T17:53:11.000Z",
-      "hoursAgo": 14.3
-    },
-    {
-      "headline": "Golden Pass LNG Train 2 unlikely to meet year-end completion target, sources say - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-11-30T17:26:19.000Z",
-      "hoursAgo": 14.7
-    },
-    {
-      "headline": "Oil stocks in US strategic petroleum reserve fall to lowest level since 1982 - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-11-30T15:49:32.000Z",
-      "hoursAgo": 16.3
-    },
-    {
-      "headline": "Cyber Monday sales reach up to $15.6 billion in US despite inflation woes, buoyed by new gadgets - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-11-30T13:17:00.000Z",
-      "hoursAgo": 18.9
-    }
-  ],
+  "newsItems": [],
   "briefing": null
 }

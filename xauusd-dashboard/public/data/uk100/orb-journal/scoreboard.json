@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-27T17:28:44.208Z",
-  "entriesScored": 188,
+  "updatedAt": "2026-12-02T04:30:40.815Z",
+  "entriesScored": 189,
   "byStance": {
     "SHORT_FAVOURED": {
       "n": 34,
@@ -10,11 +10,11 @@
       "avgToClosePct": 0.05
     },
     "LONG_FAVOURED": {
-      "n": 27,
-      "right": 10,
+      "n": 28,
+      "right": 11,
       "wrong": 6,
       "flat": 11,
-      "avgToClosePct": 0.03
+      "avgToClosePct": 0.04
     },
     "FADE_FAVOURED": {
       "n": 19,
@@ -32,20 +32,20 @@
       "flat": 26
     },
     "R11b": {
-      "n": 177,
+      "n": 178,
       "right": 85,
       "wrong": 10,
-      "flat": 82
+      "flat": 83
     },
     "R6": {
-      "n": 2,
-      "right": 0,
+      "n": 3,
+      "right": 1,
       "wrong": 1,
       "flat": 1
     },
     "R8": {
-      "n": 141,
-      "right": 62,
+      "n": 142,
+      "right": 63,
       "wrong": 31,
       "flat": 48
     },

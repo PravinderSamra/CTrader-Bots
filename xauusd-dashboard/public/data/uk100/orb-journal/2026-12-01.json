@@ -49,7 +49,29 @@
         "adr14": 138.4,
         "adrUsedPct": 37
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-02T04:30:40.807Z",
+        "fwd1hPct": -0.17,
+        "fwd3hPct": -0.32,
+        "toClosePct": 0.4,
+        "maxUpPct": 0.43,
+        "maxDownPct": -0.38,
+        "verdict": "RIGHT",
+        "signalVerdicts": [
+          {
+            "rule": "R6",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R8",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R11b",
+            "verdict": "FLAT"
+          }
+        ]
+      }
     }
   ]
 }
