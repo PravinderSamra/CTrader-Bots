@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T04:30:27.025Z",
+  "generatedAt": "2026-12-02T06:21:43.016Z",
   "yields": {
     "US10Y": 4.93,
     "US2Y": 4.74,
@@ -34,26 +34,26 @@
     "openInterestChange": -47276
   },
   "etfFlows": {
-    "gldTonnes": 1131.8,
-    "gldWoWChange": 13.2,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1131.7,
+    "gldWoWChange": -0.1,
+    "trend3W": "FLAT"
   },
   "snapshotPrices": {
-    "XAUUSD": 3600.06,
-    "XAGUSD": 43.059,
-    "EURUSD": 1.08587,
-    "USDJPY": 160.736,
-    "USDCHF": 0.84701,
-    "USDCNH": 6.66308,
-    "GBPUSD": 1.30172,
-    "USDCAD": 1.4265,
-    "USDSEK": 10.31378,
-    "US500": 7385.5,
-    "GER40": 25636.55,
-    "UK100": 10813.95,
+    "XAUUSD": 3600.345,
+    "XAGUSD": 43.231,
+    "EURUSD": 1.08612,
+    "USDJPY": 160.8245,
+    "USDCHF": 0.84672,
+    "USDCNH": 6.66225,
+    "GBPUSD": 1.3015,
+    "USDCAD": 1.42589,
+    "USDSEK": 10.31156,
+    "US500": 7378.9,
+    "GER40": 25576.4,
+    "UK100": 10811.65,
     "ADR_14day": 110.7,
-    "ADR_usedToday": 39.3,
-    "goldSilverRatio": 83.6
+    "ADR_usedToday": 49,
+    "goldSilverRatio": 83.3
   },
   "dollarLiquidity": {
     "stlfsi": -0.0697,
@@ -64,6 +64,55 @@
     "gprDate": "2026-11"
   },
   "economicCalendar": [],
-  "newsItems": [],
+  "newsItems": [
+    {
+      "headline": "COMMENTARY: US inflation could soon hit 2%, but be careful what you wish for - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-01T23:30:25.000Z",
+      "hoursAgo": 6.9
+    },
+    {
+      "headline": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "source": "CNBC",
+      "publishedAt": "2026-12-01T16:04:12.000Z",
+      "hoursAgo": 14.3
+    },
+    {
+      "headline": "Euro zone banks may have yet to see worst of oil shock, ECB says - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-01T14:14:49.000Z",
+      "hoursAgo": 16.1
+    },
+    {
+      "headline": "World stocks kick off December with gains, dollar eases - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-01T12:27:59.000Z",
+      "hoursAgo": 17.9
+    },
+    {
+      "headline": "EXCLUSIVE: EU proactively addressing UK Scotch tariff dispute in its India trade talks - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-01T12:10:03.000Z",
+      "hoursAgo": 18.2
+    },
+    {
+      "headline": "Euro zone inflation eases but December rate hike still likely - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-01T10:50:51.000Z",
+      "hoursAgo": 19.5
+    },
+    {
+      "headline": "RBI eases FX curbs, restores half of oil refiners' dollar demand to market - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-01T07:29:00.000Z",
+      "hoursAgo": 22.9
+    },
+    {
+      "headline": "Canada imposes sanctions on Russia's missile programme - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-01T07:20:00.000Z",
+      "hoursAgo": 23
+    }
+  ],
   "briefing": null
 }

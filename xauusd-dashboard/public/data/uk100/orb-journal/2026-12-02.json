@@ -43,6 +43,56 @@
         "adrUsedPct": 20
       },
       "outcome": null
+    },
+    {
+      "at": "2026-12-02T06:21:47.984Z",
+      "londonTime": "06:21 GMT",
+      "mode": "PRE_OPEN",
+      "price": 10811.95,
+      "stance": "MIXED",
+      "stanceLine": "No clean edge — mixed signals — FTSE is diverging from a united European tape — it's trading its own story today; tape-based confirmation is unreliable.",
+      "signals": [
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "CAUTION",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is diverging from a united European tape — it's trading its own story today; tape-based confirmation is unreliable."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "FX",
+          "rule": "R10",
+          "text": "Sterling is at the 5th percentile of its 20-day range and falling — a weak-GBP tailwind for the index's dollar earners."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": -1,
+        "label": "NEUTRAL"
+      },
+      "orb": {
+        "orbHigh": null,
+        "orbLow": null,
+        "orbBrokenDirection": null,
+        "overnightHigh": 10816.8,
+        "overnightLow": 10785.6,
+        "priorDayHigh": 10823.8,
+        "priorDayLow": 10731.3,
+        "gapPct": 0.19,
+        "adr14": 137.4,
+        "adrUsedPct": 23
+      },
+      "outcome": null
     }
   ]
 }
