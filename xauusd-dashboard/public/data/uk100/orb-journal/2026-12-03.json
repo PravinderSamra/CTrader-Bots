@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-03",
+  "entries": [
+    {
+      "at": "2026-12-03T08:30:21.062Z",
+      "londonTime": "08:30 GMT",
+      "mode": "POST_ORB",
+      "price": 10973.35,
+      "stance": "MIXED",
+      "stanceLine": "No clean edge — mixed signals — FTSE is tracking a firmer European tape (Euro Stoxx +0.43%) — the cross-market lean is up.",
+      "signals": [
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.43%) — the cross-market lean is up."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "FX",
+          "rule": "R10",
+          "text": "Sterling is at the 5th percentile of its 20-day range and falling — a weak-GBP tailwind for the index's dollar earners."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": 1,
+        "label": "NEUTRAL"
+      },
+      "orb": {
+        "orbHigh": 10980.3,
+        "orbLow": 10928.6,
+        "orbBrokenDirection": "NONE",
+        "overnightHigh": 10980.3,
+        "overnightLow": 10898.8,
+        "priorDayHigh": 10962.8,
+        "priorDayLow": 10785.6,
+        "gapPct": 0.45,
+        "adr14": 143.8,
+        "adrUsedPct": 57
+      },
+      "outcome": null
+    }
+  ]
+}

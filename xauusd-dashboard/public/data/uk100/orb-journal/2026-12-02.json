@@ -42,7 +42,25 @@
         "adr14": 137.4,
         "adrUsedPct": 20
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-03T08:30:23.450Z",
+        "fwd1hPct": -0.03,
+        "fwd3hPct": 0.07,
+        "toClosePct": 0.54,
+        "maxUpPct": 0.58,
+        "maxDownPct": -0.1,
+        "verdict": null,
+        "signalVerdicts": [
+          {
+            "rule": "R8b",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R11b",
+            "verdict": "RIGHT"
+          }
+        ]
+      }
     },
     {
       "at": "2026-12-02T06:21:47.984Z",
@@ -92,7 +110,29 @@
         "adr14": 137.4,
         "adrUsedPct": 23
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-03T08:30:23.639Z",
+        "fwd1hPct": 0.09,
+        "fwd3hPct": 0.2,
+        "toClosePct": 1.23,
+        "maxUpPct": 1.25,
+        "maxDownPct": -0.08,
+        "verdict": null,
+        "signalVerdicts": [
+          {
+            "rule": "R8",
+            "verdict": "WRONG"
+          },
+          {
+            "rule": "R10",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R11b",
+            "verdict": "WRONG"
+          }
+        ]
+      }
     }
   ]
 }
