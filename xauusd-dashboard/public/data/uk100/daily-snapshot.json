@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-03T08:30:20.961Z",
+  "generatedAt": "2026-12-03T09:04:12.651Z",
   "prices": {
-    "UK100": 10973.35,
-    "GBPUSD": 1.29679,
-    "GBPEUR": 1.19901,
-    "US500": 7392,
-    "NAS100": 27429.15,
-    "BRENT": 97.036,
-    "COPPER": 5.6648,
-    "VIX": 19.145,
-    "USDX": 105.11,
-    "XAUUSD": 3656.115,
-    "UK100_dayPct": 0.45
+    "UK100": 10974.85,
+    "GBPUSD": 1.29583,
+    "GBPEUR": 1.19812,
+    "US500": 7379,
+    "NAS100": 27319.75,
+    "BRENT": 96.641,
+    "COPPER": 5.6493,
+    "VIX": 19.345,
+    "USDX": 105.098,
+    "XAUUSD": 3653.535,
+    "UK100_dayPct": 0.46
   },
   "fx": {
-    "gbpUsdDayPct": -0.34,
+    "gbpUsdDayPct": -0.41,
     "gbpUsd20dPercentile": 5,
     "sterlingEri": 85.2825,
     "sterlingEriDayChange": 0.03,
@@ -36,22 +36,22 @@
     "daysToMpc": 14
   },
   "usLinkage": {
-    "us500DayPct": -0.03,
-    "nas100DayPct": 0.39,
-    "vix": 19.145,
+    "us500DayPct": -0.2,
+    "nas100DayPct": -0.01,
+    "vix": 19.345,
     "vixRegime": "NORMAL",
     "us10y": 5.06,
-    "usdx": 105.11
+    "usdx": 105.098
   },
   "commodities": {
-    "brentDayPct": -1.12,
-    "copperDayPct": 0.08,
-    "goldDayPct": -0.13,
+    "brentDayPct": -1.52,
+    "copperDayPct": -0.19,
+    "goldDayPct": -0.2,
     "brent20dTrend": "UP"
   },
   "europeanTape": {
-    "eurostoxx50DayPct": 0.43,
-    "dax40DayPct": 0.47,
+    "eurostoxx50DayPct": 0.29,
+    "dax40DayPct": 0.31,
     "eurUsdDayPct": -0.2,
     "ftseDaxCorr20d": 0.95,
     "ftseSx5eCorr20d": 0.93,
@@ -69,14 +69,14 @@
     {
       "sector": "ENERGY",
       "weightNote": "Shell, BP — top-5 index weights",
-      "driver": "Brent -1.12%",
+      "driver": "Brent -1.52%",
       "read": "BEARISH",
       "detail": "Higher oil lifts the energy majors directly."
     },
     {
       "sector": "MINERS",
       "weightNote": "Rio, Glencore, Anglo, Antofagasta",
-      "driver": "Copper +0.08%",
+      "driver": "Copper -0.19%",
       "read": "NEUTRAL",
       "detail": "Copper is the fast proxy for China demand + global growth."
     },
@@ -117,62 +117,62 @@
       "headline": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/02/cramer-berkshire-buffett-top-stock-holdings.html",
-      "hoursAgo": 8.9
+      "hoursAgo": 9.5
     },
     {
       "headline": "Why Boeing is rising again — and what could drive its next leg higher",
       "source": "CNBC",
       "url": "https://www.cnbc.com/investingclub/2026/12/02/why-boeing-is-rising-again-and-what-could-drive-its-next-leg-higher.html",
-      "hoursAgo": 11.4
+      "hoursAgo": 12
     },
     {
       "headline": "Nvidia has told US government it will cooperate with investigations, Rubio says - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORlc5dVlLcGtrRDVXSFZXQlJ1amUtUXo4Skg1Z3pfR09TVjZpOFVRYld3RVUxanRENlBwZERwamxzZHVzaFhBSlkyR0lCWUZTZFV2UEhVanJjNFJLZUFtNjhoVzVIUjJuVWRBLXRoZFhCN3RveXljQmU4emJSd3ljWEs1MUlIYTNOVlRpWHp6U3g4aDl6QlIwS1MzaGJxajRDWFhfazIyeTdIVjRtM0tXQ3VGMTFMT3NCY2gzbVVsMWRXcmVS?oc=5",
-      "hoursAgo": 19.5
+      "hoursAgo": 20
     },
     {
       "headline": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/02/mortgage-refinance-demand-plunges-13percent-even-as-rates-briefly-fall-back.html",
-      "hoursAgo": 20.5
+      "hoursAgo": 21.1
     }
   ],
   "riskTone": null,
   "bias": {
-    "score": 1,
+    "score": -2,
     "label": "NEUTRAL",
     "conviction": "LOW",
     "drivers": [
       {
         "name": "GBP",
         "weight": 3,
-        "impact": "NEUTRAL",
-        "detail": "GBP/USD -0.34% → FTSE tailwind (sign-flipped)"
+        "impact": "BULLISH",
+        "detail": "GBP/USD -0.41% → FTSE tailwind (sign-flipped)"
       },
       {
         "name": "US futures",
         "weight": 2.5,
-        "impact": "NEUTRAL",
-        "detail": "US500 -0.03% today"
+        "impact": "BEARISH",
+        "detail": "US500 -0.2% today"
       },
       {
         "name": "VIX regime",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "VIX 19.145 — NORMAL regime"
+        "detail": "VIX 19.345 — NORMAL regime"
       },
       {
         "name": "Brent",
         "weight": 1.5,
         "impact": "BEARISH",
-        "detail": "Brent -1.12% (energy majors)"
+        "detail": "Brent -1.52% (energy majors)"
       },
       {
         "name": "Copper (China proxy)",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "Copper +0.08% (miners/China)"
+        "detail": "Copper -0.19% (miners/China)"
       },
       {
         "name": "Gilts / rotation",
@@ -195,14 +195,14 @@
       {
         "name": "European tape (SX5E/DAX)",
         "weight": 2.5,
-        "impact": "BULLISH",
-        "detail": "SX5E +0.43% / DAX +0.47%"
+        "impact": "NEUTRAL",
+        "detail": "SX5E +0.29% / DAX +0.31%"
       }
     ],
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2026-12-03T08:30:20.961Z",
+    "computedAt": "2026-12-03T09:04:12.650Z",
     "mode": "POST_ORB",
     "cashOpenLondon": "08:00 GMT",
     "overnightHigh": 10980.3,
@@ -212,8 +212,8 @@
     "priorClose": 10924.5,
     "prevWeekHigh": 10742.7,
     "prevWeekLow": 10318.4,
-    "gapPts": 48.9,
-    "gapPct": 0.45,
+    "gapPts": 50.4,
+    "gapPct": 0.46,
     "orbHigh": 10980.3,
     "orbLow": 10928.6,
     "orbBrokenDirection": "NONE",
@@ -223,23 +223,30 @@
     "expansionState": {
       "label": "NORMAL",
       "rangeSoFarPct": 57,
-      "expectedRangePctByNow": 53,
-      "rangeVsTypical": 1.08,
-      "expectedVolPctByNow": 18,
+      "expectedRangePctByNow": 62,
+      "rangeVsTypical": 0.92,
+      "expectedVolPctByNow": 30,
       "moveMostlyDone": false,
-      "note": "Range 57% of ADR vs ~53% typical by 08:00 BST (about the typical pace). only ~18% of volume typically done by now — an afternoon expansion is still possible."
+      "note": "Range 57% of ADR vs ~62% typical by 09:00 BST (about the typical pace). only ~30% of volume typically done by now — an afternoon expansion is still possible."
     }
   },
   "orbIntel": {
     "stance": "MIXED",
-    "stanceLine": "No clean edge — mixed signals — FTSE is tracking a firmer European tape (Euro Stoxx +0.43%) — the cross-market lean is up.",
+    "stanceLine": "No clean edge — mixed signals — The obvious draw (PDL 10785.6) sits beyond what's left of a typical day's range — targets past it are stretch-only today.",
     "signals": [
+      {
+        "direction": "NEUTRAL",
+        "severity": "CAUTION",
+        "source": "RANGE",
+        "rule": "R7",
+        "text": "The obvious draw (PDL 10785.6) sits beyond what's left of a typical day's range — targets past it are stretch-only today."
+      },
       {
         "direction": "FAVOURS_LONG",
         "severity": "INFO",
         "source": "TAPE",
         "rule": "R8",
-        "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.43%) — the cross-market lean is up."
+        "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.29%) — the cross-market lean is up."
       },
       {
         "direction": "FAVOURS_LONG",

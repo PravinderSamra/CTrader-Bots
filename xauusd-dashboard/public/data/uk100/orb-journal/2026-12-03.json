@@ -50,6 +50,63 @@
         "adrUsedPct": 57
       },
       "outcome": null
+    },
+    {
+      "at": "2026-12-03T09:04:12.785Z",
+      "londonTime": "09:04 GMT",
+      "mode": "POST_ORB",
+      "price": 10974.85,
+      "stance": "MIXED",
+      "stanceLine": "No clean edge — mixed signals — The obvious draw (PDL 10785.6) sits beyond what's left of a typical day's range — targets past it are stretch-only today.",
+      "signals": [
+        {
+          "direction": "NEUTRAL",
+          "severity": "CAUTION",
+          "source": "RANGE",
+          "rule": "R7",
+          "text": "The obvious draw (PDL 10785.6) sits beyond what's left of a typical day's range — targets past it are stretch-only today."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.29%) — the cross-market lean is up."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "FX",
+          "rule": "R10",
+          "text": "Sterling is at the 5th percentile of its 20-day range and falling — a weak-GBP tailwind for the index's dollar earners."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": -2,
+        "label": "NEUTRAL"
+      },
+      "orb": {
+        "orbHigh": 10980.3,
+        "orbLow": 10928.6,
+        "orbBrokenDirection": "NONE",
+        "overnightHigh": 10980.3,
+        "overnightLow": 10898.8,
+        "priorDayHigh": 10962.8,
+        "priorDayLow": 10785.6,
+        "gapPct": 0.46,
+        "adr14": 143.8,
+        "adrUsedPct": 57
+      },
+      "outcome": null
     }
   ]
 }

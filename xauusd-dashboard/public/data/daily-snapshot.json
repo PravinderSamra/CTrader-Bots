@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:30:16.055Z",
+  "generatedAt": "2026-12-03T09:04:08.895Z",
   "yields": {
     "US10Y": 5.06,
     "US2Y": 4.84,
@@ -34,26 +34,26 @@
     "openInterestChange": -47276
   },
   "etfFlows": {
-    "gldTonnes": 1114.4,
-    "gldWoWChange": -17.3,
-    "trend3W": "OUTFLOW"
+    "gldTonnes": 1115.3,
+    "gldWoWChange": 0.9,
+    "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3656.3,
-    "XAGUSD": 45.545,
-    "EURUSD": 1.08162,
-    "USDJPY": 160.8565,
-    "USDCHF": 0.85152,
-    "USDCNH": 6.66125,
-    "GBPUSD": 1.29689,
-    "USDCAD": 1.42804,
-    "USDSEK": 10.36602,
-    "US500": 7391.8,
-    "GER40": 25952.25,
-    "UK100": 10973.85,
+    "XAUUSD": 3653.46,
+    "XAGUSD": 45.323,
+    "EURUSD": 1.08153,
+    "USDJPY": 160.695,
+    "USDCHF": 0.85084,
+    "USDCNH": 6.66068,
+    "GBPUSD": 1.2958,
+    "USDCAD": 1.42726,
+    "USDSEK": 10.37096,
+    "US500": 7378.8,
+    "GER40": 25908.45,
+    "UK100": 10974.85,
     "ADR_14day": 114.1,
     "ADR_usedToday": 52.6,
-    "goldSilverRatio": 80.3
+    "goldSilverRatio": 80.6
   },
   "dollarLiquidity": {
     "stlfsi": -0.143,
@@ -69,31 +69,31 @@
       "headline": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
       "source": "CNBC",
       "publishedAt": "2026-12-02T23:34:08.000Z",
-      "hoursAgo": 8.9
+      "hoursAgo": 9.5
     },
     {
       "headline": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-02T20:41:06.000Z",
-      "hoursAgo": 11.8
+      "hoursAgo": 12.4
     },
     {
       "headline": "Nvidia has told US government it will cooperate with investigations, Rubio says - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-02T13:02:51.000Z",
-      "hoursAgo": 19.5
+      "hoursAgo": 20
     },
     {
       "headline": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
       "source": "CNBC",
       "publishedAt": "2026-12-02T12:00:01.000Z",
-      "hoursAgo": 20.5
+      "hoursAgo": 21.1
     },
     {
       "headline": "US Treasury says its moves to isolate Iran's economy are working - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-02T11:14:48.000Z",
-      "hoursAgo": 21.3
+      "hoursAgo": 21.8
     }
   ],
   "briefing": null
