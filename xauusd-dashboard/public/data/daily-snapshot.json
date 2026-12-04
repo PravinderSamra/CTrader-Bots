@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:55:59.610Z",
+  "generatedAt": "2026-12-04T15:33:46.940Z",
   "yields": {
     "US10Y": 5.07,
     "US2Y": 4.86,
@@ -22,8 +22,8 @@
     "probHike": 100
   },
   "marketVolatility": {
-    "GVZ": 28.26,
-    "VIX": 18.38
+    "GVZ": 29.18,
+    "VIX": 18.46
   },
   "positioning": {
     "cotNetLong": 151385,
@@ -34,26 +34,26 @@
     "openInterestChange": -47276
   },
   "etfFlows": {
-    "gldTonnes": 1116.9,
-    "gldWoWChange": 1.6,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1092.7,
+    "gldWoWChange": -24.2,
+    "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3648.1,
-    "XAGUSD": 43.376,
-    "EURUSD": 1.08065,
-    "USDJPY": 160.838,
-    "USDCHF": 0.85193,
-    "USDCNH": 6.66732,
-    "GBPUSD": 1.29452,
-    "USDCAD": 1.42711,
-    "USDSEK": 10.37111,
-    "US500": 7325,
-    "GER40": 25815.55,
-    "UK100": 10969.95,
+    "XAUUSD": 3729.06,
+    "XAGUSD": 45.333,
+    "EURUSD": 1.0833,
+    "USDJPY": 160.5355,
+    "USDCHF": 0.85059,
+    "USDCNH": 6.66554,
+    "GBPUSD": 1.2994,
+    "USDCAD": 1.42077,
+    "USDSEK": 10.36857,
+    "US500": 7307.3,
+    "GER40": 25964.55,
+    "UK100": 11024.55,
     "ADR_14day": 121.3,
-    "ADR_usedToday": 112.7,
-    "goldSilverRatio": 84.1
+    "ADR_usedToday": 124,
+    "goldSilverRatio": 82.3
   },
   "dollarLiquidity": {
     "stlfsi": -0.143,
@@ -66,28 +66,52 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-04T14:40:07.000Z",
+      "hoursAgo": 0.9
+    },
+    {
+      "headline": "Treasury yields move lower as investors await jobs data",
+      "source": "CNBC",
+      "publishedAt": "2026-12-04T09:51:03.000Z",
+      "hoursAgo": 5.7
+    },
+    {
+      "headline": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-04T09:42:03.000Z",
+      "hoursAgo": 5.9
+    },
+    {
+      "headline": "Gold drops over 2% as resilient dollar drags prices ahead of US payrolls - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-04T08:16:45.000Z",
+      "hoursAgo": 7.3
+    },
+    {
+      "headline": "Rupee gets immediate lift from RBI's rate surprise, traders look beyond initial reaction - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-04T05:51:08.000Z",
+      "hoursAgo": 9.7
+    },
+    {
+      "headline": "Indonesia central bank remains in the market to stabilise rupiah after new record low - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-04T01:40:39.000Z",
+      "hoursAgo": 13.9
+    },
+    {
+      "headline": "Northern Star says no view yet on Gold Fields' revised $25.6 billion offer - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-03T19:30:01.000Z",
+      "hoursAgo": 20.1
+    },
+    {
       "headline": "Hormel Foods offers dim view of retail recovery in 2027, shares crater - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-03T18:34:37.000Z",
-      "hoursAgo": 12.4
-    },
-    {
-      "headline": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-03T18:07:08.000Z",
-      "hoursAgo": 12.8
-    },
-    {
-      "headline": "Sterling trades around 20-month low versus dollar - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-03T13:39:20.000Z",
-      "hoursAgo": 17.3
-    },
-    {
-      "headline": "Shipping group Lila Global in talks to buy sanctioned tankers with US approval, chief says - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-03T13:20:47.000Z",
-      "hoursAgo": 17.6
+      "hoursAgo": 21
     }
   ],
   "briefing": null
