@@ -153,7 +153,33 @@
         "adr14": 144,
         "adrUsedPct": 65
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-04T22:55:17.862Z",
+        "fwd1hPct": -0.25,
+        "fwd3hPct": null,
+        "toClosePct": -0.25,
+        "maxUpPct": -0.02,
+        "maxDownPct": -0.33,
+        "verdict": "RIGHT",
+        "signalVerdicts": [
+          {
+            "rule": "R2",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R13",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R9",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R11b",
+            "verdict": "RIGHT"
+          }
+        ]
+      }
     },
     {
       "at": "2026-12-04T15:58:35.876Z",
@@ -224,7 +250,106 @@
         "adr14": 144,
         "adrUsedPct": 65
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-04T22:55:17.995Z",
+        "fwd1hPct": -0.26,
+        "fwd3hPct": null,
+        "toClosePct": -0.26,
+        "maxUpPct": -0.03,
+        "maxDownPct": -0.34,
+        "verdict": "RIGHT",
+        "signalVerdicts": [
+          {
+            "rule": "R2",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R13",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R9",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R11b",
+            "verdict": "RIGHT"
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-04T22:55:15.399Z",
+      "londonTime": "22:55 GMT",
+      "mode": "CLOSED",
+      "price": 10975.55,
+      "stance": "SHORT_FAVOURED",
+      "stanceLine": "Backdrop favours downside breaks — The obvious draw (PDL 10898.8) sits beyond what's left of a typical day's range — targets past it are stretch-only today.",
+      "signals": [
+        {
+          "direction": "NEUTRAL",
+          "severity": "CAUTION",
+          "source": "RANGE",
+          "rule": "R7",
+          "text": "The obvious draw (PDL 10898.8) sits beyond what's left of a typical day's range — targets past it are stretch-only today."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "CAUTION",
+          "source": "EVENT",
+          "rule": "R13",
+          "text": "US Nonfarm Payrolls @ 13:30 GMT today — pre-release breaks are positioning, not conviction."
+        },
+        {
+          "direction": "FAVOURS_SHORT",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a softer European tape (Euro Stoxx -0.67%) — the cross-market lean is down."
+        },
+        {
+          "direction": "FAVOURS_SHORT",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R9",
+          "text": "Past 13:30 with US futures -1.52% — the 14:30 US handoff argues against holding longs into the US open."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": -8,
+        "label": "BEARISH"
+      },
+      "orb": {
+        "orbHigh": 10979,
+        "orbLow": 10956.9,
+        "orbBrokenDirection": "UP",
+        "overnightHigh": 10991.5,
+        "overnightLow": 10946.7,
+        "priorDayHigh": 10991.3,
+        "priorDayLow": 10898.8,
+        "gapPct": 0.14,
+        "adr14": 144,
+        "adrUsedPct": 65
+      },
+      "outcome": {
+        "resolvedAt": "2026-12-04T22:55:17.995Z",
+        "fwd1hPct": null,
+        "fwd3hPct": null,
+        "toClosePct": 0,
+        "maxUpPct": 0,
+        "maxDownPct": 0,
+        "verdict": "UNSCORABLE",
+        "signalVerdicts": []
+      }
     }
   ]
 }
