@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-03T09:04:08.895Z",
+  "generatedAt": "2026-12-04T06:55:59.610Z",
   "yields": {
-    "US10Y": 5.06,
-    "US2Y": 4.84,
-    "realYield10Y": 2.88,
-    "realYield5Y": 2.69,
-    "curve2s10s": 22,
-    "breakeven10Y": 2.16,
-    "breakeven5Y": 2.19,
-    "forward5y5y": 2.13,
+    "US10Y": 5.07,
+    "US2Y": 4.86,
+    "realYield10Y": 2.91,
+    "realYield5Y": 2.72,
+    "curve2s10s": 21,
+    "breakeven10Y": 2.13,
+    "breakeven5Y": 2.15,
+    "forward5y5y": 2.11,
     "dayOverDay": {
-      "US10Y": 0.13,
-      "US2Y": 0.1,
-      "realYield10Y": 0.1
+      "US10Y": 0.01,
+      "US2Y": 0.02,
+      "realYield10Y": 0.03
     }
   },
   "fedExpectations": {
@@ -22,8 +22,8 @@
     "probHike": 100
   },
   "marketVolatility": {
-    "GVZ": 29.3,
-    "VIX": 19.26
+    "GVZ": 28.26,
+    "VIX": 18.38
   },
   "positioning": {
     "cotNetLong": 151385,
@@ -34,26 +34,26 @@
     "openInterestChange": -47276
   },
   "etfFlows": {
-    "gldTonnes": 1115.3,
-    "gldWoWChange": 0.9,
+    "gldTonnes": 1116.9,
+    "gldWoWChange": 1.6,
     "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3653.46,
-    "XAGUSD": 45.323,
-    "EURUSD": 1.08153,
-    "USDJPY": 160.695,
-    "USDCHF": 0.85084,
-    "USDCNH": 6.66068,
-    "GBPUSD": 1.2958,
-    "USDCAD": 1.42726,
-    "USDSEK": 10.37096,
-    "US500": 7378.8,
-    "GER40": 25908.45,
-    "UK100": 10974.85,
-    "ADR_14day": 114.1,
-    "ADR_usedToday": 52.6,
-    "goldSilverRatio": 80.6
+    "XAUUSD": 3648.1,
+    "XAGUSD": 43.376,
+    "EURUSD": 1.08065,
+    "USDJPY": 160.838,
+    "USDCHF": 0.85193,
+    "USDCNH": 6.66732,
+    "GBPUSD": 1.29452,
+    "USDCAD": 1.42711,
+    "USDSEK": 10.37111,
+    "US500": 7325,
+    "GER40": 25815.55,
+    "UK100": 10969.95,
+    "ADR_14day": 121.3,
+    "ADR_usedToday": 112.7,
+    "goldSilverRatio": 84.1
   },
   "dollarLiquidity": {
     "stlfsi": -0.143,
@@ -66,34 +66,28 @@
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
-      "source": "CNBC",
-      "publishedAt": "2026-12-02T23:34:08.000Z",
-      "hoursAgo": 9.5
-    },
-    {
-      "headline": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions - Reuters",
+      "headline": "Hormel Foods offers dim view of retail recovery in 2027, shares crater - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-02T20:41:06.000Z",
+      "publishedAt": "2026-12-03T18:34:37.000Z",
       "hoursAgo": 12.4
     },
     {
-      "headline": "Nvidia has told US government it will cooperate with investigations, Rubio says - Reuters",
+      "headline": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-02T13:02:51.000Z",
-      "hoursAgo": 20
+      "publishedAt": "2026-12-03T18:07:08.000Z",
+      "hoursAgo": 12.8
     },
     {
-      "headline": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
-      "source": "CNBC",
-      "publishedAt": "2026-12-02T12:00:01.000Z",
-      "hoursAgo": 21.1
+      "headline": "Sterling trades around 20-month low versus dollar - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-03T13:39:20.000Z",
+      "hoursAgo": 17.3
     },
     {
-      "headline": "US Treasury says its moves to isolate Iran's economy are working - Reuters",
+      "headline": "Shipping group Lila Global in talks to buy sanctioned tankers with US approval, chief says - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-02T11:14:48.000Z",
-      "hoursAgo": 21.8
+      "publishedAt": "2026-12-03T13:20:47.000Z",
+      "hoursAgo": 17.6
     }
   ],
   "briefing": null
