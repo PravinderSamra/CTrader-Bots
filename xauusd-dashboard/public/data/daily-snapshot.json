@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T17:55:51.234Z",
+  "generatedAt": "2026-12-07T20:47:26.308Z",
   "yields": {
     "US10Y": 5.08,
     "US2Y": 4.86,
@@ -34,26 +34,26 @@
     "openInterestChange": -10560
   },
   "etfFlows": {
-    "gldTonnes": 1005,
-    "gldWoWChange": -68.6,
+    "gldTonnes": 998.1,
+    "gldWoWChange": -6.9,
     "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3751.16,
-    "XAGUSD": 44.733,
-    "EURUSD": 1.08709,
-    "USDJPY": 160.2565,
-    "USDCHF": 0.85202,
-    "USDCNH": 6.66803,
-    "GBPUSD": 1.29971,
-    "USDCAD": 1.42518,
-    "USDSEK": 10.31947,
-    "US500": 7204.4,
-    "GER40": 25857.35,
-    "UK100": 11019.65,
+    "XAUUSD": 3776.915,
+    "XAGUSD": 45.3125,
+    "EURUSD": 1.08724,
+    "USDJPY": 160.348,
+    "USDCHF": 0.85257,
+    "USDCNH": 6.66763,
+    "GBPUSD": 1.29995,
+    "USDCAD": 1.42484,
+    "USDSEK": 10.32024,
+    "US500": 7217.3,
+    "GER40": 25899.95,
+    "UK100": 11025.15,
     "ADR_14day": 121.1,
     "ADR_usedToday": 76,
-    "goldSilverRatio": 83.9
+    "goldSilverRatio": 83.4
   },
   "dollarLiquidity": {
     "stlfsi": -0.143,
@@ -66,46 +66,52 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "Dollar eases before likely Fed rate hike this week - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-07T19:59:23.000Z",
+      "hoursAgo": 0.8
+    },
+    {
+      "headline": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-07T18:40:49.000Z",
+      "hoursAgo": 2.1
+    },
+    {
+      "headline": "Poverty, not TikTok, drives them to migrate, say men in Senegalese fishing town - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-07T15:59:43.000Z",
+      "hoursAgo": 4.8
+    },
+    {
       "headline": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-07T12:26:29.000Z",
-      "hoursAgo": 5.5
+      "hoursAgo": 8.3
+    },
+    {
+      "headline": "Economists lift India peak rate forecasts after RBI's jumbo hike - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-07T10:25:09.000Z",
+      "hoursAgo": 10.4
     },
     {
       "headline": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
       "source": "CNBC",
       "publishedAt": "2026-12-07T09:54:29.000Z",
-      "hoursAgo": 8
-    },
-    {
-      "headline": "Stocks ease as caution prevails before Nvidia earnings, Fed meeting - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-07T09:24:20.000Z",
-      "hoursAgo": 8.5
+      "hoursAgo": 10.9
     },
     {
       "headline": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-07T08:03:23.000Z",
-      "hoursAgo": 9.9
+      "hoursAgo": 12.7
     },
     {
       "headline": "Gold, silver to get support from commodity index rebalancing in January - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-07T07:33:46.000Z",
-      "hoursAgo": 10.4
-    },
-    {
-      "headline": "Dollar stands tall as traders turn to the Fed - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-07T06:53:21.000Z",
-      "hoursAgo": 11
-    },
-    {
-      "headline": "Rupee nudges higher as Fed rate hike bets cool, traders cite muted flows - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-07T05:19:21.000Z",
-      "hoursAgo": 12.6
+      "hoursAgo": 13.2
     }
   ],
   "briefing": null
