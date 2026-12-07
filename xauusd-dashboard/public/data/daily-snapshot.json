@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:55:05.508Z",
+  "generatedAt": "2026-12-07T17:55:51.234Z",
   "yields": {
     "US10Y": 5.08,
     "US2Y": 4.86,
@@ -22,8 +22,8 @@
     "probHike": 100
   },
   "marketVolatility": {
-    "GVZ": 29.18,
-    "VIX": 18.46
+    "GVZ": 30.26,
+    "VIX": 21.67
   },
   "positioning": {
     "cotNetLong": 144856,
@@ -34,26 +34,26 @@
     "openInterestChange": -10560
   },
   "etfFlows": {
-    "gldTonnes": 1073.6,
-    "gldWoWChange": -17.1,
+    "gldTonnes": 1005,
+    "gldWoWChange": -68.6,
     "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3795.345,
-    "XAGUSD": 46.333,
-    "EURUSD": 1.08275,
-    "USDJPY": 160.717,
-    "USDCHF": 0.85264,
-    "USDCNH": 6.66683,
-    "GBPUSD": 1.29878,
-    "USDCAD": 1.42319,
-    "USDSEK": 10.3742,
-    "US500": 7288.1,
-    "GER40": 25848.3,
-    "UK100": 10975.55,
-    "ADR_14day": 119.8,
-    "ADR_usedToday": 165.5,
-    "goldSilverRatio": 81.9
+    "XAUUSD": 3751.16,
+    "XAGUSD": 44.733,
+    "EURUSD": 1.08709,
+    "USDJPY": 160.2565,
+    "USDCHF": 0.85202,
+    "USDCNH": 6.66803,
+    "GBPUSD": 1.29971,
+    "USDCAD": 1.42518,
+    "USDSEK": 10.31947,
+    "US500": 7204.4,
+    "GER40": 25857.35,
+    "UK100": 11019.65,
+    "ADR_14day": 121.1,
+    "ADR_usedToday": 76,
+    "goldSilverRatio": 83.9
   },
   "dollarLiquidity": {
     "stlfsi": -0.143,
@@ -66,46 +66,46 @@
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "Gold heads for second weekly gain as weak US jobs data eases higher-rate worries - Reuters",
+      "headline": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-04T15:53:06.000Z",
-      "hoursAgo": 7
+      "publishedAt": "2026-12-07T12:26:29.000Z",
+      "hoursAgo": 5.5
     },
     {
-      "headline": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-04T14:40:07.000Z",
-      "hoursAgo": 8.2
-    },
-    {
-      "headline": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-04T10:05:42.000Z",
-      "hoursAgo": 12.8
-    },
-    {
-      "headline": "Treasury yields move lower as investors await jobs data",
+      "headline": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
       "source": "CNBC",
-      "publishedAt": "2026-12-04T09:51:03.000Z",
-      "hoursAgo": 13.1
+      "publishedAt": "2026-12-07T09:54:29.000Z",
+      "hoursAgo": 8
     },
     {
-      "headline": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand - Reuters",
+      "headline": "Stocks ease as caution prevails before Nvidia earnings, Fed meeting - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-04T09:42:03.000Z",
-      "hoursAgo": 13.2
+      "publishedAt": "2026-12-07T09:24:20.000Z",
+      "hoursAgo": 8.5
     },
     {
-      "headline": "India central bank sees no systemic risk in gold loans, urges restraint on auctions - Reuters",
+      "headline": "BOJ set to raise rates in December, cautious of back-to-back hike, sources say - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-04T08:14:32.000Z",
-      "hoursAgo": 14.7
+      "publishedAt": "2026-12-07T08:03:23.000Z",
+      "hoursAgo": 9.9
     },
     {
-      "headline": "Indonesia central bank remains in the market to stabilise rupiah after new record low - Reuters",
+      "headline": "Gold, silver to get support from commodity index rebalancing in January - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-04T01:40:39.000Z",
-      "hoursAgo": 21.2
+      "publishedAt": "2026-12-07T07:33:46.000Z",
+      "hoursAgo": 10.4
+    },
+    {
+      "headline": "Dollar stands tall as traders turn to the Fed - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-07T06:53:21.000Z",
+      "hoursAgo": 11
+    },
+    {
+      "headline": "Rupee nudges higher as Fed rate hike bets cool, traders cite muted flows - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-07T05:19:21.000Z",
+      "hoursAgo": 12.6
     }
   ],
   "briefing": null
