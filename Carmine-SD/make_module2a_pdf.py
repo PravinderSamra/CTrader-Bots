@@ -11,10 +11,11 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import mm
 from reportlab.lib import colors
 from reportlab.lib.styles import ParagraphStyle
-from reportlab.platypus import (SimpleDocTemplate, Paragraph, Spacer,
+from reportlab.platypus import (SimpleDocTemplate, Paragraph, Spacer, Image,
                                 Table, TableStyle, KeepTogether)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+DIA  = os.path.join(HERE, "03-diagrams")
 OUT  = os.path.join(HERE, "02-documentation", "Carmine-SD-Module2A-Elder.pdf")
 
 INK, MUTE = colors.HexColor("#1b1b1b"), colors.HexColor("#6b6b6b")
@@ -44,10 +45,21 @@ S["tc"]   = ParagraphStyle("tc", fontName="Helvetica", fontSize=9.0, leading=12,
                            textColor=INK)
 S["th"]   = ParagraphStyle("th", fontName="Helvetica-Bold", fontSize=9.0, leading=12,
                            textColor=INK)
+S["cap"]  = ParagraphStyle("cap", fontName="Helvetica", fontSize=8.3, leading=11,
+                           textColor=MUTE, spaceBefore=3, spaceAfter=11)
 S["mono"] = ParagraphStyle("mono", fontName="Courier", fontSize=8.6, leading=12.4,
                            textColor=INK, leftIndent=8, spaceAfter=6)
 
 def P(t, s="body"): return Paragraph(t, S[s])
+
+def img(name, w=168*mm):
+    from PIL import Image as PILImage
+    path = os.path.join(DIA, name)
+    iw, ih = PILImage.open(path).size
+    return Image(path, width=w, height=w*ih/iw)
+
+def fig(name, caption, w=168*mm):
+    return KeepTogether([Spacer(1, 4), img(name, w), P(caption, "cap")])
 
 def tbl(rows, widths):
     data = [[Paragraph(c, S["th"] if i == 0 else S["tc"]) for c in r]
@@ -105,6 +117,9 @@ A(P("Ordinary volume bars show <b>volume by time</b> - how much traded in each "
 A(P("\"imagine you shift the normal volume bars sideways. So now you have volume by price "
     "and you can see exactly at what price point had the most and least amount of volume "
     "at any and every given session.\"", "quote"))
+A(fig("e-01-what-a-profile-is.png",
+      "The same session twice. On the right, candles - volume by time. On the left, the "
+      "profile - volume by price. The value area is the band holding 70% of it."))
 A(P("Drawn for one session it gives a horizontal histogram, widest where the most "
     "business was done. Three readings come off it:"))
 A(tbl([["", "What it is"],
@@ -122,6 +137,9 @@ A(tbl([["", "What it is", "What to expect"],
        ["LVN", "A price where little traded", "<b>Speed.</b> Price rejects fast or passes straight through."]],
       [14, 58, 96]))
 A(Spacer(1, 7))
+A(fig("e-04-hvn-lvn.png",
+      "The same level behaves differently depending on how much business was done there. "
+      "This is known before price arrives, and it decides which trigger to wait for."))
 A(P("\"to build a high volume node, you need a lot of transactions... And what that "
     "usually means is consolidation... A low volume node is the opposite. Very little "
     "business was done here. You're going to expect quick rejection.\"", "quote"))
@@ -147,6 +165,9 @@ A(tbl([["Boxes are", "Bias"],
        ["Stacking <b>lower</b>", "Bearish"]],
       [55, 113]))
 A(Spacer(1, 7))
+A(fig("e-02-value-migration.png",
+      "Each box is one RTH session's value area, the line inside it the point of control. "
+      "Read the sequence, not the candles."))
 A(P("\"the market's never going to be moving straight up making perfect higher highs and "
     "higher lows... so the volume profile is letting me find out when we're having these "
     "dips before we continue to push up or maybe when we're just grabbing liquidity.\"",
@@ -161,6 +182,9 @@ A(tbl([["Premarket value is building", "Bias"],
        ["<b>Below</b> it", "Short"]],
       [85, 83]))
 A(Spacer(1, 7))
+A(fig("e-03-premarket-bias.png",
+      "Yesterday's value area in grey, the overnight profile beside it. Where the second "
+      "sits against the first is the bias."))
 A(P("\"<b>value areas building above I'm long, if it's building below I'm short, and if "
     "it's building inside I'm thinking we're going to be in a balanced range.</b>\"",
     "quote"))
@@ -190,6 +214,9 @@ A(P("The coaching call opens with a trader who had fifty levels on screen and no
 A(P("\"there's crazy stack levels, you're going to not care about them. You're going to "
     "be like, okay, value area high, PC. Is there supply and demand here? Cool. There is. "
     "<b>I'm going to focus on these levels only.</b>\"", "quote"))
+A(fig("e-05-two-levels.png",
+      "Most zones fail the filter and come off the chart. What survives is where the "
+      "profile is widest AND a zone already exists."))
 A(P("<b>The filter: a level only counts if a volume profile level and a supply or demand "
     "zone sit in the same place.</b> Everything else comes off the chart."))
 A(tbl([["Bias", "Watch", "For"],
@@ -219,6 +246,9 @@ A(P("3. Confirmation - the fight, the flip and the push", "h2"))
 A(P("He names the three phases: <b>the fight</b> (price reaches the level and both sides "
     "contest it), <b>the flip</b> (one side is absorbed or exhausted), and <b>the push</b> "
     "(the other side takes control). You enter on the push."))
+A(fig("e-06-fight-flip-push.png",
+      "Green bubbles are aggressive buying, red aggressive selling. In the flip the buying "
+      "is large and price does not move. In the push the selling is large and it does."))
 A(P("\"one side gets aggressive and dies out or gets absorbed and the other side takes "
     "control. <b>Our entry triggers on that third step.</b>\"", "quote"))
 
@@ -273,6 +303,9 @@ A(P("\"if these highs get broken and invalid, I stop focusing on them... I want 
     "pay attention to the <b>naked</b> lower highs and the naked higher highs. This level "
     "for me once it got broken into a new high, it's not going to be as important.\"",
     "quote"))
+A(fig("e-07-naked-levels.png",
+      "The dashed levels have already been traded through - spent, and no longer targets. "
+      "Only the two solid ones have never been touched."))
 A(P("<b>Naked</b> means a high or low that price has not yet traded through. Once it has "
     "been taken out, it is spent and stops being a target."))
 A(P("\"I used to look at that too, but <b>the data showed me that the naked ones are just "
