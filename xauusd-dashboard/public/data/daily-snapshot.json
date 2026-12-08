@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:55:40.452Z",
+  "generatedAt": "2026-12-08T17:28:45.439Z",
   "yields": {
     "US10Y": 5.01,
     "US2Y": 4.79,
@@ -22,8 +22,8 @@
     "probHike": 100
   },
   "marketVolatility": {
-    "GVZ": 30.26,
-    "VIX": 21.67
+    "GVZ": 30.28,
+    "VIX": 23.26
   },
   "positioning": {
     "cotNetLong": 144856,
@@ -34,26 +34,26 @@
     "openInterestChange": -10560
   },
   "etfFlows": {
-    "gldTonnes": 996.7,
-    "gldWoWChange": -1.4,
-    "trend3W": "OUTFLOW"
+    "gldTonnes": 998.2,
+    "gldWoWChange": 1.5,
+    "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3782.27,
-    "XAGUSD": 45.936,
-    "EURUSD": 1.08665,
-    "USDJPY": 160.603,
-    "USDCHF": 0.8537,
-    "USDCNH": 6.67398,
-    "GBPUSD": 1.29871,
-    "USDCAD": 1.42613,
-    "USDSEK": 10.32077,
-    "US500": 7251.1,
-    "GER40": 25962.95,
-    "UK100": 11031.15,
+    "XAUUSD": 3776.615,
+    "XAGUSD": 45.132,
+    "EURUSD": 1.08713,
+    "USDJPY": 160.6675,
+    "USDCHF": 0.85488,
+    "USDCNH": 6.67492,
+    "GBPUSD": 1.30124,
+    "USDCAD": 1.42478,
+    "USDSEK": 10.34186,
+    "US500": 7231.8,
+    "GER40": 25809.95,
+    "UK100": 10981.35,
     "ADR_14day": 117,
-    "ADR_usedToday": 34.1,
-    "goldSilverRatio": 82.3
+    "ADR_usedToday": 44.3,
+    "goldSilverRatio": 83.7
   },
   "dollarLiquidity": {
     "stlfsi": -0.143,
@@ -66,52 +66,52 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-08T15:25:52.000Z",
+      "hoursAgo": 2
+    },
+    {
+      "headline": "US sanctions shipping network it says transported oil for Iran - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-08T14:52:09.000Z",
+      "hoursAgo": 2.6
+    },
+    {
       "headline": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-08T02:49:11.000Z",
-      "hoursAgo": 3.1
+      "publishedAt": "2026-12-08T13:32:19.000Z",
+      "hoursAgo": 3.9
     },
     {
-      "headline": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters",
+      "headline": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-08T00:08:18.000Z",
-      "hoursAgo": 5.8
+      "publishedAt": "2026-12-08T10:27:28.000Z",
+      "hoursAgo": 7
     },
     {
-      "headline": "Dollar eases before likely Fed rate hike this week - Reuters",
+      "headline": "ECB would only help France if market panics, Lane says - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-07T19:59:23.000Z",
-      "hoursAgo": 9.9
+      "publishedAt": "2026-12-08T08:10:01.000Z",
+      "hoursAgo": 9.3
     },
     {
-      "headline": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed - Reuters",
+      "headline": "Australia's Northern Star rebuffs Gold Fields' sweetened $25.9 billion takeover bid - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-07T18:40:49.000Z",
-      "hoursAgo": 11.2
+      "publishedAt": "2026-12-08T07:20:12.000Z",
+      "hoursAgo": 10.1
     },
     {
-      "headline": "ICC states adopt resolution for trying to mitigate or delay US sanctions - Reuters",
+      "headline": "EXCLUSIVE: Russia readies ground for central bank chief to stay on and handle Ukraine war fallout - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-07T17:38:53.000Z",
-      "hoursAgo": 12.3
+      "publishedAt": "2026-12-08T07:07:18.000Z",
+      "hoursAgo": 10.4
     },
     {
-      "headline": "Poverty, not TikTok, drives them to migrate, say men in Senegalese fishing town - Reuters",
+      "headline": "Australia's central bank keeps policy restrictive, markets eye earlier easing - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-07T15:59:43.000Z",
-      "hoursAgo": 13.9
-    },
-    {
-      "headline": "Sterling steadies after trough as markets focus on Fed meeting - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-07T14:08:50.000Z",
-      "hoursAgo": 15.8
-    },
-    {
-      "headline": "UK homebuilding set back again as rates rise and firms struggle - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-07T13:10:23.000Z",
-      "hoursAgo": 16.8
+      "publishedAt": "2026-12-08T05:42:08.000Z",
+      "hoursAgo": 11.8
     }
   ],
   "briefing": null
