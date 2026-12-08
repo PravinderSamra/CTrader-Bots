@@ -34,6 +34,60 @@ answers mechanically a question Carmine only answers by feel.
 
 ---
 
+## 0. What a volume profile actually is
+
+Ordinary volume bars show **volume by time** — how much traded in each
+five-minute slot. A volume profile turns that on its side and shows
+**volume by price** — how much traded *at each price*, regardless of when.
+
+> **HIS WORDS:** *"imagine you shift the normal volume bars sideways. So now
+> you have volume by price and you can see exactly at what price point had
+> the most and least amount of volume at any and every given session."*
+
+Drawn for one trading session it gives a horizontal histogram, widest where
+the most business was done. Three readings come off it:
+
+| | What it is |
+|---|---|
+| **POC** — point of control | The single price with the most volume. The session's centre of gravity. |
+| **Value area** | The band containing **70% of the session's volume**. Where buyers and sellers agreed price was fair. |
+| **VAH / VAL** | The top and bottom edges of that band. |
+
+> **HIS WORDS:** *"inside that box is the basic value area. This is where the
+> 70% of the transactions occur that day… the value area high is the top of
+> that level and value area low is the bottom."*
+
+Each session gives you one box. **The sequence of boxes is the context
+signal** — that is the whole of section 1 below.
+
+### Two more readings, within the profile
+
+| | What it is | What to expect |
+|---|---|---|
+| **HVN** — high volume node | A price where a lot traded | **Chop.** Price slows and rotates. A good place to take profit. |
+| **LVN** — low volume node | A price where little traded | **Speed.** Price rejects fast or passes straight through. |
+
+> **HIS WORDS:** *"to build a high volume node, you need a lot of
+> transactions, a lot of trades. And what that usually means is
+> consolidation… A low volume node is the opposite. Very little business was
+> done here. You're going to expect quick rejection."*
+
+### Which profile, and where to find it
+
+He uses the **RTH session profile** — 09:30 to 16:00 New York, one box per
+regular session. Not the 24-hour profile, because the overnight is thin and
+would distort the value area.
+
+You already have this: the **`SVP HD`** indicator on your Bookmap chart is
+session volume profile. On TradingView it is the *Session Volume Profile*
+indicator, available on paid tiers.
+
+**You need two profiles side by side:** yesterday's completed session, and
+the overnight/premarket one currently forming. Comparing those two is the
+bias rule.
+
+---
+
 ## 1. The bias rule
 
 Six weeks ago the open question was how to decide bullish or bearish when

@@ -5,7 +5,8 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.units import mm
 from reportlab.lib import colors
 from reportlab.lib.styles import ParagraphStyle
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Table, TableStyle
+from reportlab.platypus import (SimpleDocTemplate, Paragraph, Spacer, Table,
+                                TableStyle, PageBreak)
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT  = os.path.join(HERE, "02-documentation", "Daily-Prep-Checklist.pdf")
@@ -15,29 +16,29 @@ BLUE, GREEN, RED = (colors.HexColor("#2d6cb3"), colors.HexColor("#2e8b57"),
                     colors.HexColor("#c0392b"))
 
 S = {}
-S["h1"]  = ParagraphStyle("h1", fontName="Helvetica-Bold", fontSize=17, leading=20,
+S["h1"]  = ParagraphStyle("h1", fontName="Helvetica-Bold", fontSize=15.5, leading=18,
                           textColor=INK, spaceAfter=1)
-S["sub"] = ParagraphStyle("sub", fontName="Helvetica", fontSize=8.8, leading=12,
+S["sub"] = ParagraphStyle("sub", fontName="Helvetica", fontSize=7.7, leading=10.0,
                           textColor=MUTE, spaceAfter=8)
-S["band"]= ParagraphStyle("band", fontName="Helvetica-Bold", fontSize=8.4, leading=11,
+S["band"]= ParagraphStyle("band", fontName="Helvetica-Bold", fontSize=7.9, leading=10,
                           textColor=colors.white, spaceBefore=0, spaceAfter=0)
-S["h2"]  = ParagraphStyle("h2", fontName="Helvetica-Bold", fontSize=10.2, leading=13,
-                          textColor=INK, spaceBefore=7, spaceAfter=2)
-S["item"]= ParagraphStyle("item", fontName="Helvetica", fontSize=8.6, leading=11.6,
+S["h2"]  = ParagraphStyle("h2", fontName="Helvetica-Bold", fontSize=10.0, leading=12.6,
+                          textColor=INK, spaceBefore=4.5, spaceAfter=1.5)
+S["item"]= ParagraphStyle("item", fontName="Helvetica", fontSize=8.3, leading=11.0,
                           textColor=INK, leftIndent=11, firstLineIndent=-11,
                           spaceAfter=1.5)
 S["note"]= ParagraphStyle("note", fontName="Helvetica-Oblique", fontSize=8.0, leading=10.5,
                           textColor=MUTE, leftIndent=11, spaceAfter=2)
-S["fill"]= ParagraphStyle("fill", fontName="Helvetica", fontSize=9.2, leading=15,
+S["fill"]= ParagraphStyle("fill", fontName="Helvetica", fontSize=8.4, leading=12.6,
                           textColor=INK, leftIndent=11, spaceAfter=1)
-S["nev"] = ParagraphStyle("nev", fontName="Helvetica", fontSize=8.5, leading=11.4,
+S["nev"] = ParagraphStyle("nev", fontName="Helvetica", fontSize=8.2, leading=10.9,
                           textColor=INK, leftIndent=11, firstLineIndent=-11,
                           spaceAfter=1.5)
 
 def P(t, s="item"): return Paragraph(t, S[s])
 def box(t): return Paragraph("[&nbsp;&nbsp;]&nbsp; " + t, S["item"])
 def band(t, col):
-    tb = Table([[Paragraph(t, S["band"])]], colWidths=[168*mm], rowHeights=[6.6*mm])
+    tb = Table([[Paragraph(t, S["band"])]], colWidths=[174*mm], rowHeights=[5.8*mm])
     tb.setStyle(TableStyle([("BACKGROUND", (0,0), (-1,-1), col),
                             ("LEFTPADDING", (0,0), (-1,-1), 6),
                             ("VALIGN", (0,0), (-1,-1), "MIDDLE")]))
@@ -46,8 +47,9 @@ def band(t, col):
 F = []; A = F.append
 
 A(P("Daily Prep", "h1"))
-A(P("Carmine Rosato's method, in the order he runs it. Fifteen minutes before the open. "
-    "If a step cannot be answered, that <i>is</i> the answer.", "sub"))
+A(P("Carmine Rosato's method, with Elder Santis's volume-profile bias. In the order they "
+    "run it, fifteen minutes before the open. If a step cannot be answered, that "
+    "<i>is</i> the answer.", "sub"))
 
 A(band("BEFORE THE OPEN", MUTE))
 A(P("1 &#183; CONTEXT &#8212; what is the story today?", "h2"))
@@ -64,12 +66,31 @@ A(box("Check <b>ForexFactory</b> for today's news - central-bank speakers, data 
 A(P("8:30am ET = 1:30pm UK, an hour before the open. 10:00am ET = 3:00pm UK, which lands "
     "<i>inside</i> your session, half an hour after it starts.", "note"))
 
+A(P("1b &#183; VOLUME PROFILE &#8212; the mechanical bias", "h2"))
+A(box("Last <b>2-3 RTH sessions</b>: are the value areas stacking <b>higher</b>, "
+      "<b>overlapping</b>, or <b>lower</b>?"))
+A(P("Premarket value vs <i>previous session</i> value area: &nbsp;<b>above</b> = long "
+    "&nbsp;&#183;&nbsp; <b>inside</b> = rotational &nbsp;&#183;&nbsp; <b>below</b> = short", "fill"))
+A(box("Still unclear? <b>First 30 minutes</b> - did we accept outside the previous value "
+      "area, or come back inside it?"))
+A(P("Bias &#8594; &nbsp;<b>long only</b>&nbsp; / &nbsp;<b>short only</b>&nbsp; / "
+    "&nbsp;<b>rotational</b>", "fill"))
+A(P("If the three disagree, that is the answer: rotational, and no trade unless a level "
+    "is reached. Value tells you what candles cannot - a liquidity grab moves price but "
+    "not value.", "note"))
+
 A(P("2 &#183; LEVELS &#8212; where would I act?", "h2"))
 A(box("Draw top-down: weekly, daily, 4H, 1H, 30m, 15m."))
 A(box("Mark the <b>base</b> that came before the violent move, not the move itself."))
 A(box("Delete any zone price has already gone through. It is not weakened, it is gone."))
 A(box("Pick the <b>one key level</b> that matters today. Two numbers, a band - never a "
       "single price."))
+A(box("<b>Filter:</b> a level only counts if a volume profile level and a zone sit in "
+      "the same place. Use the <i>prior</i> session's profile, never the one still "
+      "forming. Long bias &#8594; VAH then POC. Short bias &#8594; VAL then POC."))
+A(box("Tag each one <b>HVN</b> (expect chop before any reaction) or <b>LVN</b> (expect a "
+      "fast rejection). That decides which entry trigger to wait for."))
+A(P("Two levels. One above, one below. Everything else comes off the chart.", "note"))
 
 A(P("3 &#183; THE PLAN &#8212; write both sides, before the open", "h2"))
 A(P("If it holds above &nbsp;<b>______________</b>&nbsp; &#8594; long, target "
@@ -80,11 +101,19 @@ A(box("At least <b>2:1</b> on each, measured from the entry I would <i>actually<
       "not the ideal one."))
 A(box("I am not predicting which one happens. I am writing both and letting price pick."))
 
+A(PageBreak())
 A(band("DURING THE SESSION", BLUE))
 A(P("4 &#183; THE GATE &#8212; all three, or no trade", "h2"))
 A(box("<b>CONTEXT</b> - does today's story support this side?"))
 A(box("<b>LOCATION</b> - is price <i>at</i> my level, or just near it?"))
 A(box("<b>CONFIRMATION</b> - is the side I want actually showing up?"))
+A(box("Two steps, not one. <b>(1)</b> absorption, exhaustion or a trapped participant. "
+      "<b>(2)</b> the other side takes control and trades <i>past</i> the wall. Step 1 "
+      "alone is not an entry."))
+A(box("<b>Targets:</b> whichever comes first - VWAP, a <b>naked</b> high or low (one "
+      "price has not already traded through), or the opposing zone."))
+A(box("If the nearest reversal level is less than <b>1:1</b> away, do not take profit "
+      "there - move to break-even when price reaches it."))
 A(P("Until you have real order-flow data: use acceptance vs rejection. Price turned away "
     "quickly = the level held. Price consolidating at the level = it is failing in slow "
     "motion, so switch to continuation.", "note"))
@@ -107,6 +136,11 @@ for t in [
     "A missed move is not a loss. It is information about who is in control.",
     "Skipping the day is a valid outcome. \"Do I skip days because I don't see a setup? "
     "100%. 100%.\"",
+    "Never enter on absorption alone, before the other side has been rewarded.",
+    "Never wait for a candle to close before entering. Closes are for stop placement, "
+    "not for entries - order flow does not care where a candle ends.",
+    "A profitable trade at worse than 1:1 is still a <b>bad trade</b>. Judge by R, "
+    "never by the money.",
 ]:
     A(Paragraph("&#8212;&nbsp; " + t, S["nev"]))
 
@@ -118,7 +152,7 @@ for f in F:
             except UnicodeEncodeError: bad.add(ch)
 if bad: raise SystemExit("non-WinAnsi: %r" % sorted(bad))
 
-doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=21*mm, rightMargin=21*mm,
+doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=18*mm, rightMargin=18*mm,
                         topMargin=15*mm, bottomMargin=12*mm,
                         title="Daily Prep Checklist", author="Carmine-SD syllabus")
 doc.build(F)
