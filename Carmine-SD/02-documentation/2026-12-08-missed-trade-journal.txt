@@ -1,0 +1,59 @@
+DAILY JOURNAL - Tuesday 8 December 2026
+MES / ES - NO TRADES TAKEN
+
+BEFORE THE OPEN
+Started prep at 14:00. Too late. The sheet says written by 14:30 and I was
+still drawing levels when the phone went.
+Volume profile in a range - expected a rotational day.
+Previous sessions downtrending - no longs.
+Key level in play: PDH.
+
+WHAT HAPPENED
+On the phone to Jobseekers Allowance from around 14:30. Not fully engaged.
+Price opened and moved steadily higher toward PDH.
+Saw wicks forming at PDH and heavy passive orders stacked above it on the
+Bookmap heatmap. Absorption at the level - step 1.
+Clear hammer candle, then price pushed away from it - step 2.
+Price sliced to the 5m and 15m ORB low inside 8 minutes.
+Did not take it. Was on the phone.
+
+THE TRADE I DIDN'T TAKE
+  Side          short
+  Entry         7271.75
+  Stop          7278.00  (above the wick cluster)
+  Risk          6.25 points
+  Size          6 MES = 187.50 risk
+  Target 1      15m / 5m ORB low
+  Target 2      VWAP, around 7253
+  Level reached 7250.25
+  Result        21.50 points = 3.44R = +645
+
+WHAT CARMINE DID
+He took the same trade and posted it.
+  Entry   7275.50, off a zero print
+  Stop    around 7278 - the same level as mine
+  Risk    around 2.50 points
+  Result  around 10R
+
+Same context. Same location. Same confirmation. Same stop.
+The entire difference is 3.75 points of entry.
+I was waiting for the hammer to close. He entered into the wick on the
+order flow.
+
+WHAT I TAKE FROM IT
+1. The read works. First time it has been independently confirmed by
+   someone who trades this method for a living.
+2. Not taking it while distracted was right. My losses so far have come
+   from management, not from entry.
+3. 14:00 is too late to start prep. Done by 13:00 and a half-hour call at
+   14:30 costs me nothing.
+4. My stop placement is already correct. My entry is late. That is the
+   thing to work on - not courage, not stop size.
+5. I cannot run the zero print entry - no Sierra Chart, and Bookmap's
+   footprint is unusable. But the passive wall on the heatmap is the same
+   information arriving a moment later. Entering against the wall instead
+   of after the candle closes should get my risk from 6.25 to around 4
+   points. On this move that is 4.7R instead of 3.4R.
+
+TAGS, IF THIS EVER GETS LOGGED AS A TRADE
+es supply zone / counter trend / step 1 + control / missed trade
