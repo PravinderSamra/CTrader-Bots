@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-09T19:43:59.829Z",
+  "generatedAt": "2026-12-09T22:28:37.579Z",
   "prices": {
-    "UK100": 10973.55,
-    "GBPUSD": 1.30293,
-    "GBPEUR": 1.19903,
-    "US500": 7210.4,
-    "NAS100": 26629.65,
-    "BRENT": 91.563,
-    "COPPER": 5.6212,
-    "VIX": 21.005,
-    "USDX": 104.826,
-    "XAUUSD": 3764.955,
-    "UK100_dayPct": -0.25
+    "UK100": 11011.15,
+    "GBPUSD": 1.30482,
+    "GBPEUR": 1.19791,
+    "US500": 7266.9,
+    "NAS100": 26879.95,
+    "BRENT": 91.867,
+    "COPPER": 5.696,
+    "VIX": 20.405,
+    "USDX": 104.598,
+    "XAUUSD": 3832.515,
+    "UK100_dayPct": 0.09
   },
   "fx": {
-    "gbpUsdDayPct": 0.11,
+    "gbpUsdDayPct": -0.03,
     "gbpUsd20dPercentile": 17,
     "sterlingEri": 85.2582,
     "sterlingEriDayChange": 0.13,
@@ -36,24 +36,24 @@
     "daysToMpc": 8
   },
   "usLinkage": {
-    "us500DayPct": -0.48,
-    "nas100DayPct": -0.09,
-    "vix": 21.005,
+    "us500DayPct": 0.3,
+    "nas100DayPct": 0.85,
+    "vix": 20.405,
     "vixRegime": "NORMAL",
     "us10y": 5.01,
-    "usdx": 104.826
+    "usdx": 104.598
   },
   "commodities": {
-    "brentDayPct": -1.05,
-    "copperDayPct": 0.67,
-    "goldDayPct": 0.17,
+    "brentDayPct": -0.72,
+    "copperDayPct": 2.01,
+    "goldDayPct": 1.97,
     "brent20dTrend": "UP"
   },
   "europeanTape": {
-    "eurostoxx50DayPct": -0.15,
-    "dax40DayPct": 0.12,
-    "eurUsdDayPct": 0.03,
-    "ftseDaxCorr20d": 0.94,
+    "eurostoxx50DayPct": 0.34,
+    "dax40DayPct": 0.44,
+    "eurUsdDayPct": -0.01,
+    "ftseDaxCorr20d": 0.95,
     "ftseSx5eCorr20d": 0.92,
     "tapeAgreement": "ALIGNED",
     "preOpenLead": "NONE"
@@ -69,15 +69,15 @@
     {
       "sector": "ENERGY",
       "weightNote": "Shell, BP — top-5 index weights",
-      "driver": "Brent -1.05%",
+      "driver": "Brent -0.72%",
       "read": "BEARISH",
       "detail": "Higher oil lifts the energy majors directly."
     },
     {
       "sector": "MINERS",
       "weightNote": "Rio, Glencore, Anglo, Antofagasta",
-      "driver": "Copper +0.67%",
-      "read": "NEUTRAL",
+      "driver": "Copper +2.01%",
+      "read": "BULLISH",
       "detail": "Copper is the fast proxy for China demand + global growth."
     },
     {
@@ -122,77 +122,83 @@
   ],
   "newsItems": [
     {
+      "headline": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+      "hoursAgo": 0.8
+    },
+    {
+      "headline": "US House votes to avert shutdown as Senate struggles to align on strategy - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
+      "hoursAgo": 2.1
+    },
+    {
       "headline": "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
-      "hoursAgo": 2.7
+      "hoursAgo": 5.5
     },
     {
       "headline": "ECB to hike rates on December 17 and again next quarter, economists say - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlV0NUZzbWpZZFhVWlRmTkZ1Y3VQYnV6SVJjb2ZrV042d3MzRHhWYTh2TEQwYlJmVTdtTmVfeXFPZGNtT1VkeUhDdGNGTVRQOTNleElGNE5zNmdGY0U5RVRxN0V4RndJT0JyMmZhY1hmV1dpcmd5NXlpdEQ2N0JuU3ZnMXFBa0dRZGhPSnRHaUpkeENWQ1pvZ2Q5TDNhbFdtem91Wg?oc=5",
-      "hoursAgo": 4.9
+      "hoursAgo": 7.7
     },
     {
       "headline": "Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDZnZV9vOHJ6R3l6NXlzZXIwU0dXd2xxRlJWb3MtUDcxWXp6Z1RXck9mUS1kZmJFbXlxcTQ1WDBCR2g4MWVLTEhLajd6aTlOLWd2dk5kZnd6dVdtZ0pDNkhpNk1IcE9pN1NHZ3JzdXJIZFotTnU2Sjk4c0NweTBRa1RkQzFiLXZrbkRoWkowSGs?oc=5",
-      "hoursAgo": 6.2
+      "hoursAgo": 8.9
     },
     {
       "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
-      "hoursAgo": 7.7
+      "hoursAgo": 10.5
     },
     {
       "headline": "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5",
-      "hoursAgo": 15.2
-    },
-    {
-      "headline": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
-      "hoursAgo": 23.3
+      "hoursAgo": 18
     }
   ],
   "riskTone": null,
   "bias": {
-    "score": -5,
-    "label": "BEARISH",
+    "score": 3,
+    "label": "BULLISH",
     "conviction": "MEDIUM",
     "drivers": [
       {
         "name": "GBP",
         "weight": 3,
         "impact": "NEUTRAL",
-        "detail": "GBP/USD +0.11% → FTSE headwind (sign-flipped)"
+        "detail": "GBP/USD -0.03% → FTSE tailwind (sign-flipped)"
       },
       {
         "name": "US futures",
         "weight": 2.5,
-        "impact": "BEARISH",
-        "detail": "US500 -0.48% today"
+        "impact": "BULLISH",
+        "detail": "US500 +0.3% today"
       },
       {
         "name": "VIX regime",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "VIX 21.005 — NORMAL regime"
+        "detail": "VIX 20.405 — NORMAL regime"
       },
       {
         "name": "Brent",
         "weight": 1.5,
         "impact": "BEARISH",
-        "detail": "Brent -1.05% (energy majors)"
+        "detail": "Brent -0.72% (energy majors)"
       },
       {
         "name": "Copper (China proxy)",
         "weight": 1.5,
         "impact": "BULLISH",
-        "detail": "Copper +0.67% (miners/China)"
+        "detail": "Copper +2.01% (miners/China)"
       },
       {
         "name": "Gilts / rotation",
@@ -215,14 +221,14 @@
       {
         "name": "European tape (SX5E/DAX)",
         "weight": 1,
-        "impact": "NEUTRAL",
-        "detail": "SX5E -0.15% / DAX +0.12%"
+        "impact": "BULLISH",
+        "detail": "SX5E +0.34% / DAX +0.44%"
       }
     ],
     "eventSuppressed": true
   },
   "orbContext": {
-    "computedAt": "2026-12-09T19:43:59.828Z",
+    "computedAt": "2026-12-09T22:28:37.578Z",
     "mode": "CLOSED",
     "cashOpenLondon": "08:00 GMT",
     "overnightHigh": 11024.9,
@@ -232,8 +238,8 @@
     "priorClose": 11000.9,
     "prevWeekHigh": 11039.9,
     "prevWeekLow": 10697.3,
-    "gapPts": -27.4,
-    "gapPct": -0.25,
+    "gapPts": 10.3,
+    "gapPct": 0.09,
     "orbHigh": 11024.9,
     "orbLow": 10997.5,
     "orbBrokenDirection": "UP",
@@ -245,27 +251,34 @@
       }
     ],
     "adr14": 125.7,
-    "adrUsedPct": 67,
+    "adrUsedPct": 122,
     "expansionState": {
       "label": "NORMAL",
-      "rangeSoFarPct": 67,
+      "rangeSoFarPct": 122,
       "expectedRangePctByNow": 100,
-      "rangeVsTypical": 0.67,
+      "rangeVsTypical": 1.22,
       "expectedVolPctByNow": 100,
       "moveMostlyDone": true,
-      "note": "Range 67% of ADR vs ~100% typical by 16:00 BST (about the typical pace). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
+      "note": "Range 122% of ADR vs ~100% typical by 16:00 BST (about the typical pace). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
     }
   },
   "orbIntel": {
-    "stance": "FADE_FAVOURED",
-    "stanceLine": "Fade day — the ORB break was a trap — ORB broke UP but price has fully reclaimed the range (back below 10997.5) — the break was a liquidity sweep; the reclaim direction is in control, don't trade the original break.",
+    "stance": "BREAKOUTS_SUSPECT",
+    "stanceLine": "Breakouts suspect in both directions today — 122% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing.",
     "signals": [
       {
-        "direction": "FAVOURS_SHORT",
+        "direction": "BREAKOUT_SUSPECT",
         "severity": "STRONG",
-        "source": "STRUCTURE",
-        "rule": "R1",
-        "text": "ORB broke UP but price has fully reclaimed the range (back below 10997.5) — the break was a liquidity sweep; the reclaim direction is in control, don't trade the original break."
+        "source": "RANGE",
+        "rule": "R4",
+        "text": "122% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing."
+      },
+      {
+        "direction": "NEUTRAL",
+        "severity": "CAUTION",
+        "source": "RANGE",
+        "rule": "R7",
+        "text": "The obvious draw (PDH 11049.2) sits beyond what's left of a typical day's range — targets past it are stretch-only today."
       },
       {
         "direction": "BREAKOUT_SUSPECT",
@@ -275,11 +288,18 @@
         "text": "FOMC Rate Decision @ 19:00 GMT today — pre-release breaks are positioning, not conviction."
       },
       {
-        "direction": "FAVOURS_SHORT",
+        "direction": "FAVOURS_LONG",
+        "severity": "INFO",
+        "source": "TAPE",
+        "rule": "R8",
+        "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.34%) — the cross-market lean is up."
+      },
+      {
+        "direction": "FAVOURS_LONG",
         "severity": "INFO",
         "source": "TAPE",
         "rule": "R9",
-        "text": "Past 13:30 with US futures -0.48% — the 14:30 US handoff argues against holding longs into the US open."
+        "text": "Past 13:30 with US futures +0.3% — the 14:30 US handoff argues for holding longs into the US open."
       },
       {
         "direction": "BREAKOUT_SUSPECT",

@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-09T19:43:47.700Z",
+  "generatedAt": "2026-12-09T22:28:32.718Z",
   "yields": {
     "US10Y": 5.01,
-    "US2Y": 4.79,
-    "realYield10Y": 2.89,
-    "realYield5Y": 2.73,
-    "curve2s10s": 22,
-    "breakeven10Y": 2.13,
-    "breakeven5Y": 2.13,
-    "forward5y5y": 2.13,
+    "US2Y": 4.83,
+    "realYield10Y": 2.88,
+    "realYield5Y": 2.72,
+    "curve2s10s": 18,
+    "breakeven10Y": 2.11,
+    "breakeven5Y": 2.14,
+    "forward5y5y": 2.08,
     "dayOverDay": {
       "US10Y": 0,
-      "US2Y": 0,
+      "US2Y": 0.04,
       "realYield10Y": -0.01
     }
   },
@@ -34,26 +34,26 @@
     "openInterestChange": -10560
   },
   "etfFlows": {
-    "gldTonnes": 1002.6,
-    "gldWoWChange": 0.4,
-    "trend3W": "FLAT"
+    "gldTonnes": 983.6,
+    "gldWoWChange": -19,
+    "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3760,
-    "XAGUSD": 45.396,
-    "EURUSD": 1.08596,
-    "USDJPY": 161.344,
-    "USDCHF": 0.85579,
-    "USDCNH": 6.678,
-    "GBPUSD": 1.30228,
-    "USDCAD": 1.43184,
-    "USDSEK": 10.36321,
-    "US500": 7207.9,
-    "GER40": 25929.55,
-    "UK100": 10972.05,
-    "ADR_14day": 111.1,
-    "ADR_usedToday": 99.4,
-    "goldSilverRatio": 82.8
+    "XAUUSD": 3832.515,
+    "XAGUSD": 46.992,
+    "EURUSD": 1.0892,
+    "USDJPY": 161.006,
+    "USDCHF": 0.85365,
+    "USDCNH": 6.67495,
+    "GBPUSD": 1.30482,
+    "USDCAD": 1.42989,
+    "USDSEK": 10.3278,
+    "US500": 7266.9,
+    "GER40": 26019.9,
+    "UK100": 11011.15,
+    "ADR_14day": 109.3,
+    "ADR_usedToday": 136.5,
+    "goldSilverRatio": 81.6
   },
   "dollarLiquidity": {
     "stlfsi": -0.4519,
@@ -66,51 +66,51 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "source": "CNBC",
+      "publishedAt": "2026-12-09T21:42:42.000Z",
+      "hoursAgo": 0.8
+    },
+    {
+      "headline": "US House votes to avert shutdown as Senate struggles to align on strategy - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-09T20:24:27.000Z",
+      "hoursAgo": 2.1
+    },
+    {
+      "headline": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+      "source": "CNBC",
+      "publishedAt": "2026-12-09T20:11:45.000Z",
+      "hoursAgo": 2.3
+    },
+    {
       "headline": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
       "source": "CNBC",
       "publishedAt": "2026-12-09T19:04:42.000Z",
-      "hoursAgo": 0.7
+      "hoursAgo": 3.4
     },
     {
       "headline": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
       "source": "CNBC",
       "publishedAt": "2026-12-09T19:04:33.000Z",
-      "hoursAgo": 0.7
+      "hoursAgo": 3.4
     },
     {
       "headline": "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-09T16:59:44.000Z",
-      "hoursAgo": 2.7
+      "hoursAgo": 5.5
     },
     {
       "headline": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-09T16:52:02.000Z",
-      "hoursAgo": 2.9
+      "hoursAgo": 5.6
     },
     {
       "headline": "ECB to hike rates on December 17 and again next quarter, economists say - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-09T14:48:27.000Z",
-      "hoursAgo": 4.9
-    },
-    {
-      "headline": "Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-09T13:32:19.000Z",
-      "hoursAgo": 6.2
-    },
-    {
-      "headline": "Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-09T12:04:42.000Z",
-      "hoursAgo": 7.7
-    },
-    {
-      "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-      "source": "CNBC",
-      "publishedAt": "2026-12-09T12:00:02.000Z",
       "hoursAgo": 7.7
     }
   ],
