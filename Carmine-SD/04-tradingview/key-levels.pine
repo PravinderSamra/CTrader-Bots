@@ -1,6 +1,7 @@
 //@version=6
 // ═══════════════════════════════════════════════════════════════════════
 //  KEY LEVELS  —  PDH/PDL · PDC · PMH/PML · Opening Ranges · VWAP
+//                 Previous session volume profile: VAH · POC · VAL
 //
 //  Every level has its own on/off switch, its own colour and its own
 //  editable label text, all on one row in the settings panel.
@@ -92,6 +93,26 @@ sVWAP = input.bool(false, "Session VWAP",      inline="vw", group=g6,
              "because it hugs price rather than stacking horizontal lines.", display=display.none)
 cVWAP = input.color(color.new(#607D8B, 0), "", inline="vw", group=g6, display=display.none)
 
+g7 = "Previous session volume profile"
+sVAH = input.bool(true,  "Value area high",   inline="vah", group=g7, display=display.none)
+cVAH = input.color(color.new(#EC407A, 0), "", inline="vah", group=g7, display=display.none)
+tVAH = input.string("VAH", "",               inline="vah", group=g7, display=display.none)
+
+sPOC = input.bool(true,  "Point of control",  inline="poc", group=g7, display=display.none)
+cPOC = input.color(color.new(#FFEB3B, 0), "", inline="poc", group=g7, display=display.none)
+tPOC = input.string("POC", "",               inline="poc", group=g7, display=display.none)
+
+sVAL = input.bool(true,  "Value area low",    inline="val", group=g7, display=display.none)
+cVAL = input.color(color.new(#EC407A, 0), "", inline="val", group=g7, display=display.none)
+tVAL = input.string("VAL", "",               inline="val", group=g7, display=display.none)
+
+vpRows = input.int(24, "Rows", minval=4, maxval=200, group=g7,
+     tooltip="TradingView's own Session Volume Profile defaults to 24 rows. " +
+             "Leave this at 24 if you want the two to agree.", display=display.none)
+vaPct  = input.float(70, "Value area %", minval=50, maxval=95, step=1, group=g7,
+     tooltip="The share of the session's volume the value area holds. " +
+             "70 is the standard and is what TradingView uses.", display=display.none)
+
 // ─────────────────────── Session detection ───────────────────────
 inPM   = not na(time(timeframe.period, pmSess,  tz))
 inRTH  = not na(time(timeframe.period, rthSess, tz))
@@ -170,22 +191,93 @@ else if inRTH
         oBH := math.max(oBH, high)
         oBL := math.min(oBL, low)
 
+// ──────────────── Previous session volume profile ────────────────
+// Built from the chart's own bars across the RTH window and published at the
+// close, the same way PDH/PDL are. Resolution follows the chart: a 1-minute
+// chart gives ~390 samples a session, which is plenty. Above 5 minutes the
+// rows coarsen and the numbers drift from TradingView's Session Volume Profile.
+var float[] vpH  = array.new_float(0)
+var float[] vpL  = array.new_float(0)
+var float[] vpV  = array.new_float(0)
+var float   pVAH = na
+var float   pPOC = na
+var float   pVAL = na
+
+if newRTH
+    array.clear(vpH)
+    array.clear(vpL)
+    array.clear(vpV)
+if inRTH
+    array.push(vpH, high)
+    array.push(vpL, low)
+    array.push(vpV, nz(volume))
+
+if not inRTH and inRTH[1] and array.size(vpV) > 0 and array.sum(vpV) > 0
+    float hi  = array.max(vpH)
+    float lo  = array.min(vpL)
+    float rng = hi - lo
+    if rng > 0
+        float   rowH = rng / vpRows
+        float[] prof = array.new_float(vpRows, 0.0)
+        // spread each bar's volume evenly over the rows its range covers
+        for b = 0 to array.size(vpV) - 1
+            float bv = array.get(vpV, b)
+            if bv > 0
+                // price - lo is never negative, so int() truncation is floor
+                int i0 = int((array.get(vpL, b) - lo) / rowH)
+                int i1 = int((array.get(vpH, b) - lo) / rowH)
+                if i0 < 0
+                    i0 := 0
+                if i1 > vpRows - 1
+                    i1 := vpRows - 1
+                if i1 < i0
+                    i1 := i0
+                float per = bv / (i1 - i0 + 1)
+                for r = i0 to i1
+                    array.set(prof, r, array.get(prof, r) + per)
+        // point of control: the heaviest row, first one winning a tie
+        int   poc  = 0
+        float best = -1.0
+        for r = 0 to vpRows - 1
+            float v = array.get(prof, r)
+            if v > best
+                best := v
+                poc  := r
+        // value area: grow out from the POC, each step taking the heavier
+        // neighbour, until the rows held cover vaPct of the session's volume
+        float target = array.sum(prof) * vaPct / 100.0
+        float acc    = array.get(prof, poc)
+        int   up     = poc
+        int   dn     = poc
+        while acc < target and (up < vpRows - 1 or dn > 0)
+            float vUp = up < vpRows - 1 ? array.get(prof, up + 1) : -1.0
+            float vDn = dn > 0          ? array.get(prof, dn - 1) : -1.0
+            if vUp >= vDn
+                up  += 1
+                acc += vUp
+            else
+                dn  -= 1
+                acc += vDn
+        pVAH := math.round_to_mintick(lo + (up  + 1)   * rowH)
+        pPOC := math.round_to_mintick(lo + (poc + 0.5) * rowH)
+        pVAL := math.round_to_mintick(lo +  dn         * rowH)
+
 // ──────────────────────── Draw the levels ────────────────────────
-prices = array.from(pdH,  pdL,  pdC,  pmH,     pmL,     oAH,     oAL,     oBH,     oBL)
-shows  = array.from(sPDH, sPDL, sPDC, sPMH,    sPML,    sOAH,    sOAL,    sOBH,    sOBL)
-cols   = array.from(cPDH, cPDL, cPDC, cPMH,    cPML,    cOAH,    cOAL,    cOBH,    cOBL)
-txts   = array.from(tPDH, tPDL, tPDC, tPMH,    tPML,    tOAH,    tOAL,    tOBH,    tOBL)
-valids = array.from(true, true, true, pmValid, pmValid, oAValid, oAValid, oBValid, oBValid)
+prices = array.from(pdH,  pdL,  pdC,  pmH,     pmL,     oAH,     oAL,     oBH,     oBL,     pVAH, pPOC, pVAL)
+shows  = array.from(sPDH, sPDL, sPDC, sPMH,    sPML,    sOAH,    sOAL,    sOBH,    sOBL,    sVAH, sPOC, sVAL)
+cols   = array.from(cPDH, cPDL, cPDC, cPMH,    cPML,    cOAH,    cOAL,    cOBH,    cOBL,    cVAH, cPOC, cVAL)
+txts   = array.from(tPDH, tPDL, tPDC, tPMH,    tPML,    tOAH,    tOAL,    tOBH,    tOBL,    tVAH, tPOC, tVAL)
+valids = array.from(true, true, true, pmValid, pmValid, oAValid, oAValid, oBValid, oBValid, true, true, true)
 // step levels settle once per day; the rest accumulate and may move their line
-steps  = array.from(true, true, true, false,   false,   false,   false,   false,   false)
+steps  = array.from(true, true, true, false,   false,   false,   false,   false,   false,   true, true, true)
 
 labelTol = syminfo.mintick * 4
 
-var line[]  lns = array.new_line(9,  na)
-var label[] lbs = array.new_label(9, na)
+var line[]  lns = array.new_line(12,  na)
+var label[] lbs = array.new_label(12, na)
 
 if newDay
-    for i = 0 to 8
+    for i = 0 to 11
         if not showHistory
             line.delete(array.get(lns, i))
             label.delete(array.get(lbs, i))
@@ -197,9 +289,9 @@ if newDay
 // in the first five minutes, and that reads "5m ORH / 15m ORH  7342.00".
 // owner[i] == i means level i draws the label; otherwise its name was merged
 // into an earlier level's and it draws none.
-owner = array.new_int(9, -1)
-names = array.new_string(9, "")
-for i = 0 to 8
+owner = array.new_int(12, -1)
+names = array.new_string(12, "")
+for i = 0 to 11
     px = array.get(prices, i)
     if array.get(shows, i) and array.get(valids, i) and not na(px)
         int o = -1
@@ -215,7 +307,7 @@ for i = 0 to 8
             array.set(owner, i, o)
             array.set(names, o, array.get(names, o) + " / " + array.get(txts, i))
 
-for i = 0 to 8
+for i = 0 to 11
     px = array.get(prices, i)
     lb = array.get(lbs, i)
     if array.get(shows, i) and array.get(valids, i) and not na(px)
