@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-08T19:32:31.356Z",
+  "generatedAt": "2026-12-09T03:04:09.673Z",
   "yields": {
     "US10Y": 5.01,
     "US2Y": 4.79,
-    "realYield10Y": 2.9,
+    "realYield10Y": 2.89,
     "realYield5Y": 2.73,
     "curve2s10s": 22,
-    "breakeven10Y": 2.12,
-    "breakeven5Y": 2.11,
+    "breakeven10Y": 2.13,
+    "breakeven5Y": 2.13,
     "forward5y5y": 2.13,
     "dayOverDay": {
-      "US10Y": -0.07,
-      "US2Y": -0.07,
-      "realYield10Y": -0.05
+      "US10Y": 0,
+      "US2Y": 0,
+      "realYield10Y": -0.01
     }
   },
   "fedExpectations": {
@@ -34,26 +34,26 @@
     "openInterestChange": -10560
   },
   "etfFlows": {
-    "gldTonnes": 1000.1,
-    "gldWoWChange": 1.9,
+    "gldTonnes": 1002.2,
+    "gldWoWChange": 2.1,
     "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3769.475,
-    "XAGUSD": 45.325,
-    "EURUSD": 1.08651,
-    "USDJPY": 160.7725,
-    "USDCHF": 0.85552,
-    "USDCNH": 6.67517,
-    "GBPUSD": 1.30151,
-    "USDCAD": 1.42437,
-    "USDSEK": 10.3473,
-    "US500": 7252.3,
-    "GER40": 25903.95,
-    "UK100": 11005.85,
-    "ADR_14day": 117,
-    "ADR_usedToday": 44.3,
-    "goldSilverRatio": 83.2
+    "XAUUSD": 3761.51,
+    "XAGUSD": 45.023,
+    "EURUSD": 1.08685,
+    "USDJPY": 160.805,
+    "USDCHF": 0.855,
+    "USDCNH": 6.6758,
+    "GBPUSD": 1.30223,
+    "USDCAD": 1.42375,
+    "USDSEK": 10.34139,
+    "US500": 7218.7,
+    "GER40": 25894.75,
+    "UK100": 11012.35,
+    "ADR_14day": 111.1,
+    "ADR_usedToday": 35.8,
+    "goldSilverRatio": 83.5
   },
   "dollarLiquidity": {
     "stlfsi": -0.143,
@@ -66,52 +66,52 @@
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "Bessent says Iran's economy is collapsing as more sanctions target oil transport - Reuters",
+      "headline": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-08T16:48:47.000Z",
-      "hoursAgo": 2.7
+      "publishedAt": "2026-12-08T22:20:09.000Z",
+      "hoursAgo": 4.7
+    },
+    {
+      "headline": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-08T20:54:29.000Z",
+      "hoursAgo": 6.2
     },
     {
       "headline": "Syrians brave winter cold to celebrate two years since Assad's fall - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-08T15:41:43.000Z",
-      "hoursAgo": 3.8
+      "publishedAt": "2026-12-08T20:48:14.000Z",
+      "hoursAgo": 6.3
     },
     {
-      "headline": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
+      "headline": "EU earmarks 19 strategic critical mineral projects outside the bloc - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-08T15:25:52.000Z",
-      "hoursAgo": 4.1
-    },
-    {
-      "headline": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-08T13:32:19.000Z",
-      "hoursAgo": 6
+      "publishedAt": "2026-12-08T14:27:09.000Z",
+      "hoursAgo": 12.6
     },
     {
       "headline": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-08T10:27:28.000Z",
-      "hoursAgo": 9.1
+      "hoursAgo": 16.6
     },
     {
       "headline": "ECB would only help France if market panics, Lane says - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-08T08:10:01.000Z",
-      "hoursAgo": 11.4
+      "hoursAgo": 18.9
     },
     {
       "headline": "Australia's Northern Star rebuffs Gold Fields' sweetened $25.9 billion takeover bid - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-08T07:20:12.000Z",
-      "hoursAgo": 12.2
+      "hoursAgo": 19.7
     },
     {
       "headline": "EXCLUSIVE: Russia readies ground for central bank chief to stay on and handle Ukraine war fallout - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-08T07:07:18.000Z",
-      "hoursAgo": 12.4
+      "hoursAgo": 19.9
     }
   ],
   "briefing": null

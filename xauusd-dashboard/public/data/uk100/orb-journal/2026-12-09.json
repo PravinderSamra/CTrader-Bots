@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-09",
+  "entries": [
+    {
+      "at": "2026-12-09T03:04:19.194Z",
+      "londonTime": "03:04 GMT",
+      "mode": "PRE_OPEN",
+      "price": 11012.05,
+      "stance": "SHORT_FAVOURED",
+      "stanceLine": "Backdrop favours downside breaks — FOMC Rate Decision @ 19:00 GMT today — pre-release breaks are positioning, not conviction.",
+      "signals": [
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "CAUTION",
+          "source": "EVENT",
+          "rule": "R13",
+          "text": "FOMC Rate Decision @ 19:00 GMT today — pre-release breaks are positioning, not conviction."
+        },
+        {
+          "direction": "FAVOURS_SHORT",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a softer European tape (Euro Stoxx -0.2%) — the cross-market lean is down."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": -4,
+        "label": "BEARISH"
+      },
+      "orb": {
+        "orbHigh": null,
+        "orbLow": null,
+        "orbBrokenDirection": null,
+        "overnightHigh": 11013,
+        "overnightLow": 10978.5,
+        "priorDayHigh": 11049.2,
+        "priorDayLow": 10946.8,
+        "gapPct": 0.1,
+        "adr14": 125.7,
+        "adrUsedPct": 27
+      },
+      "outcome": null
+    }
+  ]
+}
