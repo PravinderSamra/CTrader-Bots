@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:04:09.673Z",
+  "generatedAt": "2026-12-09T19:43:47.700Z",
   "yields": {
     "US10Y": 5.01,
     "US2Y": 4.79,
@@ -22,8 +22,8 @@
     "probHike": 100
   },
   "marketVolatility": {
-    "GVZ": 30.28,
-    "VIX": 23.26
+    "GVZ": 29.64,
+    "VIX": 21.83
   },
   "positioning": {
     "cotNetLong": 144856,
@@ -34,30 +34,30 @@
     "openInterestChange": -10560
   },
   "etfFlows": {
-    "gldTonnes": 1002.2,
-    "gldWoWChange": 2.1,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1002.6,
+    "gldWoWChange": 0.4,
+    "trend3W": "FLAT"
   },
   "snapshotPrices": {
-    "XAUUSD": 3761.51,
-    "XAGUSD": 45.023,
-    "EURUSD": 1.08685,
-    "USDJPY": 160.805,
-    "USDCHF": 0.855,
-    "USDCNH": 6.6758,
-    "GBPUSD": 1.30223,
-    "USDCAD": 1.42375,
-    "USDSEK": 10.34139,
-    "US500": 7218.7,
-    "GER40": 25894.75,
-    "UK100": 11012.35,
+    "XAUUSD": 3760,
+    "XAGUSD": 45.396,
+    "EURUSD": 1.08596,
+    "USDJPY": 161.344,
+    "USDCHF": 0.85579,
+    "USDCNH": 6.678,
+    "GBPUSD": 1.30228,
+    "USDCAD": 1.43184,
+    "USDSEK": 10.36321,
+    "US500": 7207.9,
+    "GER40": 25929.55,
+    "UK100": 10972.05,
     "ADR_14day": 111.1,
-    "ADR_usedToday": 35.8,
-    "goldSilverRatio": 83.5
+    "ADR_usedToday": 99.4,
+    "goldSilverRatio": 82.8
   },
   "dollarLiquidity": {
-    "stlfsi": -0.143,
-    "nfci": -0.407
+    "stlfsi": -0.4519,
+    "nfci": -0.422
   },
   "geopoliticalRisk": {
     "gpr": 119,
@@ -66,52 +66,52 @@
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-08T22:20:09.000Z",
-      "hoursAgo": 4.7
+      "headline": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+      "source": "CNBC",
+      "publishedAt": "2026-12-09T19:04:42.000Z",
+      "hoursAgo": 0.7
     },
     {
-      "headline": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
+      "headline": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+      "source": "CNBC",
+      "publishedAt": "2026-12-09T19:04:33.000Z",
+      "hoursAgo": 0.7
+    },
+    {
+      "headline": "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-08T20:54:29.000Z",
+      "publishedAt": "2026-12-09T16:59:44.000Z",
+      "hoursAgo": 2.7
+    },
+    {
+      "headline": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-09T16:52:02.000Z",
+      "hoursAgo": 2.9
+    },
+    {
+      "headline": "ECB to hike rates on December 17 and again next quarter, economists say - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-09T14:48:27.000Z",
+      "hoursAgo": 4.9
+    },
+    {
+      "headline": "Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-09T13:32:19.000Z",
       "hoursAgo": 6.2
     },
     {
-      "headline": "Syrians brave winter cold to celebrate two years since Assad's fall - Reuters",
+      "headline": "Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-08T20:48:14.000Z",
-      "hoursAgo": 6.3
+      "publishedAt": "2026-12-09T12:04:42.000Z",
+      "hoursAgo": 7.7
     },
     {
-      "headline": "EU earmarks 19 strategic critical mineral projects outside the bloc - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-08T14:27:09.000Z",
-      "hoursAgo": 12.6
-    },
-    {
-      "headline": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-08T10:27:28.000Z",
-      "hoursAgo": 16.6
-    },
-    {
-      "headline": "ECB would only help France if market panics, Lane says - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-08T08:10:01.000Z",
-      "hoursAgo": 18.9
-    },
-    {
-      "headline": "Australia's Northern Star rebuffs Gold Fields' sweetened $25.9 billion takeover bid - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-08T07:20:12.000Z",
-      "hoursAgo": 19.7
-    },
-    {
-      "headline": "EXCLUSIVE: Russia readies ground for central bank chief to stay on and handle Ukraine war fallout - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-08T07:07:18.000Z",
-      "hoursAgo": 19.9
+      "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+      "source": "CNBC",
+      "publishedAt": "2026-12-09T12:00:02.000Z",
+      "hoursAgo": 7.7
     }
   ],
   "briefing": null
