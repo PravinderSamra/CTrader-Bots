@@ -193,9 +193,10 @@ else if inRTH
 
 // ──────────────── Previous session volume profile ────────────────
 // Built from the chart's own bars across the RTH window and published at the
-// close, the same way PDH/PDL are. Resolution follows the chart: a 1-minute
-// chart gives ~390 samples a session, which is plenty. Above 5 minutes the
-// rows coarsen and the numbers drift from TradingView's Session Volume Profile.
+// close, the same way PDH/PDL are. Resolution follows the chart, so RUN THIS
+// ON A 1-MINUTE CHART: a session is then ~390 samples and the rows resolve
+// cleanly. On 5 minutes each bar's volume smears across more rows than it
+// really touched, which can shift a row boundary; above that it is worse.
 var float[] vpH  = array.new_float(0)
 var float[] vpL  = array.new_float(0)
 var float[] vpV  = array.new_float(0)
@@ -243,20 +244,37 @@ if not inRTH and inRTH[1] and array.size(vpV) > 0 and array.sum(vpV) > 0
             if v > best
                 best := v
                 poc  := r
-        // value area: grow out from the POC, each step taking the heavier
-        // neighbour, until the rows held cover vaPct of the session's volume
+        // Value area: grow out from the POC until the rows held cover vaPct of
+        // the session's volume. Two rows at a time, taking the heavier pair —
+        // the classic Market Profile method, and what TradingView's own Session
+        // Volume Profile does. Expanding one row at a time gives an even row
+        // count and drifts a row wide on whichever side the last step fell.
         float target = array.sum(prof) * vaPct / 100.0
         float acc    = array.get(prof, poc)
         int   up     = poc
         int   dn     = poc
         while acc < target and (up < vpRows - 1 or dn > 0)
-            float vUp = up < vpRows - 1 ? array.get(prof, up + 1) : -1.0
-            float vDn = dn > 0          ? array.get(prof, dn - 1) : -1.0
-            if vUp >= vDn
-                up  += 1
+            float vUp = 0.0
+            int   nUp = 0
+            if up < vpRows - 1
+                vUp += array.get(prof, up + 1)
+                nUp += 1
+            if up < vpRows - 2
+                vUp += array.get(prof, up + 2)
+                nUp += 1
+            float vDn = 0.0
+            int   nDn = 0
+            if dn > 0
+                vDn += array.get(prof, dn - 1)
+                nDn += 1
+            if dn > 1
+                vDn += array.get(prof, dn - 2)
+                nDn += 1
+            if nUp > 0 and (nDn == 0 or vUp >= vDn)
+                up  += nUp
                 acc += vUp
             else
-                dn  -= 1
+                dn  -= nDn
                 acc += vDn
         pVAH := math.round_to_mintick(lo + (up  + 1)   * rowH)
         pPOC := math.round_to_mintick(lo + (poc + 0.5) * rowH)
