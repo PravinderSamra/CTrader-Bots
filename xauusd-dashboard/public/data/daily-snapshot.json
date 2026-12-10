@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T22:28:32.718Z",
+  "generatedAt": "2026-12-10T08:40:02.746Z",
   "yields": {
     "US10Y": 5.01,
     "US2Y": 4.83,
@@ -16,7 +16,7 @@
     }
   },
   "fedExpectations": {
-    "nextMeeting": "2026-12-09",
+    "nextMeeting": "2027-01-27",
     "probCut": 0,
     "probHold": 0,
     "probHike": 100
@@ -34,26 +34,26 @@
     "openInterestChange": -10560
   },
   "etfFlows": {
-    "gldTonnes": 983.6,
-    "gldWoWChange": -19,
-    "trend3W": "OUTFLOW"
+    "gldTonnes": 1000.4,
+    "gldWoWChange": 16.8,
+    "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3832.515,
-    "XAGUSD": 46.992,
-    "EURUSD": 1.0892,
-    "USDJPY": 161.006,
-    "USDCHF": 0.85365,
-    "USDCNH": 6.67495,
-    "GBPUSD": 1.30482,
-    "USDCAD": 1.42989,
-    "USDSEK": 10.3278,
-    "US500": 7266.9,
-    "GER40": 26019.9,
-    "UK100": 11011.15,
-    "ADR_14day": 109.3,
-    "ADR_usedToday": 136.5,
-    "goldSilverRatio": 81.6
+    "XAUUSD": 3768.36,
+    "XAGUSD": 45.053,
+    "EURUSD": 1.08482,
+    "USDJPY": 161.178,
+    "USDCHF": 0.85725,
+    "USDCNH": 6.67462,
+    "GBPUSD": 1.30137,
+    "USDCAD": 1.43311,
+    "USDSEK": 10.39276,
+    "US500": 7194.4,
+    "GER40": 25845.65,
+    "UK100": 10953.45,
+    "ADR_14day": 111.6,
+    "ADR_usedToday": 88.5,
+    "goldSilverRatio": 83.6
   },
   "dollarLiquidity": {
     "stlfsi": -0.4519,
@@ -69,49 +69,49 @@
       "headline": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
       "source": "CNBC",
       "publishedAt": "2026-12-09T21:42:42.000Z",
-      "hoursAgo": 0.8
-    },
-    {
-      "headline": "US House votes to avert shutdown as Senate struggles to align on strategy - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-09T20:24:27.000Z",
-      "hoursAgo": 2.1
+      "hoursAgo": 11
     },
     {
       "headline": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
       "source": "CNBC",
       "publishedAt": "2026-12-09T20:11:45.000Z",
-      "hoursAgo": 2.3
+      "hoursAgo": 12.5
     },
     {
       "headline": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
       "source": "CNBC",
       "publishedAt": "2026-12-09T19:04:42.000Z",
-      "hoursAgo": 3.4
+      "hoursAgo": 13.6
     },
     {
       "headline": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
       "source": "CNBC",
       "publishedAt": "2026-12-09T19:04:33.000Z",
-      "hoursAgo": 3.4
+      "hoursAgo": 13.6
     },
     {
       "headline": "Fed poised to unveil rate hike, updated policymakers' projections - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-09T16:59:44.000Z",
-      "hoursAgo": 5.5
+      "hoursAgo": 15.7
     },
     {
       "headline": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-09T16:52:02.000Z",
-      "hoursAgo": 5.6
+      "hoursAgo": 15.8
     },
     {
       "headline": "ECB to hike rates on December 17 and again next quarter, economists say - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-09T14:48:27.000Z",
-      "hoursAgo": 7.7
+      "hoursAgo": 17.9
+    },
+    {
+      "headline": "Gold rises as dollar pauses ahead of Fed rate decision - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-09T13:32:19.000Z",
+      "hoursAgo": 19.1
     }
   ],
   "briefing": null
