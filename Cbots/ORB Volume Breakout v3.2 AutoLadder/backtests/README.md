@@ -63,3 +63,95 @@ better estimate, and both were computed on $10,000 of headroom.
 
 "43% of legs profitable" and the one-pager's "35–36% win rate" are not in
 conflict: this counts legs, the one-pager counts days.
+
+---
+
+# Why every entry lands at 10:00 New York — 10 December 2026
+
+Vanessa noticed the bot only ever seems to enter at 15:00 UK time and asked
+whether the volume filter needed adjusting. It does not. Measured across the
+Size 5 full-window log, 2021-01 to 2026-10.
+
+## It is the trading window, not the volume filter
+
+From the live `.cbotset`, both time zones set to America/New_York:
+
+| Setting | NY | UK |
+|---|---|---|
+| Range start | 02:00 | 07:00 |
+| Range end / lock | 09:30 | 14:30 |
+| **Trading start** | **10:00** | **15:00** |
+| Kill switch | 11:00 | 16:00 |
+
+Entries are forbidden before 10:00 NY and the kill switch stops them an hour
+later. With `EnableCatchUpEntry` true and `CatchUpRequiresConfirmationBars`
+false, any range already broken during the 30-minute blackout is taken the
+instant the window opens — at `HH:00:00.415`, the timer firing, not a bar.
+
+Entry times in the log are UTC, so the same moment reads 14:00 in summer and
+15:00 in winter:
+
+```
+14:00 UTC   416    ████████████████████████████████████████████████
+14:10         3
+14:30         6
+14:40         5
+15:00 UTC   211    ██████████████████████████
+15:10         1
+15:20         1
+15:30         1
+15:40         2
+```
+
+**624 catch-up entries against 22 genuine in-window breakouts.**
+
+## Do not switch catch-up off
+
+| | Days | Net | Avg/day | Win % |
+|---|---|---|---|---|
+| Catch-up at window open | 624 | **+$291,030** | +$466 | 36% |
+| In-window breakout | 22 | +$2,905 | +$132 | 45% |
+
+The catch-up entries are the strategy. Disabling catch-up to "fix" the
+clustering would delete 97% of the trades and all of the profit. The 22
+in-window days are too small a sample to read anything into.
+
+The 36% day win rate matches the strategy one-pager's 35-36% computed by a
+different route, so the log parse is sound.
+
+## What the distribution actually looks like
+
+**Median day −$1,208. Average day +$466.** More than half of all days lose
+over twelve hundred dollars and the winners pay for every one of them. That is
+the add-to-winner ladder working as designed, not a fault.
+
+| | |
+|---|---|
+| Longest losing streak | **11 days** |
+| Longest winning streak | **4 days** |
+| Best day | 2025-11-06, +$11,528 |
+| Worst day | 2022-12-14, −$3,535 |
+
+Losing streaks over the six years: 97 ran 2+ days, 24 ran 5+, 5 ran 8+.
+
+```
+ 2 days in a row   x38
+ 3 days in a row   x23
+ 4 days in a row   x12
+ 5 days in a row   x6
+ 6 days in a row   x9
+ 7 days in a row   x4
+ 8 days in a row   x1
+ 9 days in a row   x1
+10 days in a row   x2
+11 days in a row   x1
+```
+
+**Six years, +294%, and it never once won five days in a row.** The return does
+not come from winning streaks. It comes from a single +$11,528 day paying for
+the eleven −$1,200 days around it. Two losing days in a row is the most common
+thing this system does — it happened 97 times.
+
+Scripts used are in the session scratchpad only; the parse keys on the same
+`TRADE ENTERED` / `POSITION CLOSED` lines as `parse_orb_log.py`, grouping legs
+by label into days.
