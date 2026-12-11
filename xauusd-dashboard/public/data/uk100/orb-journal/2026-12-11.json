@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-11",
+  "entries": [
+    {
+      "at": "2026-12-11T00:12:50.856Z",
+      "londonTime": "00:12 GMT",
+      "mode": "PRE_OPEN",
+      "price": 10825.75,
+      "stance": "SHORT_FAVOURED",
+      "stanceLine": "Backdrop favours downside breaks — GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE).",
+      "signals": [
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": -3,
+        "label": "BEARISH"
+      },
+      "orb": {
+        "orbHigh": null,
+        "orbLow": null,
+        "orbBrokenDirection": null,
+        "overnightHigh": 10841.3,
+        "overnightLow": 10814.7,
+        "priorDayHigh": 11034.9,
+        "priorDayLow": 10815.7,
+        "gapPct": 0.04,
+        "adr14": 125.7,
+        "adrUsedPct": 21
+      },
+      "outcome": null
+    }
+  ]
+}
