@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-11T00:12:50.719Z",
+  "generatedAt": "2026-12-11T02:11:40.436Z",
   "prices": {
-    "UK100": 10825.75,
-    "GBPUSD": 1.29147,
-    "GBPEUR": 1.19921,
-    "US500": 7031.9,
-    "NAS100": 25813.25,
-    "BRENT": 91.303,
-    "COPPER": 5.501,
-    "VIX": 23.195,
-    "USDX": 105.733,
-    "XAUUSD": 3664.26,
-    "UK100_dayPct": 0.04
+    "UK100": 10790.05,
+    "GBPUSD": 1.29095,
+    "GBPEUR": 1.19812,
+    "US500": 7022.3,
+    "NAS100": 25762.25,
+    "BRENT": 90.379,
+    "COPPER": 5.4977,
+    "VIX": 23.245,
+    "USDX": 105.692,
+    "XAUUSD": 3652.125,
+    "UK100_dayPct": -0.29
   },
   "fx": {
-    "gbpUsdDayPct": 0.03,
+    "gbpUsdDayPct": -0.01,
     "gbpUsd20dPercentile": 17,
     "sterlingEri": 85.4766,
     "sterlingEriDayChange": 0.22,
@@ -36,23 +36,23 @@
     "daysToMpc": 6
   },
   "usLinkage": {
-    "us500DayPct": -0.03,
-    "nas100DayPct": -0.36,
-    "vix": 23.195,
+    "us500DayPct": -0.17,
+    "nas100DayPct": -0.55,
+    "vix": 23.245,
     "vixRegime": "NORMAL",
     "us10y": 4.92,
-    "usdx": 105.733
+    "usdx": 105.692
   },
   "commodities": {
-    "brentDayPct": -0.6,
-    "copperDayPct": -0.2,
-    "goldDayPct": -0.5,
+    "brentDayPct": -0.99,
+    "copperDayPct": -0.26,
+    "goldDayPct": -0.83,
     "brent20dTrend": "UP"
   },
   "europeanTape": {
-    "eurostoxx50DayPct": 0.07,
-    "dax40DayPct": 0.04,
-    "eurUsdDayPct": 0.06,
+    "eurostoxx50DayPct": -0.28,
+    "dax40DayPct": -0.34,
+    "eurUsdDayPct": 0.11,
     "ftseDaxCorr20d": 0.96,
     "ftseSx5eCorr20d": 0.93,
     "tapeAgreement": "ALIGNED",
@@ -69,14 +69,14 @@
     {
       "sector": "ENERGY",
       "weightNote": "Shell, BP — top-5 index weights",
-      "driver": "Brent -0.6%",
+      "driver": "Brent -0.99%",
       "read": "BEARISH",
       "detail": "Higher oil lifts the energy majors directly."
     },
     {
       "sector": "MINERS",
       "weightNote": "Rio, Glencore, Anglo, Antofagasta",
-      "driver": "Copper -0.2%",
+      "driver": "Copper -0.26%",
       "read": "NEUTRAL",
       "detail": "Copper is the fast proxy for China demand + global growth."
     },
@@ -108,48 +108,48 @@
       "headline": "FTSE 100 ends lower as financial, commodity-linked stocks drag - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXJtd2VNSE82Qnd1WUpaX2wxdTR6ZG9nNlBkVmU0azNJWHdqalQ4LW9kbVJSamtjazltRUtWd3Q5Q3F6eDBfZDFBYTVCakI1OXZ0TFVjbkhwTDdzUVlVajE1eE9WekVBYU02b1hOVG9uanRINGlfLUpBSWlqUkVTRGFMaHZuQWpqVy1PVUc4Q0l1LVk?oc=5",
-      "hoursAgo": 1.7
+      "hoursAgo": 3.7
     },
     {
       "headline": "US inflation remains high, but lower gasoline prices offer some relief - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
-      "hoursAgo": 3.7
+      "hoursAgo": 5.7
     },
     {
       "headline": "Bank of Canada's new forecasting model contributes to more aggressive rate hikes - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZGZEWnhUNWJFSkdJZFU0WXF5Z0FTX1YzMHlFbEk5WGdGVnZwUXF6WHFKZlZPRUVyWWNlTzBfMHZ3cnNiTlo5UHBKRGN4XzVZNVphb0xJUWE4dFFYcEpfMkFLQUIyU2xvcTBOY0xCR1liRFBJYk1qRklqY1Z3c2VtWmtxQ2U3cUhCZTljVFF2S2dTMVI1Q3Jsdk1RS1hhYmZTaWFBOE1qWHczckpZbHdOazlKQlZnRnBNMk83cTByaXgwQQ?oc=5",
-      "hoursAgo": 6.5
+      "hoursAgo": 8.5
     },
     {
       "headline": "Insight: The private company at the center of Trump's strategic minerals plan - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV2lMaE1jaGliR00ySmY0NG9CWDNkWFYxNkQ0RHZxd2x6TkRFNGhKSi1HN1JpWENrNEVtSFphODJHSHkyUWtqWXRQNTJfRS1zSFJyaEtSMVYwSG9KODhMUjBMTHdPSEJnM2VzckVjSEpxai1sMXY2czZadHB4THBhSDNQcURmS0lEamRsZG01b3VEOHB5cGdxbWVpemFEV3l6amlF?oc=5",
-      "hoursAgo": 7
+      "hoursAgo": 8.9
     },
     {
       "headline": "Inside Wealth: Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/10/wealthy-new-yorkers-could-face-a-nearly-55percent-tax-rate.html",
-      "hoursAgo": 8
+      "hoursAgo": 10
     },
     {
       "headline": "EU delays budget showdown to January after Spain says it cannot agree deal this month - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTl3QWtsQU9lS0taU0lJRTZ2VS1MZUpDTEJtWktVSlg4NVBHWVAxRVFSY3owV2ttMFBidkE1YWtzTW5ZQVM2S1BFb0xFc0JsOTlmcnUyY2JFQVBidU5EallVTmFUN2hNWmYxb04tV3d1eFJQU2VxN0U1NEgyckVIU0R2SVFZTWszSnRJbVBsX0plN2REM3BQMVp1d1dpMlR5SExyVzVOZV93OTZkZmJ5ZTloalhlQQ?oc=5",
-      "hoursAgo": 8.7
+      "hoursAgo": 10.7
     },
     {
       "headline": "US weekly jobless claims increase moderately - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYWcwaXk4aVBXUlNVSVlyWGxIXzQza1RPYVlfbUVUTlZuMlp3MnlsZVBFa2l2SXZISVlDTml0UGFHaGJQSjRrTG50eHQzUXBPTl9SSVVTN0pGMGNVZGJXOVYyVnRVQVNYcVlNNnZISDUtQ285UnhOWUFHOUZRTVRmQk1VU3lqa3BpSnZGbkxuUDdzVzA?oc=5",
-      "hoursAgo": 10.4
+      "hoursAgo": 12.4
     }
   ],
   "riskTone": null,
   "bias": {
-    "score": -3,
+    "score": -5,
     "label": "BEARISH",
     "conviction": "MEDIUM",
     "drivers": [
@@ -157,31 +157,31 @@
         "name": "GBP",
         "weight": 3,
         "impact": "NEUTRAL",
-        "detail": "GBP/USD +0.03% → FTSE headwind (sign-flipped)"
+        "detail": "GBP/USD -0.01% → FTSE tailwind (sign-flipped)"
       },
       {
         "name": "US futures",
         "weight": 2.5,
-        "impact": "NEUTRAL",
-        "detail": "US500 -0.03% today"
+        "impact": "BEARISH",
+        "detail": "US500 -0.17% today"
       },
       {
         "name": "VIX regime",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "VIX 23.195 — NORMAL regime"
+        "detail": "VIX 23.245 — NORMAL regime"
       },
       {
         "name": "Brent",
         "weight": 1.5,
-        "impact": "NEUTRAL",
-        "detail": "Brent -0.6% (energy majors)"
+        "impact": "BEARISH",
+        "detail": "Brent -0.99% (energy majors)"
       },
       {
         "name": "Copper (China proxy)",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "Copper -0.2% (miners/China)"
+        "detail": "Copper -0.26% (miners/China)"
       },
       {
         "name": "Gilts / rotation",
@@ -204,34 +204,34 @@
       {
         "name": "European tape (SX5E/DAX)",
         "weight": 2.5,
-        "impact": "NEUTRAL",
-        "detail": "SX5E +0.07% / DAX +0.04%"
+        "impact": "BEARISH",
+        "detail": "SX5E -0.28% / DAX -0.34%"
       }
     ],
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2026-12-11T00:12:50.719Z",
+    "computedAt": "2026-12-11T02:11:40.435Z",
     "mode": "PRE_OPEN",
     "cashOpenLondon": "08:00 GMT",
     "overnightHigh": 10841.3,
-    "overnightLow": 10814.7,
+    "overnightLow": 10782.8,
     "priorDayHigh": 11034.9,
     "priorDayLow": 10815.7,
     "priorClose": 10821.3,
     "prevWeekHigh": 11039.9,
     "prevWeekLow": 10697.3,
-    "gapPts": 4.5,
-    "gapPct": 0.04,
+    "gapPts": -31.2,
+    "gapPct": -0.29,
     "orbHigh": null,
     "orbLow": null,
     "orbBrokenDirection": null,
     "eventWindows": [],
     "adr14": 125.7,
-    "adrUsedPct": 21,
+    "adrUsedPct": 47,
     "expansionState": {
       "label": "UNKNOWN",
-      "rangeSoFarPct": 21,
+      "rangeSoFarPct": 47,
       "expectedRangePctByNow": null,
       "rangeVsTypical": null,
       "expectedVolPctByNow": null,
@@ -241,8 +241,22 @@
   },
   "orbIntel": {
     "stance": "SHORT_FAVOURED",
-    "stanceLine": "Backdrop favours downside breaks — GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE).",
+    "stanceLine": "Backdrop favours downside breaks — Gap down in the bias direction with a tight overnight range — trend-day conditions; the first ORB break short carries the setup.",
     "signals": [
+      {
+        "direction": "FAVOURS_SHORT",
+        "severity": "INFO",
+        "source": "GAP",
+        "rule": "R6",
+        "text": "Gap down in the bias direction with a tight overnight range — trend-day conditions; the first ORB break short carries the setup."
+      },
+      {
+        "direction": "FAVOURS_SHORT",
+        "severity": "INFO",
+        "source": "TAPE",
+        "rule": "R8",
+        "text": "FTSE is tracking a softer European tape (Euro Stoxx -0.28%) — the cross-market lean is down."
+      },
       {
         "direction": "BREAKOUT_SUSPECT",
         "severity": "INFO",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:12:46.927Z",
+  "generatedAt": "2026-12-11T02:11:34.855Z",
   "yields": {
     "US10Y": 4.92,
     "US2Y": 4.78,
@@ -34,26 +34,26 @@
     "openInterestChange": -10560
   },
   "etfFlows": {
-    "gldTonnes": 1029.1,
-    "gldWoWChange": 28.7,
+    "gldTonnes": 1032,
+    "gldWoWChange": 2.9,
     "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3663.29,
-    "XAGUSD": 42.823,
-    "EURUSD": 1.07689,
-    "USDJPY": 161.519,
-    "USDCHF": 0.86466,
-    "USDCNH": 6.68182,
-    "GBPUSD": 1.29146,
-    "USDCAD": 1.44043,
-    "USDSEK": 10.48819,
-    "US500": 7031.7,
-    "GER40": 25374.1,
-    "UK100": 10825.75,
+    "XAUUSD": 3652.76,
+    "XAGUSD": 42.666,
+    "EURUSD": 1.0775,
+    "USDJPY": 161.5755,
+    "USDCHF": 0.86359,
+    "USDCNH": 6.6803,
+    "GBPUSD": 1.29095,
+    "USDCAD": 1.4404,
+    "USDSEK": 10.48312,
+    "US500": 7022.7,
+    "GER40": 25277.55,
+    "UK100": 10790.35,
     "ADR_14day": 114,
-    "ADR_usedToday": 27.3,
-    "goldSilverRatio": 85.5
+    "ADR_usedToday": 43,
+    "goldSilverRatio": 85.6
   },
   "dollarLiquidity": {
     "stlfsi": -0.4519,
@@ -66,46 +66,52 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "Ukraine's central bank governor tenders resignation - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-10T22:19:44.000Z",
+      "hoursAgo": 3.9
+    },
+    {
       "headline": "US inflation remains high, but lower gasoline prices offer some relief - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-10T20:30:45.000Z",
-      "hoursAgo": 3.7
+      "hoursAgo": 5.7
     },
     {
       "headline": "Bank of Canada's new forecasting model contributes to more aggressive rate hikes - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-10T17:42:21.000Z",
-      "hoursAgo": 6.5
+      "hoursAgo": 8.5
     },
     {
       "headline": "Insight: The private company at the center of Trump's strategic minerals plan - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-10T17:15:42.000Z",
-      "hoursAgo": 6.9
+      "hoursAgo": 8.9
     },
     {
       "headline": "Inside Wealth: Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
       "source": "CNBC",
       "publishedAt": "2026-12-10T16:11:31.000Z",
-      "hoursAgo": 8
+      "hoursAgo": 10
     },
     {
       "headline": "US weekly jobless claims increase moderately - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-10T13:47:46.000Z",
-      "hoursAgo": 10.4
+      "hoursAgo": 12.4
     },
     {
       "headline": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
       "source": "CNBC",
       "publishedAt": "2026-12-10T12:39:53.000Z",
-      "hoursAgo": 11.5
+      "hoursAgo": 13.5
     },
     {
       "headline": "Gold falls after 3-week peak as Fed's hawkish outlook dents appeal - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-10T10:39:33.000Z",
-      "hoursAgo": 13.6
+      "hoursAgo": 15.5
     }
   ],
   "briefing": null
