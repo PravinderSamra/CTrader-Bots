@@ -1,59 +1,59 @@
 {
-  "generatedAt": "2026-12-11T02:11:34.855Z",
+  "generatedAt": "2026-12-11T22:41:04.175Z",
   "yields": {
-    "US10Y": 4.92,
+    "US10Y": 4.93,
     "US2Y": 4.78,
-    "realYield10Y": 2.81,
+    "realYield10Y": 2.8,
     "realYield5Y": 2.64,
-    "curve2s10s": 14,
-    "breakeven10Y": 2.13,
-    "breakeven5Y": 2.14,
-    "forward5y5y": 2.12,
+    "curve2s10s": 15,
+    "breakeven10Y": 2.09,
+    "breakeven5Y": 2.09,
+    "forward5y5y": 2.09,
     "dayOverDay": {
-      "US10Y": -0.09,
-      "US2Y": -0.05,
-      "realYield10Y": -0.07
+      "US10Y": 0.01,
+      "US2Y": 0,
+      "realYield10Y": -0.01
     }
   },
   "fedExpectations": {
     "nextMeeting": "2027-01-27",
     "probCut": 0,
-    "probHold": 0,
-    "probHike": 100
+    "probHold": 84,
+    "probHike": 16
   },
   "marketVolatility": {
-    "GVZ": 29.93,
-    "VIX": 20.73
+    "GVZ": 30.9,
+    "VIX": 26.23
   },
   "positioning": {
-    "cotNetLong": 144856,
-    "cotWoWChange": -6529,
+    "cotNetLong": 156456,
+    "cotWoWChange": 11600,
     "crowding": "NEUTRAL",
-    "reportDate": "2026-12-01T00:00:00.000",
-    "openInterest": 511186,
-    "openInterestChange": -10560
+    "reportDate": "2026-12-08T00:00:00.000",
+    "openInterest": 524503,
+    "openInterestChange": 13317
   },
   "etfFlows": {
-    "gldTonnes": 1032,
-    "gldWoWChange": 2.9,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1010.6,
+    "gldWoWChange": -21.4,
+    "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3652.76,
-    "XAGUSD": 42.666,
-    "EURUSD": 1.0775,
-    "USDJPY": 161.5755,
-    "USDCHF": 0.86359,
-    "USDCNH": 6.6803,
-    "GBPUSD": 1.29095,
-    "USDCAD": 1.4404,
-    "USDSEK": 10.48312,
-    "US500": 7022.7,
-    "GER40": 25277.55,
-    "UK100": 10790.35,
-    "ADR_14day": 114,
-    "ADR_usedToday": 43,
-    "goldSilverRatio": 85.6
+    "XAUUSD": 3730.205,
+    "XAGUSD": 43.855,
+    "EURUSD": 1.07831,
+    "USDJPY": 161.408,
+    "USDCHF": 0.86268,
+    "USDCNH": 6.68561,
+    "GBPUSD": 1.29156,
+    "USDCAD": 1.43825,
+    "USDSEK": 10.45122,
+    "US500": 7080.1,
+    "GER40": 25303.1,
+    "UK100": 10778.55,
+    "ADR_14day": 109.6,
+    "ADR_usedToday": 98.9,
+    "goldSilverRatio": 85.1
   },
   "dollarLiquidity": {
     "stlfsi": -0.4519,
@@ -66,52 +66,40 @@
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "Ukraine's central bank governor tenders resignation - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-10T22:19:44.000Z",
-      "hoursAgo": 3.9
+      "headline": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+      "source": "CNBC",
+      "publishedAt": "2026-12-11T16:23:44.000Z",
+      "hoursAgo": 6.3
     },
     {
-      "headline": "US inflation remains high, but lower gasoline prices offer some relief - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-10T20:30:45.000Z",
-      "hoursAgo": 5.7
-    },
-    {
-      "headline": "Bank of Canada's new forecasting model contributes to more aggressive rate hikes - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-10T17:42:21.000Z",
-      "hoursAgo": 8.5
-    },
-    {
-      "headline": "Insight: The private company at the center of Trump's strategic minerals plan - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-10T17:15:42.000Z",
+      "headline": "We're trimming our position in a stock that is in the Federal Reserve's crosshairs",
+      "source": "CNBC",
+      "publishedAt": "2026-12-11T13:47:45.000Z",
       "hoursAgo": 8.9
     },
     {
-      "headline": "Inside Wealth: Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
-      "source": "CNBC",
-      "publishedAt": "2026-12-10T16:11:31.000Z",
-      "hoursAgo": 10
-    },
-    {
-      "headline": "US weekly jobless claims increase moderately - Reuters",
+      "headline": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-10T13:47:46.000Z",
-      "hoursAgo": 12.4
+      "publishedAt": "2026-12-11T12:14:57.000Z",
+      "hoursAgo": 10.4
     },
     {
-      "headline": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
+      "headline": "Last-mile delivery companies gain ground as retailers diversify carriers",
       "source": "CNBC",
-      "publishedAt": "2026-12-10T12:39:53.000Z",
-      "hoursAgo": 13.5
+      "publishedAt": "2026-12-11T12:00:01.000Z",
+      "hoursAgo": 10.7
     },
     {
-      "headline": "Gold falls after 3-week peak as Fed's hawkish outlook dents appeal - Reuters",
+      "headline": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+      "source": "CNBC",
+      "publishedAt": "2026-12-11T11:34:51.000Z",
+      "hoursAgo": 11.1
+    },
+    {
+      "headline": "Dollar set for seventh consecutive weekly rise as investors sour on AI trade - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-10T10:39:33.000Z",
-      "hoursAgo": 15.5
+      "publishedAt": "2026-12-11T10:02:26.000Z",
+      "hoursAgo": 12.6
     }
   ],
   "briefing": null
