@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:41:04.175Z",
+  "generatedAt": "2026-12-12T00:31:28.356Z",
   "yields": {
     "US10Y": 4.93,
     "US2Y": 4.78,
@@ -35,8 +35,8 @@
   },
   "etfFlows": {
     "gldTonnes": 1010.6,
-    "gldWoWChange": -21.4,
-    "trend3W": "OUTFLOW"
+    "gldWoWChange": 0,
+    "trend3W": "FLAT"
   },
   "snapshotPrices": {
     "XAUUSD": 3730.205,
@@ -69,37 +69,37 @@
       "headline": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
       "source": "CNBC",
       "publishedAt": "2026-12-11T16:23:44.000Z",
-      "hoursAgo": 6.3
+      "hoursAgo": 8.1
     },
     {
       "headline": "We're trimming our position in a stock that is in the Federal Reserve's crosshairs",
       "source": "CNBC",
       "publishedAt": "2026-12-11T13:47:45.000Z",
-      "hoursAgo": 8.9
+      "hoursAgo": 10.7
     },
     {
       "headline": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-11T12:14:57.000Z",
-      "hoursAgo": 10.4
+      "hoursAgo": 12.3
     },
     {
       "headline": "Last-mile delivery companies gain ground as retailers diversify carriers",
       "source": "CNBC",
       "publishedAt": "2026-12-11T12:00:01.000Z",
-      "hoursAgo": 10.7
+      "hoursAgo": 12.5
     },
     {
       "headline": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
       "source": "CNBC",
       "publishedAt": "2026-12-11T11:34:51.000Z",
-      "hoursAgo": 11.1
+      "hoursAgo": 12.9
     },
     {
       "headline": "Dollar set for seventh consecutive weekly rise as investors sour on AI trade - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-11T10:02:26.000Z",
-      "hoursAgo": 12.6
+      "hoursAgo": 14.5
     }
   ],
   "briefing": null

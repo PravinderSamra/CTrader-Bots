@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T22:41:08.721Z",
+  "generatedAt": "2026-12-12T00:31:33.167Z",
   "prices": {
     "UK100": 10778.55,
     "GBPUSD": 1.29156,
@@ -33,7 +33,7 @@
     "giltUst10ySpread": 0.19,
     "longEndStress": false,
     "nextMpcDate": "2026-12-17",
-    "daysToMpc": 6
+    "daysToMpc": 5
   },
   "usLinkage": {
     "us500DayPct": 0.65,
@@ -108,19 +108,19 @@
       "headline": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-      "hoursAgo": 6.3
+      "hoursAgo": 8.1
     },
     {
       "headline": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-      "hoursAgo": 11.1
+      "hoursAgo": 12.9
     },
     {
       "headline": "French PM rams another budget bill through parliament after surviving no-confidence votes - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzJVTUpxZ2wxWk13MVNFallVb0JEaDFrUGJJMG9fTmM4VnJfdFRLYzZZd09xS3R0bUI5a3B4WmlzSjdkQk9CMk5uUS1BOU1EMk96dUE0b2xwQVBYa0VMSUlyYzVCWVlsN1pGRDNGUkRyck1sYVdsSERkdm1sZnRrSUVmNmx6aVVFa2JBdzR2OHB2eDFYWEl2MGdOQXN1RS1yRWdIRDFpbDF0eFN4RnkxcjFNQTRCMGtCdlMweVV1ZlFMbTg?oc=5",
-      "hoursAgo": 11.3
+      "hoursAgo": 13.2
     }
   ],
   "riskTone": null,
@@ -179,7 +179,7 @@
       },
       {
         "name": "European tape (SX5E/DAX)",
-        "weight": 1,
+        "weight": 2.5,
         "impact": "NEUTRAL",
         "detail": "SX5E +0.2% / DAX -0.23%"
       }
@@ -187,11 +187,11 @@
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2026-12-11T22:41:08.720Z",
-    "mode": "CLOSED",
+    "computedAt": "2026-12-12T00:31:33.166Z",
+    "mode": "PRE_OPEN",
     "cashOpenLondon": "08:00 GMT",
-    "overnightHigh": 10841.3,
-    "overnightLow": 10698,
+    "overnightHigh": null,
+    "overnightLow": null,
     "priorDayHigh": 11034.9,
     "priorDayLow": 10815.7,
     "priorClose": 10821.3,
@@ -199,33 +199,26 @@
     "prevWeekLow": 10697.3,
     "gapPts": -42.7,
     "gapPct": -0.4,
-    "orbHigh": 10752,
-    "orbLow": 10716.6,
-    "orbBrokenDirection": "DOWN",
+    "orbHigh": null,
+    "orbLow": null,
+    "orbBrokenDirection": null,
     "eventWindows": [],
     "adr14": 125.7,
     "adrUsedPct": 132,
     "expansionState": {
-      "label": "NORMAL",
+      "label": "UNKNOWN",
       "rangeSoFarPct": 132,
-      "expectedRangePctByNow": 100,
-      "rangeVsTypical": 1.32,
-      "expectedVolPctByNow": 100,
-      "moveMostlyDone": true,
-      "note": "Range 132% of ADR vs ~100% typical by 16:00 BST (about the typical pace). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
+      "expectedRangePctByNow": null,
+      "rangeVsTypical": null,
+      "expectedVolPctByNow": null,
+      "moveMostlyDone": false,
+      "note": "Pre-open — session range has not started."
     }
   },
   "orbIntel": {
-    "stance": "FADE_FAVOURED",
-    "stanceLine": "Fade day — the ORB break was a trap — ORB broke DOWN but price has fully reclaimed the range (back above 10752) — the break was a liquidity sweep; the reclaim direction is in control, don't trade the original break.",
+    "stance": "MIXED",
+    "stanceLine": "No clean edge — mixed signals — 132% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing.",
     "signals": [
-      {
-        "direction": "FAVOURS_LONG",
-        "severity": "STRONG",
-        "source": "STRUCTURE",
-        "rule": "R1",
-        "text": "ORB broke DOWN but price has fully reclaimed the range (back above 10752) — the break was a liquidity sweep; the reclaim direction is in control, don't trade the original break."
-      },
       {
         "direction": "BREAKOUT_SUSPECT",
         "severity": "STRONG",
@@ -246,13 +239,6 @@
         "source": "TAPE",
         "rule": "R8",
         "text": "The European tape is split (Euro Stoxx and DAX disagree) — no clean cross-market lead; weight the tape less than usual."
-      },
-      {
-        "direction": "FAVOURS_LONG",
-        "severity": "INFO",
-        "source": "TAPE",
-        "rule": "R9",
-        "text": "Past 13:30 with US futures +0.65% — the 14:30 US handoff argues for holding longs into the US open."
       },
       {
         "direction": "BREAKOUT_SUSPECT",
