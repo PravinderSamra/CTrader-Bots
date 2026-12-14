@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-12T00:31:28.356Z",
+  "generatedAt": "2026-12-14T23:57:04.459Z",
   "yields": {
-    "US10Y": 4.93,
-    "US2Y": 4.78,
-    "realYield10Y": 2.8,
+    "US10Y": 4.88,
+    "US2Y": 4.74,
+    "realYield10Y": 2.79,
     "realYield5Y": 2.64,
-    "curve2s10s": 15,
-    "breakeven10Y": 2.09,
-    "breakeven5Y": 2.09,
+    "curve2s10s": 14,
+    "breakeven10Y": 2.08,
+    "breakeven5Y": 2.07,
     "forward5y5y": 2.09,
     "dayOverDay": {
-      "US10Y": 0.01,
-      "US2Y": 0,
+      "US10Y": -0.05,
+      "US2Y": -0.04,
       "realYield10Y": -0.01
     }
   },
@@ -22,8 +22,8 @@
     "probHike": 16
   },
   "marketVolatility": {
-    "GVZ": 30.9,
-    "VIX": 26.23
+    "GVZ": 29.47,
+    "VIX": 23.25
   },
   "positioning": {
     "cotNetLong": 156456,
@@ -34,26 +34,26 @@
     "openInterestChange": 13317
   },
   "etfFlows": {
-    "gldTonnes": 1010.6,
-    "gldWoWChange": 0,
-    "trend3W": "FLAT"
+    "gldTonnes": 1028.9,
+    "gldWoWChange": 18.3,
+    "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3730.205,
-    "XAGUSD": 43.855,
-    "EURUSD": 1.07831,
-    "USDJPY": 161.408,
-    "USDCHF": 0.86268,
-    "USDCNH": 6.68561,
-    "GBPUSD": 1.29156,
-    "USDCAD": 1.43825,
-    "USDSEK": 10.45122,
-    "US500": 7080.1,
-    "GER40": 25303.1,
-    "UK100": 10778.55,
-    "ADR_14day": 109.6,
-    "ADR_usedToday": 98.9,
-    "goldSilverRatio": 85.1
+    "XAUUSD": 3663.865,
+    "XAGUSD": 41.915,
+    "EURUSD": 1.07428,
+    "USDJPY": 161.796,
+    "USDCHF": 0.86664,
+    "USDCNH": 6.69757,
+    "GBPUSD": 1.2847,
+    "USDCAD": 1.44275,
+    "USDSEK": 10.53843,
+    "US500": 7015.1,
+    "GER40": 25284.8,
+    "UK100": 10764.75,
+    "ADR_14day": 110.4,
+    "ADR_usedToday": 13.4,
+    "goldSilverRatio": 87.4
   },
   "dollarLiquidity": {
     "stlfsi": -0.4519,
@@ -66,40 +66,52 @@
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
-      "source": "CNBC",
-      "publishedAt": "2026-12-11T16:23:44.000Z",
-      "hoursAgo": 8.1
+      "headline": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-14T19:19:33.000Z",
+      "hoursAgo": 4.6
     },
     {
-      "headline": "We're trimming our position in a stock that is in the Federal Reserve's crosshairs",
+      "headline": "India's UltraTech Cement to invest $1.49 billion to boost capacity - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-14T14:28:19.000Z",
+      "hoursAgo": 9.5
+    },
+    {
+      "headline": "Should you add gold to your portfolio in 2027?",
       "source": "CNBC",
-      "publishedAt": "2026-12-11T13:47:45.000Z",
+      "publishedAt": "2026-12-14T14:01:20.000Z",
+      "hoursAgo": 9.9
+    },
+    {
+      "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "source": "CNBC",
+      "publishedAt": "2026-12-14T14:00:44.000Z",
+      "hoursAgo": 9.9
+    },
+    {
+      "headline": "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-14T13:19:17.000Z",
+      "hoursAgo": 10.6
+    },
+    {
+      "headline": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+      "source": "CNBC",
+      "publishedAt": "2026-12-14T13:14:07.000Z",
       "hoursAgo": 10.7
     },
     {
-      "headline": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP - Reuters",
+      "headline": "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-11T12:14:57.000Z",
-      "hoursAgo": 12.3
+      "publishedAt": "2026-12-14T12:14:24.000Z",
+      "hoursAgo": 11.7
     },
     {
-      "headline": "Last-mile delivery companies gain ground as retailers diversify carriers",
-      "source": "CNBC",
-      "publishedAt": "2026-12-11T12:00:01.000Z",
-      "hoursAgo": 12.5
-    },
-    {
-      "headline": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-      "source": "CNBC",
-      "publishedAt": "2026-12-11T11:34:51.000Z",
-      "hoursAgo": 12.9
-    },
-    {
-      "headline": "Dollar set for seventh consecutive weekly rise as investors sour on AI trade - Reuters",
+      "headline": "India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-11T10:02:26.000Z",
-      "hoursAgo": 14.5
+      "publishedAt": "2026-12-14T12:10:47.000Z",
+      "hoursAgo": 11.8
     }
   ],
   "briefing": null
