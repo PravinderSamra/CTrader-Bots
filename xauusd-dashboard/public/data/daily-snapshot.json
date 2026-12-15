@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T23:57:04.459Z",
+  "generatedAt": "2026-12-15T03:39:14.320Z",
   "yields": {
     "US10Y": 4.88,
     "US2Y": 4.74,
@@ -34,26 +34,26 @@
     "openInterestChange": 13317
   },
   "etfFlows": {
-    "gldTonnes": 1028.9,
-    "gldWoWChange": 18.3,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1020.4,
+    "gldWoWChange": -8.5,
+    "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3663.865,
-    "XAGUSD": 41.915,
-    "EURUSD": 1.07428,
-    "USDJPY": 161.796,
-    "USDCHF": 0.86664,
-    "USDCNH": 6.69757,
-    "GBPUSD": 1.2847,
-    "USDCAD": 1.44275,
-    "USDSEK": 10.53843,
-    "US500": 7015.1,
-    "GER40": 25284.8,
-    "UK100": 10764.75,
+    "XAUUSD": 3694.235,
+    "XAGUSD": 42.446,
+    "EURUSD": 1.0738,
+    "USDJPY": 161.7815,
+    "USDCHF": 0.8674,
+    "USDCNH": 6.70398,
+    "GBPUSD": 1.28405,
+    "USDCAD": 1.44304,
+    "USDSEK": 10.5396,
+    "US500": 7034.7,
+    "GER40": 25248.8,
+    "UK100": 10750.35,
     "ADR_14day": 110.4,
-    "ADR_usedToday": 13.4,
-    "goldSilverRatio": 87.4
+    "ADR_usedToday": 48,
+    "goldSilverRatio": 87
   },
   "dollarLiquidity": {
     "stlfsi": -0.4519,
@@ -69,49 +69,49 @@
       "headline": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-14T19:19:33.000Z",
-      "hoursAgo": 4.6
+      "hoursAgo": 8.3
     },
     {
       "headline": "India's UltraTech Cement to invest $1.49 billion to boost capacity - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-14T14:28:19.000Z",
-      "hoursAgo": 9.5
+      "hoursAgo": 13.2
     },
     {
       "headline": "Should you add gold to your portfolio in 2027?",
       "source": "CNBC",
       "publishedAt": "2026-12-14T14:01:20.000Z",
-      "hoursAgo": 9.9
+      "hoursAgo": 13.6
     },
     {
       "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
       "source": "CNBC",
       "publishedAt": "2026-12-14T14:00:44.000Z",
-      "hoursAgo": 9.9
+      "hoursAgo": 13.6
     },
     {
       "headline": "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-14T13:19:17.000Z",
-      "hoursAgo": 10.6
+      "hoursAgo": 14.3
     },
     {
       "headline": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
       "source": "CNBC",
       "publishedAt": "2026-12-14T13:14:07.000Z",
-      "hoursAgo": 10.7
+      "hoursAgo": 14.4
     },
     {
       "headline": "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-14T12:14:24.000Z",
-      "hoursAgo": 11.7
+      "hoursAgo": 15.4
     },
     {
       "headline": "India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-14T12:10:47.000Z",
-      "hoursAgo": 11.8
+      "hoursAgo": 15.5
     }
   ],
   "briefing": null
