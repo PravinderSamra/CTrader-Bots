@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-15T03:39:14.320Z",
+  "generatedAt": "2026-12-16T01:45:45.913Z",
   "yields": {
-    "US10Y": 4.88,
-    "US2Y": 4.74,
-    "realYield10Y": 2.79,
-    "realYield5Y": 2.64,
+    "US10Y": 4.86,
+    "US2Y": 4.72,
+    "realYield10Y": 2.78,
+    "realYield5Y": 2.63,
     "curve2s10s": 14,
-    "breakeven10Y": 2.08,
-    "breakeven5Y": 2.07,
-    "forward5y5y": 2.09,
+    "breakeven10Y": 2.07,
+    "breakeven5Y": 2.03,
+    "forward5y5y": 2.11,
     "dayOverDay": {
-      "US10Y": -0.05,
-      "US2Y": -0.04,
+      "US10Y": -0.02,
+      "US2Y": -0.02,
       "realYield10Y": -0.01
     }
   },
@@ -22,8 +22,8 @@
     "probHike": 16
   },
   "marketVolatility": {
-    "GVZ": 29.47,
-    "VIX": 23.25
+    "GVZ": 30.58,
+    "VIX": 24.61
   },
   "positioning": {
     "cotNetLong": 156456,
@@ -34,26 +34,26 @@
     "openInterestChange": 13317
   },
   "etfFlows": {
-    "gldTonnes": 1020.4,
-    "gldWoWChange": -8.5,
-    "trend3W": "OUTFLOW"
+    "gldTonnes": 1023,
+    "gldWoWChange": 2.6,
+    "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3694.235,
-    "XAGUSD": 42.446,
-    "EURUSD": 1.0738,
-    "USDJPY": 161.7815,
-    "USDCHF": 0.8674,
-    "USDCNH": 6.70398,
-    "GBPUSD": 1.28405,
-    "USDCAD": 1.44304,
-    "USDSEK": 10.5396,
-    "US500": 7034.7,
-    "GER40": 25248.8,
-    "UK100": 10750.35,
-    "ADR_14day": 110.4,
-    "ADR_usedToday": 48,
-    "goldSilverRatio": 87
+    "XAUUSD": 3685.15,
+    "XAGUSD": 42.328,
+    "EURUSD": 1.07597,
+    "USDJPY": 161.7115,
+    "USDCHF": 0.86792,
+    "USDCNH": 6.70897,
+    "GBPUSD": 1.2835,
+    "USDCAD": 1.44223,
+    "USDSEK": 10.53998,
+    "US500": 6865.2,
+    "GER40": 24856.5,
+    "UK100": 10540.25,
+    "ADR_14day": 107.4,
+    "ADR_usedToday": 22.7,
+    "goldSilverRatio": 87.1
   },
   "dollarLiquidity": {
     "stlfsi": -0.4519,
@@ -66,52 +66,16 @@
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-14T19:19:33.000Z",
-      "hoursAgo": 8.3
-    },
-    {
-      "headline": "India's UltraTech Cement to invest $1.49 billion to boost capacity - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-14T14:28:19.000Z",
-      "hoursAgo": 13.2
-    },
-    {
-      "headline": "Should you add gold to your portfolio in 2027?",
+      "headline": "How falling oil prices can take pressure off the Fed and help stocks",
       "source": "CNBC",
-      "publishedAt": "2026-12-14T14:01:20.000Z",
-      "hoursAgo": 13.6
+      "publishedAt": "2026-12-15T19:55:58.000Z",
+      "hoursAgo": 5.8
     },
     {
-      "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-      "source": "CNBC",
-      "publishedAt": "2026-12-14T14:00:44.000Z",
-      "hoursAgo": 13.6
-    },
-    {
-      "headline": "Pro-Hezbollah protesters block roads near Lebanon's central bank as rallies spread - Reuters",
+      "headline": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-14T13:19:17.000Z",
-      "hoursAgo": 14.3
-    },
-    {
-      "headline": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
-      "source": "CNBC",
-      "publishedAt": "2026-12-14T13:14:07.000Z",
-      "hoursAgo": 14.4
-    },
-    {
-      "headline": "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-14T12:14:24.000Z",
-      "hoursAgo": 15.4
-    },
-    {
-      "headline": "India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-14T12:10:47.000Z",
-      "hoursAgo": 15.5
+      "publishedAt": "2026-12-15T19:19:22.000Z",
+      "hoursAgo": 6.4
     }
   ],
   "briefing": null

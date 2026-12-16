@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T22:41:11.968Z",
-  "entriesScored": 201,
+  "updatedAt": "2026-12-16T01:45:57.786Z",
+  "entriesScored": 202,
   "byStance": {
     "SHORT_FAVOURED": {
       "n": 41,
@@ -32,10 +32,10 @@
       "flat": 28
     },
     "R11b": {
-      "n": 190,
+      "n": 191,
       "right": 91,
       "wrong": 13,
-      "flat": 86
+      "flat": 87
     },
     "R6": {
       "n": 4,
@@ -74,9 +74,9 @@
       "flat": 15
     },
     "R10": {
-      "n": 45,
+      "n": 46,
       "right": 12,
-      "wrong": 12,
+      "wrong": 13,
       "flat": 21
     },
     "R3": {

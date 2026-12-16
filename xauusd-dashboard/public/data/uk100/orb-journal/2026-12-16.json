@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-16",
+  "entries": [
+    {
+      "at": "2026-12-16T01:45:55.108Z",
+      "londonTime": "01:45 GMT",
+      "mode": "PRE_OPEN",
+      "price": 10539.85,
+      "stance": "SHORT_FAVOURED",
+      "stanceLine": "Backdrop favours downside breaks — Gap down in the bias direction with a tight overnight range — trend-day conditions; the first ORB break short carries the setup.",
+      "signals": [
+        {
+          "direction": "FAVOURS_SHORT",
+          "severity": "INFO",
+          "source": "GAP",
+          "rule": "R6",
+          "text": "Gap down in the bias direction with a tight overnight range — trend-day conditions; the first ORB break short carries the setup."
+        },
+        {
+          "direction": "FAVOURS_SHORT",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a softer European tape (Euro Stoxx -0.34%) — the cross-market lean is down."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "FX",
+          "rule": "R10",
+          "text": "Sterling is at the 5th percentile of its 20-day range and falling — a weak-GBP tailwind for the index's dollar earners."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": -5,
+        "label": "BEARISH"
+      },
+      "orb": {
+        "orbHigh": null,
+        "orbLow": null,
+        "orbBrokenDirection": null,
+        "overnightHigh": 10587.5,
+        "overnightLow": 10531.3,
+        "priorDayHigh": 10785.6,
+        "priorDayLow": 10562.8,
+        "gapPct": -0.28,
+        "adr14": 129.5,
+        "adrUsedPct": 43
+      },
+      "outcome": null
+    }
+  ]
+}
