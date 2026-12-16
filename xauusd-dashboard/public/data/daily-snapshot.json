@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:57:33.065Z",
+  "generatedAt": "2026-12-16T16:30:17.871Z",
   "yields": {
     "US10Y": 4.86,
     "US2Y": 4.72,
@@ -22,8 +22,8 @@
     "probHike": 16
   },
   "marketVolatility": {
-    "GVZ": 30.58,
-    "VIX": 24.61
+    "GVZ": 29.15,
+    "VIX": 25.4
   },
   "positioning": {
     "cotNetLong": 156456,
@@ -34,30 +34,30 @@
     "openInterestChange": 13317
   },
   "etfFlows": {
-    "gldTonnes": 1023.2,
-    "gldWoWChange": 0.2,
-    "trend3W": "FLAT"
+    "gldTonnes": 1042.2,
+    "gldWoWChange": 19,
+    "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3684.235,
-    "XAGUSD": 42.341,
-    "EURUSD": 1.07445,
-    "USDJPY": 161.8765,
-    "USDCHF": 0.86924,
-    "USDCNH": 6.71351,
-    "GBPUSD": 1.28257,
-    "USDCAD": 1.44354,
-    "USDSEK": 10.5533,
-    "US500": 6909.1,
-    "GER40": 24963.45,
-    "UK100": 10548.75,
+    "XAUUSD": 3617.2,
+    "XAGUSD": 41.422,
+    "EURUSD": 1.06744,
+    "USDJPY": 162.1705,
+    "USDCHF": 0.87274,
+    "USDCNH": 6.71861,
+    "GBPUSD": 1.27303,
+    "USDCAD": 1.44773,
+    "USDSEK": 10.67166,
+    "US500": 6893,
+    "GER40": 24816.85,
+    "UK100": 10515.45,
     "ADR_14day": 107.4,
-    "ADR_usedToday": 35.7,
-    "goldSilverRatio": 87
+    "ADR_usedToday": 91.1,
+    "goldSilverRatio": 87.3
   },
   "dollarLiquidity": {
     "stlfsi": -0.4519,
-    "nfci": -0.422
+    "nfci": -0.433
   },
   "geopoliticalRisk": {
     "gpr": 119,
@@ -66,16 +66,34 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "source": "CNBC",
+      "publishedAt": "2026-12-16T12:00:01.000Z",
+      "hoursAgo": 4.5
+    },
+    {
+      "headline": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+      "source": "CNBC",
+      "publishedAt": "2026-12-16T12:00:01.000Z",
+      "hoursAgo": 4.5
+    },
+    {
       "headline": "How falling oil prices can take pressure off the Fed and help stocks",
       "source": "CNBC",
       "publishedAt": "2026-12-15T19:55:58.000Z",
-      "hoursAgo": 7
+      "hoursAgo": 20.6
     },
     {
       "headline": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-15T19:19:22.000Z",
-      "hoursAgo": 7.6
+      "hoursAgo": 21.2
+    },
+    {
+      "headline": "Surging US power demand bolsters gas-to-nuclear strategy - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-15T17:31:10.000Z",
+      "hoursAgo": 23
     }
   ],
   "briefing": null
