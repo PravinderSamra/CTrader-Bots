@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:45:45.913Z",
+  "generatedAt": "2026-12-16T02:57:33.065Z",
   "yields": {
     "US10Y": 4.86,
     "US2Y": 4.72,
@@ -34,26 +34,26 @@
     "openInterestChange": 13317
   },
   "etfFlows": {
-    "gldTonnes": 1023,
-    "gldWoWChange": 2.6,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1023.2,
+    "gldWoWChange": 0.2,
+    "trend3W": "FLAT"
   },
   "snapshotPrices": {
-    "XAUUSD": 3685.15,
-    "XAGUSD": 42.328,
-    "EURUSD": 1.07597,
-    "USDJPY": 161.7115,
-    "USDCHF": 0.86792,
-    "USDCNH": 6.70897,
-    "GBPUSD": 1.2835,
-    "USDCAD": 1.44223,
-    "USDSEK": 10.53998,
-    "US500": 6865.2,
-    "GER40": 24856.5,
-    "UK100": 10540.25,
+    "XAUUSD": 3684.235,
+    "XAGUSD": 42.341,
+    "EURUSD": 1.07445,
+    "USDJPY": 161.8765,
+    "USDCHF": 0.86924,
+    "USDCNH": 6.71351,
+    "GBPUSD": 1.28257,
+    "USDCAD": 1.44354,
+    "USDSEK": 10.5533,
+    "US500": 6909.1,
+    "GER40": 24963.45,
+    "UK100": 10548.75,
     "ADR_14day": 107.4,
-    "ADR_usedToday": 22.7,
-    "goldSilverRatio": 87.1
+    "ADR_usedToday": 35.7,
+    "goldSilverRatio": 87
   },
   "dollarLiquidity": {
     "stlfsi": -0.4519,
@@ -69,13 +69,13 @@
       "headline": "How falling oil prices can take pressure off the Fed and help stocks",
       "source": "CNBC",
       "publishedAt": "2026-12-15T19:55:58.000Z",
-      "hoursAgo": 5.8
+      "hoursAgo": 7
     },
     {
       "headline": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-15T19:19:22.000Z",
-      "hoursAgo": 6.4
+      "hoursAgo": 7.6
     }
   ],
   "briefing": null
