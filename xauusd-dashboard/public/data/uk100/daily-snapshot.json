@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-16T16:30:28.546Z",
+  "generatedAt": "2026-12-16T17:58:25.129Z",
   "prices": {
-    "UK100": 10515.95,
-    "GBPUSD": 1.27306,
-    "GBPEUR": 1.19265,
-    "US500": 6893.4,
-    "NAS100": 25822.75,
-    "BRENT": 86.785,
-    "COPPER": 5.2997,
-    "VIX": 23.495,
-    "USDX": 106.633,
-    "XAUUSD": 3618.96,
-    "UK100_dayPct": -0.51
+    "UK100": 10551.45,
+    "GBPUSD": 1.27372,
+    "GBPEUR": 1.19397,
+    "US500": 6943.3,
+    "NAS100": 26043.35,
+    "BRENT": 87.355,
+    "COPPER": 5.3057,
+    "VIX": 22.645,
+    "USDX": 106.685,
+    "XAUUSD": 3621.73,
+    "UK100_dayPct": -0.17
   },
   "fx": {
-    "gbpUsdDayPct": -0.88,
+    "gbpUsdDayPct": -0.83,
     "gbpUsd20dPercentile": 5,
     "sterlingEri": 84.803,
     "sterlingEriDayChange": -0.12,
@@ -36,26 +36,26 @@
     "daysToMpc": 1
   },
   "usLinkage": {
-    "us500DayPct": -0.09,
-    "nas100DayPct": 0.19,
-    "vix": 23.495,
+    "us500DayPct": 0.63,
+    "nas100DayPct": 1.05,
+    "vix": 22.645,
     "vixRegime": "NORMAL",
     "us10y": 4.86,
-    "usdx": 106.633
+    "usdx": 106.685
   },
   "commodities": {
-    "brentDayPct": 2.57,
-    "copperDayPct": -0.37,
-    "goldDayPct": -2.28,
+    "brentDayPct": 3.25,
+    "copperDayPct": -0.26,
+    "goldDayPct": -2.21,
     "brent20dTrend": "UP"
   },
   "europeanTape": {
-    "eurostoxx50DayPct": -0.39,
-    "dax40DayPct": -0.54,
-    "eurUsdDayPct": -0.8,
+    "eurostoxx50DayPct": 0.25,
+    "dax40DayPct": 0.12,
+    "eurUsdDayPct": -0.86,
     "ftseDaxCorr20d": 0.93,
     "ftseSx5eCorr20d": 0.91,
-    "tapeAgreement": "ALIGNED",
+    "tapeAgreement": "DIVERGING",
     "preOpenLead": "NONE"
   },
   "positioning": {
@@ -69,14 +69,14 @@
     {
       "sector": "ENERGY",
       "weightNote": "Shell, BP — top-5 index weights",
-      "driver": "Brent +2.57%",
+      "driver": "Brent +3.25%",
       "read": "BULLISH",
       "detail": "Higher oil lifts the energy majors directly."
     },
     {
       "sector": "MINERS",
       "weightNote": "Rio, Glencore, Anglo, Antofagasta",
-      "driver": "Copper -0.37%",
+      "driver": "Copper -0.26%",
       "read": "NEUTRAL",
       "detail": "Copper is the fast proxy for China demand + global growth."
     },
@@ -117,50 +117,44 @@
       "headline": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-      "hoursAgo": 21.2
-    },
-    {
-      "headline": "Surging US power demand bolsters gas-to-nuclear strategy - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYjhBN1pKVHBIUzYyQWprWWpLcElvT0hhdTRtWk1xeHNDNDJxR2t1eXNBZkJpYXRJRXR1cVl3RUVZMmlJeW5wS0lHUFhsZVZlTEVRb252dHlKaklkOC1LeXJ6MGRmd3NWbnM1aWVXUFlTSEJrYjNtcUx5LUNEdmM0amtJdWNqUXJJTVVNdzlEVV9NZ1VLME45SVJ1MEZOU0I3aDFrTi1BcEdpaEwxTjNsS3czMjU3QQ?oc=5",
-      "hoursAgo": 23
+      "hoursAgo": 22.7
     }
   ],
   "riskTone": null,
   "bias": {
-    "score": 4,
+    "score": 9,
     "label": "BULLISH",
-    "conviction": "MEDIUM",
+    "conviction": "HIGH",
     "drivers": [
       {
         "name": "GBP",
         "weight": 3,
         "impact": "BULLISH",
-        "detail": "GBP/USD -0.88% → FTSE tailwind (sign-flipped)"
+        "detail": "GBP/USD -0.83% → FTSE tailwind (sign-flipped)"
       },
       {
         "name": "US futures",
         "weight": 2.5,
-        "impact": "NEUTRAL",
-        "detail": "US500 -0.09% today"
+        "impact": "BULLISH",
+        "detail": "US500 +0.63% today"
       },
       {
         "name": "VIX regime",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "VIX 23.495 — NORMAL regime"
+        "detail": "VIX 22.645 — NORMAL regime"
       },
       {
         "name": "Brent",
         "weight": 1.5,
         "impact": "BULLISH",
-        "detail": "Brent +2.57% (energy majors)"
+        "detail": "Brent +3.25% (energy majors)"
       },
       {
         "name": "Copper (China proxy)",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "Copper -0.37% (miners/China)"
+        "detail": "Copper -0.26% (miners/China)"
       },
       {
         "name": "Gilts / rotation",
@@ -183,14 +177,14 @@
       {
         "name": "European tape (SX5E/DAX)",
         "weight": 1,
-        "impact": "BEARISH",
-        "detail": "SX5E -0.39% / DAX -0.54%"
+        "impact": "NEUTRAL",
+        "detail": "SX5E +0.25% / DAX +0.12%"
       }
     ],
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2026-12-16T16:30:28.545Z",
+    "computedAt": "2026-12-16T17:58:25.128Z",
     "mode": "CLOSED",
     "cashOpenLondon": "08:00 GMT",
     "overnightHigh": 10598.8,
@@ -200,8 +194,8 @@
     "priorClose": 10569.8,
     "prevWeekHigh": 11049.2,
     "prevWeekLow": 10675.1,
-    "gapPts": -53.8,
-    "gapPct": -0.51,
+    "gapPts": -18.3,
+    "gapPct": -0.17,
     "orbHigh": 10591.7,
     "orbLow": 10558.2,
     "orbBrokenDirection": "DOWN",
@@ -237,11 +231,18 @@
         "text": "The obvious draw (PDH 10785.6) sits beyond what's left of a typical day's range — targets past it are stretch-only today."
       },
       {
-        "direction": "FAVOURS_SHORT",
-        "severity": "INFO",
+        "direction": "BREAKOUT_SUSPECT",
+        "severity": "CAUTION",
         "source": "TAPE",
         "rule": "R8",
-        "text": "FTSE is tracking a softer European tape (Euro Stoxx -0.39%) — the cross-market lean is down."
+        "text": "FTSE is diverging from a united European tape — it's trading its own story today; tape-based confirmation is unreliable."
+      },
+      {
+        "direction": "FAVOURS_LONG",
+        "severity": "INFO",
+        "source": "TAPE",
+        "rule": "R9",
+        "text": "Past 13:30 with US futures +0.63% — the 14:30 US handoff argues for holding longs into the US open."
       },
       {
         "direction": "FAVOURS_LONG",
@@ -256,13 +257,6 @@
         "source": "EVENT",
         "rule": "R13",
         "text": "BoE MPC Rate Decision prints tomorrow 12:00 GMT — late-session moves today are as likely pre-event de-risking as conviction."
-      },
-      {
-        "direction": "BREAKOUT_SUSPECT",
-        "severity": "INFO",
-        "source": "POSITIONING",
-        "rule": "R11b",
-        "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
       }
     ],
     "aiStanceLine": null,
