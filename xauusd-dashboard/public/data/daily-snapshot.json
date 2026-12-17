@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-17T18:09:06.384Z",
+  "generatedAt": "2026-12-17T22:37:41.415Z",
   "yields": {
-    "US10Y": 4.84,
-    "US2Y": 4.67,
-    "realYield10Y": 2.77,
-    "realYield5Y": 2.63,
-    "curve2s10s": 17,
-    "breakeven10Y": 2.09,
-    "breakeven5Y": 2.07,
-    "forward5y5y": 2.11,
+    "US10Y": 4.9,
+    "US2Y": 4.71,
+    "realYield10Y": 2.81,
+    "realYield5Y": 2.66,
+    "curve2s10s": 19,
+    "breakeven10Y": 2.13,
+    "breakeven5Y": 2.11,
+    "forward5y5y": 2.15,
     "dayOverDay": {
-      "US10Y": -0.02,
-      "US2Y": -0.05,
-      "realYield10Y": -0.01
+      "US10Y": 0.06,
+      "US2Y": 0.04,
+      "realYield10Y": 0.04
     }
   },
   "fedExpectations": {
@@ -34,25 +34,25 @@
     "openInterestChange": 8157
   },
   "etfFlows": {
-    "gldTonnes": 1015,
-    "gldWoWChange": -11.9,
-    "trend3W": "OUTFLOW"
+    "gldTonnes": 1020.3,
+    "gldWoWChange": 5.3,
+    "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3714.17,
-    "XAGUSD": 43.628,
-    "EURUSD": 1.07123,
-    "USDJPY": 161.5575,
-    "USDCHF": 0.86831,
-    "USDCNH": 6.71275,
-    "GBPUSD": 1.27669,
-    "USDCAD": 1.44497,
-    "USDSEK": 10.56511,
-    "US500": 7183.1,
-    "GER40": 25248.25,
-    "UK100": 10630.55,
-    "ADR_14day": 107.1,
-    "ADR_usedToday": 62.2,
+    "XAUUSD": 3694.875,
+    "XAGUSD": 43.432,
+    "EURUSD": 1.07278,
+    "USDJPY": 161.523,
+    "USDCHF": 0.8674,
+    "USDCNH": 6.71399,
+    "GBPUSD": 1.27919,
+    "USDCAD": 1.44382,
+    "USDSEK": 10.55912,
+    "US500": 7183.3,
+    "GER40": 25207.2,
+    "UK100": 10626.15,
+    "ADR_14day": 108.6,
+    "ADR_usedToday": 66.6,
     "goldSilverRatio": 85.1
   },
   "dollarLiquidity": {
@@ -66,40 +66,52 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
+      "source": "CNBC",
+      "publishedAt": "2026-12-17T20:37:04.000Z",
+      "hoursAgo": 2
+    },
+    {
+      "headline": "FTSE 100 snaps five-day losing streak as BoE holds rates steady - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-17T18:17:56.000Z",
+      "hoursAgo": 4.3
+    },
+    {
+      "headline": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-17T13:16:08.000Z",
+      "hoursAgo": 9.4
+    },
+    {
+      "headline": "Sterling falls as Bank of England unexpectedly holds rates steady - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-17T12:48:44.000Z",
+      "hoursAgo": 9.8
+    },
+    {
+      "headline": "South African rand steady near yearly low as markets assess producer inflation - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-17T12:08:37.000Z",
+      "hoursAgo": 10.5
+    },
+    {
       "headline": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-17T12:08:33.000Z",
-      "hoursAgo": 6
+      "hoursAgo": 10.5
     },
     {
       "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
       "source": "CNBC",
       "publishedAt": "2026-12-17T12:00:01.000Z",
-      "hoursAgo": 6.2
+      "hoursAgo": 10.6
     },
     {
       "headline": "Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-17T10:22:58.000Z",
-      "hoursAgo": 7.8
-    },
-    {
-      "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-      "source": "CNBC",
-      "publishedAt": "2026-12-16T21:29:28.000Z",
-      "hoursAgo": 20.7
-    },
-    {
-      "headline": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-16T19:54:35.000Z",
-      "hoursAgo": 22.2
-    },
-    {
-      "headline": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
-      "source": "CNBC",
-      "publishedAt": "2026-12-16T19:40:34.000Z",
-      "hoursAgo": 22.5
+      "hoursAgo": 12.2
     }
   ],
   "briefing": null
