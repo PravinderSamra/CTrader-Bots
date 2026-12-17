@@ -63,7 +63,37 @@
         "adr14": 130.6,
         "adrUsedPct": 57
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-17T18:09:14.070Z",
+        "fwd1hPct": -0.19,
+        "fwd3hPct": 0.08,
+        "toClosePct": 0.28,
+        "maxUpPct": 0.33,
+        "maxDownPct": -0.34,
+        "verdict": "RIGHT",
+        "signalVerdicts": [
+          {
+            "rule": "R13",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R3",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R8",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R10",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R11b",
+            "verdict": "RIGHT"
+          }
+        ]
+      }
     },
     {
       "at": "2026-12-17T14:23:24.453Z",
@@ -134,7 +164,110 @@
         "adr14": 130.6,
         "adrUsedPct": 69
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-17T18:09:14.210Z",
+        "fwd1hPct": 0.27,
+        "fwd3hPct": null,
+        "toClosePct": 0.47,
+        "maxUpPct": 0.52,
+        "maxDownPct": 0.15,
+        "verdict": "RIGHT",
+        "signalVerdicts": [
+          {
+            "rule": "R13",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R3",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R8",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R9",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R10",
+            "verdict": "RIGHT"
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-17T18:09:11.622Z",
+      "londonTime": "18:09 GMT",
+      "mode": "CLOSED",
+      "price": 10630.55,
+      "stance": "BREAKOUTS_SUSPECT",
+      "stanceLine": "Breakouts suspect in both directions today — 92% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing.",
+      "signals": [
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "STRONG",
+          "source": "RANGE",
+          "rule": "R4",
+          "text": "92% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "CAUTION",
+          "source": "EVENT",
+          "rule": "R13",
+          "text": "BoE MPC Rate Decision @ 12:00 GMT today — pre-release breaks are positioning, not conviction."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a firmer European tape (Euro Stoxx +1.09%) — the cross-market lean is up."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R9",
+          "text": "Past 13:30 with US futures +2.95% — the 14:30 US handoff argues for holding longs into the US open."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": 8,
+        "label": "BULLISH"
+      },
+      "orb": {
+        "orbHigh": 10557.8,
+        "orbLow": 10511.3,
+        "orbBrokenDirection": "UP",
+        "overnightHigh": 10570.6,
+        "overnightLow": 10511.3,
+        "priorDayHigh": 10598.8,
+        "priorDayLow": 10483.3,
+        "gapPct": 0.75,
+        "adr14": 130.6,
+        "adrUsedPct": 92
+      },
+      "outcome": {
+        "resolvedAt": "2026-12-17T18:09:14.210Z",
+        "fwd1hPct": null,
+        "fwd3hPct": null,
+        "toClosePct": 0,
+        "maxUpPct": 0,
+        "maxDownPct": 0,
+        "verdict": "UNSCORABLE",
+        "signalVerdicts": []
+      }
     }
   ]
 }

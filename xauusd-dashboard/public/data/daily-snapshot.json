@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:23:19.562Z",
+  "generatedAt": "2026-12-17T18:09:06.384Z",
   "yields": {
     "US10Y": 4.84,
     "US2Y": 4.67,
@@ -22,8 +22,8 @@
     "probHike": 20
   },
   "marketVolatility": {
-    "GVZ": 29.15,
-    "VIX": 25.4
+    "GVZ": 29.34,
+    "VIX": 23.77
   },
   "positioning": {
     "cotNetLong": 166405,
@@ -34,26 +34,26 @@
     "openInterestChange": 8157
   },
   "etfFlows": {
-    "gldTonnes": 1026.9,
-    "gldWoWChange": 2.1,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1015,
+    "gldWoWChange": -11.9,
+    "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3670.985,
-    "XAGUSD": 43.303,
-    "EURUSD": 1.06953,
-    "USDJPY": 161.3555,
-    "USDCHF": 0.87074,
-    "USDCNH": 6.71469,
-    "GBPUSD": 1.27385,
-    "USDCAD": 1.44616,
-    "USDSEK": 10.59708,
-    "US500": 7050.9,
-    "GER40": 25074.45,
-    "UK100": 10557.45,
+    "XAUUSD": 3714.17,
+    "XAGUSD": 43.628,
+    "EURUSD": 1.07123,
+    "USDJPY": 161.5575,
+    "USDCHF": 0.86831,
+    "USDCNH": 6.71275,
+    "GBPUSD": 1.27669,
+    "USDCAD": 1.44497,
+    "USDSEK": 10.56511,
+    "US500": 7183.1,
+    "GER40": 25248.25,
+    "UK100": 10630.55,
     "ADR_14day": 107.1,
-    "ADR_usedToday": 46.3,
-    "goldSilverRatio": 84.8
+    "ADR_usedToday": 62.2,
+    "goldSilverRatio": 85.1
   },
   "dollarLiquidity": {
     "stlfsi": -0.2243,
@@ -69,37 +69,37 @@
       "headline": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-17T12:08:33.000Z",
-      "hoursAgo": 2.2
+      "hoursAgo": 6
     },
     {
       "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
       "source": "CNBC",
       "publishedAt": "2026-12-17T12:00:01.000Z",
-      "hoursAgo": 2.4
+      "hoursAgo": 6.2
     },
     {
       "headline": "Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-17T10:22:58.000Z",
-      "hoursAgo": 4
+      "hoursAgo": 7.8
     },
     {
       "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
       "source": "CNBC",
       "publishedAt": "2026-12-16T21:29:28.000Z",
-      "hoursAgo": 16.9
+      "hoursAgo": 20.7
     },
     {
       "headline": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-16T19:54:35.000Z",
-      "hoursAgo": 18.5
+      "hoursAgo": 22.2
     },
     {
       "headline": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
       "source": "CNBC",
       "publishedAt": "2026-12-16T19:40:34.000Z",
-      "hoursAgo": 18.7
+      "hoursAgo": 22.5
     }
   ],
   "briefing": null
