@@ -1,58 +1,58 @@
 {
-  "generatedAt": "2026-12-16T23:18:10.650Z",
+  "generatedAt": "2026-12-17T12:06:40.793Z",
   "prices": {
-    "UK100": 10569.05,
-    "GBPUSD": 1.27584,
-    "GBPEUR": 1.19571,
-    "US500": 6992.8,
-    "NAS100": 26368.95,
-    "BRENT": 87.685,
-    "COPPER": 5.3585,
-    "VIX": 22.155,
-    "USDX": 106.67,
-    "XAUUSD": 3667.79,
-    "UK100_dayPct": 0.17
+    "UK100": 10577.55,
+    "GBPUSD": 1.27462,
+    "GBPEUR": 1.19082,
+    "US500": 7056.6,
+    "NAS100": 26736.35,
+    "BRENT": 89.411,
+    "COPPER": 5.4704,
+    "VIX": 21.805,
+    "USDX": 106.379,
+    "XAUUSD": 3678.745,
+    "UK100_dayPct": 0.25
   },
   "fx": {
-    "gbpUsdDayPct": 0.01,
+    "gbpUsdDayPct": -0.09,
     "gbpUsd20dPercentile": 5,
-    "sterlingEri": 84.803,
-    "sterlingEriDayChange": -0.12,
+    "sterlingEri": 84.4679,
+    "sterlingEriDayChange": -0.34,
     "ftseImpactFromGbp": "NEUTRAL"
   },
   "ukRates": {
     "bankRate": 4,
-    "sonia": 3.9862,
+    "sonia": 3.9852,
     "soniaMinusBankRate": -0.01,
-    "gilt5y": 4.661,
-    "gilt10y": 5.0092,
-    "gilt20y": 5.5307,
-    "gilt10yDayBp": -1,
-    "gilt20yDayBp": 0,
-    "slope5s20s": 0.87,
-    "giltUst10ySpread": 0.17,
+    "gilt5y": 4.6081,
+    "gilt10y": 4.9752,
+    "gilt20y": 5.5206,
+    "gilt10yDayBp": -3,
+    "gilt20yDayBp": -1,
+    "slope5s20s": 0.91,
+    "giltUst10ySpread": 0.14,
     "longEndStress": false,
     "nextMpcDate": "2026-12-17",
-    "daysToMpc": 1
+    "daysToMpc": 0
   },
   "usLinkage": {
-    "us500DayPct": 0.21,
-    "nas100DayPct": 0.3,
-    "vix": 22.155,
+    "us500DayPct": 1.13,
+    "nas100DayPct": 1.7,
+    "vix": 21.805,
     "vixRegime": "NORMAL",
     "us10y": 4.84,
-    "usdx": 106.67
+    "usdx": 106.379
   },
   "commodities": {
-    "brentDayPct": 3.64,
-    "copperDayPct": 0.25,
-    "goldDayPct": 0.27,
+    "brentDayPct": 1.99,
+    "copperDayPct": 2.34,
+    "goldDayPct": 0.57,
     "brent20dTrend": "DOWN"
   },
   "europeanTape": {
-    "eurostoxx50DayPct": 0.26,
-    "dax40DayPct": 0.19,
-    "eurUsdDayPct": 0.03,
+    "eurostoxx50DayPct": 0.46,
+    "dax40DayPct": 0.1,
+    "eurUsdDayPct": 0.35,
     "ftseDaxCorr20d": 0.91,
     "ftseSx5eCorr20d": 0.89,
     "tapeAgreement": "ALIGNED",
@@ -69,21 +69,21 @@
     {
       "sector": "ENERGY",
       "weightNote": "Shell, BP — top-5 index weights",
-      "driver": "Brent +3.64%",
+      "driver": "Brent +1.99%",
       "read": "BULLISH",
       "detail": "Higher oil lifts the energy majors directly."
     },
     {
       "sector": "MINERS",
       "weightNote": "Rio, Glencore, Anglo, Antofagasta",
-      "driver": "Copper +0.25%",
-      "read": "NEUTRAL",
+      "driver": "Copper +2.34%",
+      "read": "BULLISH",
       "detail": "Copper is the fast proxy for China demand + global growth."
     },
     {
       "sector": "BANKS",
       "weightNote": "HSBC, Barclays, NatWest, StanChart",
-      "driver": "10Y gilt -1bp",
+      "driver": "10Y gilt -3bp",
       "read": "NEUTRAL",
       "detail": "Yields up helps bank net interest margins."
     },
@@ -109,26 +109,32 @@
       "impact": "HIGH",
       "timeIso": "2026-12-17T12:00:00.000Z",
       "timeLondon": "12:00 GMT",
-      "daysFromToday": 1
+      "daysFromToday": 0
     }
   ],
   "newsItems": [
     {
+      "headline": "Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5",
+      "hoursAgo": 1.7
+    },
+    {
+      "headline": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMkRiTDNZWG5zX3BGVm9TTmh0MVRDVmdTZjR0LTQ5YVVVRjdaWF8wOE5EZjlBYnlBUW1EZURVenpZal9RTmk2YzlTMVpOWGZrRi12Sk5IOXZPOXhIYlBwdVVZX29lTTV6YmRKSkx4Vnc2WGVudlJEZndwd3MwNDY5UG9aRkVEeG5oZThndjVwOW9aQlNRcGdNeHhtUWdOei1ObUE?oc=5",
+      "hoursAgo": 12
+    },
+    {
       "headline": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
       "source": "CNBC",
       "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
-      "hoursAgo": 3.6
-    },
-    {
-      "headline": "Sterling slips as soft economic data dampens BoE rate hike bets - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeXZJRmI0ZC1YM3pjdG5wM0FWMFhDYnJuRk51amFBQUEzOXFsY3ladzRMTkQ0enNjblhNb0xjTUM1dnA2aHNzMlA1aE9hS3hRNVZHYVNUUkRRVl9JM2ZtT0ZIN0Z3MFFfTVNTMkxZeWJUdHJINmstMGROc0xnc0lzY3RKRU5YdlgxWk1RZkRhME42SG9VSjFtTjUtSjNJN09nZnM5SWUzaXVtNjF5dVg4?oc=5",
-      "hoursAgo": 12.2
+      "hoursAgo": 16.4
     }
   ],
   "riskTone": null,
   "bias": {
-    "score": 4,
+    "score": 8,
     "label": "BULLISH",
     "conviction": "MEDIUM",
     "drivers": [
@@ -136,37 +142,37 @@
         "name": "GBP",
         "weight": 3,
         "impact": "NEUTRAL",
-        "detail": "GBP/USD +0.01% → FTSE headwind (sign-flipped)"
+        "detail": "GBP/USD -0.09% → FTSE tailwind (sign-flipped)"
       },
       {
         "name": "US futures",
         "weight": 2.5,
         "impact": "BULLISH",
-        "detail": "US500 +0.21% today"
+        "detail": "US500 +1.13% today"
       },
       {
         "name": "VIX regime",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "VIX 22.155 — NORMAL regime"
+        "detail": "VIX 21.805 — NORMAL regime"
       },
       {
         "name": "Brent",
         "weight": 1.5,
         "impact": "BULLISH",
-        "detail": "Brent +3.64% (energy majors)"
+        "detail": "Brent +1.99% (energy majors)"
       },
       {
         "name": "Copper (China proxy)",
         "weight": 1.5,
-        "impact": "NEUTRAL",
-        "detail": "Copper +0.25% (miners/China)"
+        "impact": "BULLISH",
+        "detail": "Copper +2.34% (miners/China)"
       },
       {
         "name": "Gilts / rotation",
         "weight": 1,
         "impact": "NEUTRAL",
-        "detail": "10Y gilt -1bp"
+        "detail": "10Y gilt -3bp"
       },
       {
         "name": "GBP COT (proxy, contrarian)",
@@ -182,59 +188,79 @@
       },
       {
         "name": "European tape (SX5E/DAX)",
-        "weight": 1,
+        "weight": 2.5,
         "impact": "NEUTRAL",
-        "detail": "SX5E +0.26% / DAX +0.19%"
+        "detail": "SX5E +0.46% / DAX +0.1%"
       }
     ],
-    "eventSuppressed": false
+    "eventSuppressed": true
   },
   "orbContext": {
-    "computedAt": "2026-12-16T23:18:10.650Z",
-    "mode": "CLOSED",
+    "computedAt": "2026-12-17T12:06:40.792Z",
+    "mode": "POST_ORB",
     "cashOpenLondon": "08:00 GMT",
-    "overnightHigh": 10598.8,
-    "overnightLow": 10522,
+    "overnightHigh": 10570.6,
+    "overnightLow": 10511.3,
     "priorDayHigh": 10598.8,
     "priorDayLow": 10483.3,
     "priorClose": 10551,
     "prevWeekHigh": 11049.2,
     "prevWeekLow": 10675.1,
-    "gapPts": 18,
-    "gapPct": 0.17,
-    "orbHigh": 10591.7,
-    "orbLow": 10558.2,
-    "orbBrokenDirection": "DOWN",
-    "eventWindows": [],
+    "gapPts": 26.5,
+    "gapPct": 0.25,
+    "orbHigh": 10557.8,
+    "orbLow": 10511.3,
+    "orbBrokenDirection": "UP",
+    "eventWindows": [
+      {
+        "event": "BoE MPC Rate Decision",
+        "timeLondon": "12:00 GMT",
+        "impact": "HIGH"
+      }
+    ],
     "adr14": 130.6,
-    "adrUsedPct": 12,
+    "adrUsedPct": 57,
     "expansionState": {
-      "label": "COMPRESSED",
-      "rangeSoFarPct": 12,
-      "expectedRangePctByNow": 100,
-      "rangeVsTypical": 0.12,
-      "expectedVolPctByNow": 100,
-      "moveMostlyDone": true,
-      "note": "Range 12% of ADR vs ~100% typical by 16:00 BST (below the typical pace (compressed/range)). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
+      "label": "NORMAL",
+      "rangeSoFarPct": 57,
+      "expectedRangePctByNow": 77,
+      "rangeVsTypical": 0.74,
+      "expectedVolPctByNow": 62,
+      "moveMostlyDone": false,
+      "note": "Range 57% of ADR vs ~77% typical by 12:00 BST (about the typical pace). only ~62% of volume typically done by now — an afternoon expansion is still possible."
     }
   },
   "orbIntel": {
     "stance": "LONG_FAVOURED",
-    "stanceLine": "Backdrop favours upside breaks — FTSE is tracking a firmer European tape (Euro Stoxx +0.26%) — the cross-market lean is up.",
+    "stanceLine": "Backdrop favours upside breaks — BoE MPC Rate Decision @ 12:00 GMT today — pre-release breaks are positioning, not conviction.",
     "signals": [
+      {
+        "direction": "BREAKOUT_SUSPECT",
+        "severity": "CAUTION",
+        "source": "EVENT",
+        "rule": "R13",
+        "text": "BoE MPC Rate Decision @ 12:00 GMT today — pre-release breaks are positioning, not conviction."
+      },
+      {
+        "direction": "FAVOURS_LONG",
+        "severity": "INFO",
+        "source": "STRUCTURE",
+        "rule": "R3",
+        "text": "ORB break UP is aligned with the BULLISH macro bias (+8) — continuation has the backdrop behind it."
+      },
       {
         "direction": "FAVOURS_LONG",
         "severity": "INFO",
         "source": "TAPE",
         "rule": "R8",
-        "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.26%) — the cross-market lean is up."
+        "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.46%) — the cross-market lean is up."
       },
       {
-        "direction": "NEUTRAL",
+        "direction": "FAVOURS_LONG",
         "severity": "INFO",
-        "source": "EVENT",
-        "rule": "R13",
-        "text": "BoE MPC Rate Decision prints tomorrow 12:00 GMT — late-session moves today are as likely pre-event de-risking as conviction."
+        "source": "FX",
+        "rule": "R10",
+        "text": "Sterling is at the 5th percentile of its 20-day range and falling — a weak-GBP tailwind for the index's dollar earners."
       },
       {
         "direction": "BREAKOUT_SUSPECT",

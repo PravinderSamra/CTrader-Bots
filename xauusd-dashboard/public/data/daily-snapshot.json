@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T23:17:55.632Z",
+  "generatedAt": "2026-12-17T12:06:35.669Z",
   "yields": {
     "US10Y": 4.84,
     "US2Y": 4.67,
@@ -34,26 +34,26 @@
     "openInterestChange": 8157
   },
   "etfFlows": {
-    "gldTonnes": 1027.9,
-    "gldWoWChange": -13,
+    "gldTonnes": 1024.8,
+    "gldWoWChange": -3.1,
     "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3667.43,
-    "XAGUSD": 42.665,
-    "EURUSD": 1.06699,
-    "USDJPY": 162.191,
-    "USDCHF": 0.87283,
-    "USDCNH": 6.71617,
-    "GBPUSD": 1.27583,
-    "USDCAD": 1.44809,
-    "USDSEK": 10.65672,
-    "US500": 6992.4,
-    "GER40": 25120,
-    "UK100": 10569.65,
+    "XAUUSD": 3678.645,
+    "XAGUSD": 43.191,
+    "EURUSD": 1.07037,
+    "USDJPY": 161.9285,
+    "USDCHF": 0.86925,
+    "USDCNH": 6.71166,
+    "GBPUSD": 1.2746,
+    "USDCAD": 1.4451,
+    "USDSEK": 10.59531,
+    "US500": 7056.2,
+    "GER40": 25095.35,
+    "UK100": 10576.95,
     "ADR_14day": 107.1,
-    "ADR_usedToday": 9.5,
-    "goldSilverRatio": 86
+    "ADR_usedToday": 34.6,
+    "goldSilverRatio": 85.2
   },
   "dollarLiquidity": {
     "stlfsi": -0.2243,
@@ -66,34 +66,34 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-17T10:22:58.000Z",
+      "hoursAgo": 1.7
+    },
+    {
+      "headline": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-17T00:05:46.000Z",
+      "hoursAgo": 12
+    },
+    {
       "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
       "source": "CNBC",
       "publishedAt": "2026-12-16T21:29:28.000Z",
-      "hoursAgo": 1.8
+      "hoursAgo": 14.6
     },
     {
       "headline": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
       "source": "CNBC",
       "publishedAt": "2026-12-16T19:40:34.000Z",
-      "hoursAgo": 3.6
+      "hoursAgo": 16.4
     },
     {
-      "headline": "Can the government, and billions of dollars, make flying safer and more efficient?",
-      "source": "CNBC",
-      "publishedAt": "2026-12-16T12:00:01.000Z",
-      "hoursAgo": 11.3
-    },
-    {
-      "headline": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
-      "source": "CNBC",
-      "publishedAt": "2026-12-16T12:00:01.000Z",
-      "hoursAgo": 11.3
-    },
-    {
-      "headline": "Sterling slips as soft economic data dampens BoE rate hike bets - Reuters",
+      "headline": "Gulf equities fall on hawkish Fed signals, Houthi clashes - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-16T11:03:30.000Z",
-      "hoursAgo": 12.2
+      "publishedAt": "2026-12-16T13:06:00.000Z",
+      "hoursAgo": 23
     }
   ],
   "briefing": null
