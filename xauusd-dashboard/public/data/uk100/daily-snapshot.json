@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-18T17:08:02.265Z",
+  "generatedAt": "2026-12-18T21:26:57.698Z",
   "prices": {
-    "UK100": 10689.35,
-    "GBPUSD": 1.27833,
-    "GBPEUR": 1.19561,
-    "US500": 7312.6,
-    "NAS100": 27779.35,
-    "BRENT": 90.856,
-    "COPPER": 5.4704,
-    "VIX": 19.615,
-    "USDX": 106.317,
-    "XAUUSD": 3651.025,
-    "UK100_dayPct": 0.62
+    "UK100": 10680.45,
+    "GBPUSD": 1.27702,
+    "GBPEUR": 1.19719,
+    "US500": 7312.2,
+    "NAS100": 27848.45,
+    "BRENT": 91.066,
+    "COPPER": 5.4677,
+    "VIX": 19.265,
+    "USDX": 106.495,
+    "XAUUSD": 3652.445,
+    "UK100_dayPct": 0.54
   },
   "fx": {
-    "gbpUsdDayPct": -0.05,
+    "gbpUsdDayPct": -0.15,
     "gbpUsd20dPercentile": 5,
     "sterlingEri": 84.398,
     "sterlingEriDayChange": -0.07,
@@ -30,53 +30,53 @@
     "gilt10yDayBp": 0,
     "gilt20yDayBp": 3,
     "slope5s20s": 0.97,
-    "giltUst10ySpread": 0.07,
+    "giltUst10ySpread": -0.02,
     "longEndStress": false,
     "nextMpcDate": null,
     "daysToMpc": null
   },
   "usLinkage": {
     "us500DayPct": 1.8,
-    "nas100DayPct": 1.92,
-    "vix": 19.615,
+    "nas100DayPct": 2.17,
+    "vix": 19.265,
     "vixRegime": "NORMAL",
-    "us10y": 4.9,
-    "usdx": 106.317
+    "us10y": 4.99,
+    "usdx": 106.495
   },
   "commodities": {
-    "brentDayPct": 0.41,
-    "copperDayPct": -0.46,
-    "goldDayPct": -1.18,
+    "brentDayPct": 0.64,
+    "copperDayPct": -0.51,
+    "goldDayPct": -1.15,
     "brent20dTrend": "DOWN"
   },
   "europeanTape": {
-    "eurostoxx50DayPct": 1.19,
-    "dax40DayPct": 1.17,
-    "eurUsdDayPct": -0.31,
-    "ftseDaxCorr20d": 0.91,
+    "eurostoxx50DayPct": 1.1,
+    "dax40DayPct": 1.14,
+    "eurUsdDayPct": -0.54,
+    "ftseDaxCorr20d": 0.9,
     "ftseSx5eCorr20d": 0.88,
     "tapeAgreement": "ALIGNED",
     "preOpenLead": "NONE"
   },
   "positioning": {
-    "gbpCotNetLong": -24031,
-    "gbpCotWoWChange": -3966,
-    "crowding": "CROWDED_SHORT",
-    "reportDate": "2026-12-14T00:00:00.000",
-    "ftseReadthrough": "BEARISH"
+    "gbpCotNetLong": -18743,
+    "gbpCotWoWChange": 5288,
+    "crowding": "BALANCED",
+    "reportDate": "2026-12-16T00:00:00.000",
+    "ftseReadthrough": "NEUTRAL"
   },
   "sectorPanel": [
     {
       "sector": "ENERGY",
       "weightNote": "Shell, BP — top-5 index weights",
-      "driver": "Brent +0.41%",
-      "read": "NEUTRAL",
+      "driver": "Brent +0.64%",
+      "read": "BULLISH",
       "detail": "Higher oil lifts the energy majors directly."
     },
     {
       "sector": "MINERS",
       "weightNote": "Rio, Glencore, Anglo, Antofagasta",
-      "driver": "Copper -0.46%",
+      "driver": "Copper -0.51%",
       "read": "NEUTRAL",
       "detail": "Copper is the fast proxy for China demand + global growth."
     },
@@ -108,32 +108,32 @@
       "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "hoursAgo": 2.1
+      "hoursAgo": 6.4
     },
     {
       "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "hoursAgo": 2.6
+      "hoursAgo": 6.9
     },
     {
-      "headline": "FTSE 100 snaps five-day losing streak as BoE holds rates steady - Reuters",
+      "headline": "US says China inaccurately quoted Trump on Taiwan - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQnpOci1teE9mdXRWc3I4eUxtUXFEeXJlNUpZZzg5SERkQzJNc2YzZWN2Nk9NaHFKcWlvaVlzREFOZnBlSmJYREl3d2NrNHlVWkNGTEF6a3NtZWhSNVRBdkg1ZlRCZ05DQ1JabTdzRFU4Ym4zbzRpd2JKWDRiaEZkanVqSzRucW14dHI0dWxhRjBwcTFGYXNFSGdB?oc=5",
-      "hoursAgo": 22.8
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
+      "hoursAgo": 13.8
     }
   ],
   "riskTone": null,
   "bias": {
-    "score": 4,
+    "score": 6,
     "label": "BULLISH",
-    "conviction": "MEDIUM",
+    "conviction": "HIGH",
     "drivers": [
       {
         "name": "GBP",
         "weight": 3,
         "impact": "NEUTRAL",
-        "detail": "GBP/USD -0.05% → FTSE tailwind (sign-flipped)"
+        "detail": "GBP/USD -0.15% → FTSE tailwind (sign-flipped)"
       },
       {
         "name": "US futures",
@@ -145,19 +145,19 @@
         "name": "VIX regime",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "VIX 19.615 — NORMAL regime"
+        "detail": "VIX 19.265 — NORMAL regime"
       },
       {
         "name": "Brent",
         "weight": 1.5,
-        "impact": "NEUTRAL",
-        "detail": "Brent +0.41% (energy majors)"
+        "impact": "BULLISH",
+        "detail": "Brent +0.64% (energy majors)"
       },
       {
         "name": "Copper (China proxy)",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "Copper -0.46% (miners/China)"
+        "detail": "Copper -0.51% (miners/China)"
       },
       {
         "name": "Gilts / rotation",
@@ -168,8 +168,8 @@
       {
         "name": "GBP COT (proxy, contrarian)",
         "weight": 1,
-        "impact": "BEARISH",
-        "detail": "GBP positioning: CROWDED_SHORT"
+        "impact": "NEUTRAL",
+        "detail": "GBP positioning: BALANCED"
       },
       {
         "name": "Risk tone",
@@ -181,13 +181,13 @@
         "name": "European tape (SX5E/DAX)",
         "weight": 1,
         "impact": "BULLISH",
-        "detail": "SX5E +1.19% / DAX +1.17%"
+        "detail": "SX5E +1.1% / DAX +1.14%"
       }
     ],
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2026-12-18T17:08:02.264Z",
+    "computedAt": "2026-12-18T21:26:57.697Z",
     "mode": "CLOSED",
     "cashOpenLondon": "08:00 GMT",
     "overnightHigh": 10668.6,
@@ -197,8 +197,8 @@
     "priorClose": 10623.1,
     "prevWeekHigh": 11049.2,
     "prevWeekLow": 10675.1,
-    "gapPts": 66.3,
-    "gapPct": 0.62,
+    "gapPts": 57.4,
+    "gapPct": 0.54,
     "orbHigh": 10648.1,
     "orbLow": 10599.8,
     "orbBrokenDirection": "UP",
@@ -231,7 +231,7 @@
         "severity": "INFO",
         "source": "TAPE",
         "rule": "R8",
-        "text": "FTSE is tracking a firmer European tape (Euro Stoxx +1.19%) — the cross-market lean is up."
+        "text": "FTSE is tracking a firmer European tape (Euro Stoxx +1.1%) — the cross-market lean is up."
       },
       {
         "direction": "FAVOURS_LONG",
@@ -246,13 +246,6 @@
         "source": "FX",
         "rule": "R10",
         "text": "Sterling is at the 5th percentile of its 20-day range and falling — a weak-GBP tailwind for the index's dollar earners."
-      },
-      {
-        "direction": "BREAKOUT_SUSPECT",
-        "severity": "INFO",
-        "source": "POSITIONING",
-        "rule": "R11b",
-        "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
       }
     ],
     "aiStanceLine": null,

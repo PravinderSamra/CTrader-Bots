@@ -1,56 +1,56 @@
 {
-  "generatedAt": "2026-12-18T17:07:57.392Z",
+  "generatedAt": "2026-12-18T21:26:52.716Z",
   "yields": {
-    "US10Y": 4.9,
-    "US2Y": 4.71,
-    "realYield10Y": 2.81,
-    "realYield5Y": 2.66,
-    "curve2s10s": 19,
+    "US10Y": 4.99,
+    "US2Y": 4.81,
+    "realYield10Y": 2.86,
+    "realYield5Y": 2.71,
+    "curve2s10s": 18,
     "breakeven10Y": 2.13,
     "breakeven5Y": 2.11,
     "forward5y5y": 2.15,
     "dayOverDay": {
-      "US10Y": 0.06,
-      "US2Y": 0.04,
-      "realYield10Y": 0.04
+      "US10Y": 0.09,
+      "US2Y": 0.1,
+      "realYield10Y": 0.05
     }
   },
   "fedExpectations": {
     "nextMeeting": "2027-01-27",
     "probCut": 0,
-    "probHold": 80,
-    "probHike": 20
+    "probHold": 76,
+    "probHike": 24
   },
   "marketVolatility": {
     "GVZ": 27.65,
     "VIX": 20.38
   },
   "positioning": {
-    "cotNetLong": 166405,
-    "cotWoWChange": 9949,
+    "cotNetLong": 166773,
+    "cotWoWChange": 368,
     "crowding": "NEUTRAL",
-    "reportDate": "2026-12-14T00:00:00.000",
-    "openInterest": 532660,
-    "openInterestChange": 8157
+    "reportDate": "2026-12-16T00:00:00.000",
+    "openInterest": 534846,
+    "openInterestChange": 2186
   },
   "etfFlows": {
-    "gldTonnes": 1032.5,
-    "gldWoWChange": -2.4,
-    "trend3W": "OUTFLOW"
+    "gldTonnes": 1032.2,
+    "gldWoWChange": -0.3,
+    "trend3W": "FLAT"
   },
   "snapshotPrices": {
-    "XAUUSD": 3651.04,
-    "XAGUSD": 42.765,
-    "EURUSD": 1.0692,
-    "USDJPY": 161.669,
-    "USDCHF": 0.86856,
-    "USDCNH": 6.70913,
-    "GBPUSD": 1.27838,
-    "USDCAD": 1.44145,
-    "USDSEK": 10.52421,
-    "US500": 7313.1,
-    "GER40": 25500.05,
-    "UK100": 10689.35,
+    "XAUUSD": 3652.155,
+    "XAGUSD": 42.755,
+    "EURUSD": 1.06668,
+    "USDJPY": 161.8025,
+    "USDCHF": 0.86931,
+    "USDCNH": 6.71077,
+    "GBPUSD": 1.27702,
+    "USDCAD": 1.44192,
+    "USDSEK": 10.54698,
+    "US500": 7312.2,
+    "GER40": 25490.4,
+    "UK100": 10680.45,
     "ADR_14day": 105.1,
     "ADR_usedToday": 84.8,
     "goldSilverRatio": 85.4
@@ -66,28 +66,40 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
+      "source": "CNBC",
+      "publishedAt": "2026-12-18T18:15:23.000Z",
+      "hoursAgo": 3.2
+    },
+    {
+      "headline": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-18T18:11:49.000Z",
+      "hoursAgo": 3.3
+    },
+    {
       "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
       "source": "CNBC",
       "publishedAt": "2026-12-18T15:02:49.000Z",
-      "hoursAgo": 2.1
+      "hoursAgo": 6.4
     },
     {
       "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
       "source": "CNBC",
       "publishedAt": "2026-12-18T14:32:22.000Z",
-      "hoursAgo": 2.6
+      "hoursAgo": 6.9
     },
     {
-      "headline": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
-      "source": "CNBC",
-      "publishedAt": "2026-12-17T20:37:04.000Z",
-      "hoursAgo": 20.5
-    },
-    {
-      "headline": "FTSE 100 snaps five-day losing streak as BoE holds rates steady - Reuters",
+      "headline": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-17T18:17:56.000Z",
-      "hoursAgo": 22.8
+      "publishedAt": "2026-12-18T11:22:50.000Z",
+      "hoursAgo": 10.1
+    },
+    {
+      "headline": "US says China inaccurately quoted Trump on Taiwan - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-18T07:40:04.000Z",
+      "hoursAgo": 13.8
     }
   ],
   "briefing": null

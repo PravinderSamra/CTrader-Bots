@@ -195,6 +195,72 @@
         "verdict": "UNSCORABLE",
         "signalVerdicts": []
       }
+    },
+    {
+      "at": "2026-12-18T21:26:57.929Z",
+      "londonTime": "21:26 GMT",
+      "mode": "CLOSED",
+      "price": 10680.45,
+      "stance": "MIXED",
+      "stanceLine": "No clean edge — mixed signals — 96% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing.",
+      "signals": [
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "STRONG",
+          "source": "RANGE",
+          "rule": "R4",
+          "text": "96% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a firmer European tape (Euro Stoxx +1.1%) — the cross-market lean is up."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R9",
+          "text": "Past 13:30 with US futures +1.8% — the 14:30 US handoff argues for holding longs into the US open."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "FX",
+          "rule": "R10",
+          "text": "Sterling is at the 5th percentile of its 20-day range and falling — a weak-GBP tailwind for the index's dollar earners."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": 6,
+        "label": "BULLISH"
+      },
+      "orb": {
+        "orbHigh": 10648.1,
+        "orbLow": 10599.8,
+        "orbBrokenDirection": "UP",
+        "overnightHigh": 10668.6,
+        "overnightLow": 10599.8,
+        "priorDayHigh": 10646.6,
+        "priorDayLow": 10511.3,
+        "gapPct": 0.54,
+        "adr14": 131.6,
+        "adrUsedPct": 96
+      },
+      "outcome": {
+        "resolvedAt": "2026-12-18T21:27:00.296Z",
+        "fwd1hPct": null,
+        "fwd3hPct": null,
+        "toClosePct": 0,
+        "maxUpPct": 0,
+        "maxDownPct": 0,
+        "verdict": "UNSCORABLE",
+        "signalVerdicts": []
+      }
     }
   ]
 }
