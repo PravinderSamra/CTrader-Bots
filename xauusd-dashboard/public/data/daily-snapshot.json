@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T13:54:33.560Z",
+  "generatedAt": "2026-12-18T17:07:57.392Z",
   "yields": {
     "US10Y": 4.9,
     "US2Y": 4.71,
@@ -22,8 +22,8 @@
     "probHike": 20
   },
   "marketVolatility": {
-    "GVZ": 29.34,
-    "VIX": 23.77
+    "GVZ": 27.65,
+    "VIX": 20.38
   },
   "positioning": {
     "cotNetLong": 166405,
@@ -34,26 +34,26 @@
     "openInterestChange": 8157
   },
   "etfFlows": {
-    "gldTonnes": 1034.9,
-    "gldWoWChange": 1.4,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1032.5,
+    "gldWoWChange": -2.4,
+    "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3642.5,
-    "XAGUSD": 42.398,
-    "EURUSD": 1.069,
-    "USDJPY": 161.648,
-    "USDCHF": 0.86886,
-    "USDCNH": 6.71106,
-    "GBPUSD": 1.28012,
-    "USDCAD": 1.44416,
-    "USDSEK": 10.54997,
-    "US500": 7180.7,
-    "GER40": 25320.25,
-    "UK100": 10636.35,
+    "XAUUSD": 3651.04,
+    "XAGUSD": 42.765,
+    "EURUSD": 1.0692,
+    "USDJPY": 161.669,
+    "USDCHF": 0.86856,
+    "USDCNH": 6.70913,
+    "GBPUSD": 1.27838,
+    "USDCAD": 1.44145,
+    "USDSEK": 10.52421,
+    "US500": 7313.1,
+    "GER40": 25500.05,
+    "UK100": 10689.35,
     "ADR_14day": 105.1,
-    "ADR_usedToday": 78.3,
-    "goldSilverRatio": 85.9
+    "ADR_usedToday": 84.8,
+    "goldSilverRatio": 85.4
   },
   "dollarLiquidity": {
     "stlfsi": -0.2243,
@@ -66,16 +66,28 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "source": "CNBC",
+      "publishedAt": "2026-12-18T15:02:49.000Z",
+      "hoursAgo": 2.1
+    },
+    {
+      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "source": "CNBC",
+      "publishedAt": "2026-12-18T14:32:22.000Z",
+      "hoursAgo": 2.6
+    },
+    {
       "headline": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
       "source": "CNBC",
       "publishedAt": "2026-12-17T20:37:04.000Z",
-      "hoursAgo": 17.3
+      "hoursAgo": 20.5
     },
     {
       "headline": "FTSE 100 snaps five-day losing streak as BoE holds rates steady - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-17T18:17:56.000Z",
-      "hoursAgo": 19.6
+      "hoursAgo": 22.8
     }
   ],
   "briefing": null
