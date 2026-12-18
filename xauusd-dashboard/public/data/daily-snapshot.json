@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:37:41.415Z",
+  "generatedAt": "2026-12-18T11:47:31.410Z",
   "yields": {
     "US10Y": 4.9,
     "US2Y": 4.71,
@@ -34,26 +34,26 @@
     "openInterestChange": 8157
   },
   "etfFlows": {
-    "gldTonnes": 1020.3,
-    "gldWoWChange": 5.3,
+    "gldTonnes": 1033.5,
+    "gldWoWChange": 13.2,
     "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3694.875,
-    "XAGUSD": 43.432,
-    "EURUSD": 1.07278,
-    "USDJPY": 161.523,
-    "USDCHF": 0.8674,
-    "USDCNH": 6.71399,
-    "GBPUSD": 1.27919,
-    "USDCAD": 1.44382,
-    "USDSEK": 10.55912,
-    "US500": 7183.3,
-    "GER40": 25207.2,
-    "UK100": 10626.15,
-    "ADR_14day": 108.6,
-    "ADR_usedToday": 66.6,
-    "goldSilverRatio": 85.1
+    "XAUUSD": 3647.57,
+    "XAGUSD": 42.545,
+    "EURUSD": 1.0716,
+    "USDJPY": 161.454,
+    "USDCHF": 0.86749,
+    "USDCNH": 6.70962,
+    "GBPUSD": 1.27987,
+    "USDCAD": 1.44415,
+    "USDSEK": 10.52805,
+    "US500": 7184.2,
+    "GER40": 25365.25,
+    "UK100": 10652.35,
+    "ADR_14day": 105.1,
+    "ADR_usedToday": 69.1,
+    "goldSilverRatio": 85.7
   },
   "dollarLiquidity": {
     "stlfsi": -0.2243,
@@ -69,49 +69,43 @@
       "headline": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
       "source": "CNBC",
       "publishedAt": "2026-12-17T20:37:04.000Z",
-      "hoursAgo": 2
+      "hoursAgo": 15.2
     },
     {
       "headline": "FTSE 100 snaps five-day losing streak as BoE holds rates steady - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-17T18:17:56.000Z",
-      "hoursAgo": 4.3
+      "hoursAgo": 17.5
     },
     {
       "headline": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-17T13:16:08.000Z",
-      "hoursAgo": 9.4
+      "hoursAgo": 22.5
     },
     {
       "headline": "Sterling falls as Bank of England unexpectedly holds rates steady - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-17T12:48:44.000Z",
-      "hoursAgo": 9.8
+      "hoursAgo": 23
     },
     {
       "headline": "South African rand steady near yearly low as markets assess producer inflation - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-17T12:08:37.000Z",
-      "hoursAgo": 10.5
+      "hoursAgo": 23.6
     },
     {
       "headline": "Bank of England set to raise rates even as slowdown signs gather - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-17T12:08:33.000Z",
-      "hoursAgo": 10.5
+      "hoursAgo": 23.6
     },
     {
       "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
       "source": "CNBC",
       "publishedAt": "2026-12-17T12:00:01.000Z",
-      "hoursAgo": 10.6
-    },
-    {
-      "headline": "Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-17T10:22:58.000Z",
-      "hoursAgo": 12.2
+      "hoursAgo": 23.8
     }
   ],
   "briefing": null
