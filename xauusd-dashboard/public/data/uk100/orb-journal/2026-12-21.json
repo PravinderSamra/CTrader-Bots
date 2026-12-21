@@ -49,7 +49,88 @@
         "adr14": 135.5,
         "adrUsedPct": 53
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-21T16:53:12.037Z",
+        "fwd1hPct": 0.13,
+        "fwd3hPct": 0.38,
+        "toClosePct": 0.38,
+        "maxUpPct": 0.43,
+        "maxDownPct": -0.39,
+        "verdict": "RIGHT",
+        "signalVerdicts": [
+          {
+            "rule": "R3",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R8",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R9",
+            "verdict": "RIGHT"
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-21T16:53:09.248Z",
+      "londonTime": "16:53 GMT",
+      "mode": "CLOSED",
+      "price": 10777.65,
+      "stance": "LONG_FAVOURED",
+      "stanceLine": "Backdrop favours upside breaks — 79% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing.",
+      "signals": [
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "CAUTION",
+          "source": "RANGE",
+          "rule": "R4",
+          "text": "79% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.91%) — the cross-market lean is up."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R9",
+          "text": "Past 13:30 with US futures +0.31% — the 14:30 US handoff argues for holding longs into the US open."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": 3,
+        "label": "BULLISH"
+      },
+      "orb": {
+        "orbHigh": 10708.3,
+        "orbLow": 10675.3,
+        "orbBrokenDirection": "UP",
+        "overnightHigh": 10722.7,
+        "overnightLow": 10674.5,
+        "priorDayHigh": 10725.8,
+        "priorDayLow": 10599.8,
+        "gapPct": 0.96,
+        "adr14": 135.5,
+        "adrUsedPct": 79
+      },
+      "outcome": {
+        "resolvedAt": "2026-12-21T16:53:12.037Z",
+        "fwd1hPct": null,
+        "fwd3hPct": null,
+        "toClosePct": 0,
+        "maxUpPct": 0,
+        "maxDownPct": 0,
+        "verdict": "UNSCORABLE",
+        "signalVerdicts": []
+      }
     }
   ]
 }
