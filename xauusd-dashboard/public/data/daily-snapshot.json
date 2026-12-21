@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T21:26:52.716Z",
+  "generatedAt": "2026-12-21T13:51:30.395Z",
   "yields": {
     "US10Y": 4.99,
     "US2Y": 4.81,
     "realYield10Y": 2.86,
     "realYield5Y": 2.71,
     "curve2s10s": 18,
-    "breakeven10Y": 2.13,
-    "breakeven5Y": 2.11,
+    "breakeven10Y": 2.14,
+    "breakeven5Y": 2.13,
     "forward5y5y": 2.15,
     "dayOverDay": {
       "US10Y": 0.09,
@@ -34,26 +34,26 @@
     "openInterestChange": 2186
   },
   "etfFlows": {
-    "gldTonnes": 1032.2,
-    "gldWoWChange": -0.3,
-    "trend3W": "FLAT"
+    "gldTonnes": 1039.4,
+    "gldWoWChange": 7.2,
+    "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3652.155,
-    "XAGUSD": 42.755,
-    "EURUSD": 1.06668,
-    "USDJPY": 161.8025,
-    "USDCHF": 0.86931,
-    "USDCNH": 6.71077,
-    "GBPUSD": 1.27702,
-    "USDCAD": 1.44192,
-    "USDSEK": 10.54698,
-    "US500": 7312.2,
-    "GER40": 25490.4,
-    "UK100": 10680.45,
-    "ADR_14day": 105.1,
-    "ADR_usedToday": 84.8,
-    "goldSilverRatio": 85.4
+    "XAUUSD": 3626.695,
+    "XAGUSD": 42.407,
+    "EURUSD": 1.0706,
+    "USDJPY": 161.6705,
+    "USDCHF": 0.86666,
+    "USDCNH": 6.70908,
+    "GBPUSD": 1.27885,
+    "USDCAD": 1.4411,
+    "USDSEK": 10.50503,
+    "US500": 7347.4,
+    "GER40": 25799.15,
+    "UK100": 10735.95,
+    "ADR_14day": 93.1,
+    "ADR_usedToday": 64.9,
+    "goldSilverRatio": 85.5
   },
   "dollarLiquidity": {
     "stlfsi": -0.2243,
@@ -66,40 +66,10 @@
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-      "source": "CNBC",
-      "publishedAt": "2026-12-18T18:15:23.000Z",
-      "hoursAgo": 3.2
-    },
-    {
-      "headline": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
+      "headline": "Stocks post gains as investors weigh AI, inflation risks - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-18T18:11:49.000Z",
-      "hoursAgo": 3.3
-    },
-    {
-      "headline": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-      "source": "CNBC",
-      "publishedAt": "2026-12-18T15:02:49.000Z",
-      "hoursAgo": 6.4
-    },
-    {
-      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "source": "CNBC",
-      "publishedAt": "2026-12-18T14:32:22.000Z",
-      "hoursAgo": 6.9
-    },
-    {
-      "headline": "Behind China's renewed push to turn geopolitical turmoil into yuan gains - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-18T11:22:50.000Z",
-      "hoursAgo": 10.1
-    },
-    {
-      "headline": "US says China inaccurately quoted Trump on Taiwan - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-18T07:40:04.000Z",
-      "hoursAgo": 13.8
+      "publishedAt": "2026-12-21T12:36:19.000Z",
+      "hoursAgo": 1.3
     }
   ],
   "briefing": null
