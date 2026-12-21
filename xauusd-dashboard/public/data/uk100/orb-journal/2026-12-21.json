@@ -131,6 +131,65 @@
         "verdict": "UNSCORABLE",
         "signalVerdicts": []
       }
+    },
+    {
+      "at": "2026-12-21T21:54:28.701Z",
+      "londonTime": "21:54 GMT",
+      "mode": "CLOSED",
+      "price": 10796.65,
+      "stance": "MIXED",
+      "stanceLine": "No clean edge — mixed signals — 94% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing.",
+      "signals": [
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "STRONG",
+          "source": "RANGE",
+          "rule": "R4",
+          "text": "94% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a firmer European tape (Euro Stoxx +1.16%) — the cross-market lean is up."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R9",
+          "text": "Past 13:30 with US futures +0.65% — the 14:30 US handoff argues for holding longs into the US open."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": 7,
+        "label": "BULLISH"
+      },
+      "orb": {
+        "orbHigh": 10708.3,
+        "orbLow": 10675.3,
+        "orbBrokenDirection": "UP",
+        "overnightHigh": 10722.7,
+        "overnightLow": 10674.5,
+        "priorDayHigh": 10725.8,
+        "priorDayLow": 10599.8,
+        "gapPct": 1.14,
+        "adr14": 135.5,
+        "adrUsedPct": 94
+      },
+      "outcome": {
+        "resolvedAt": "2026-12-21T21:54:31.231Z",
+        "fwd1hPct": null,
+        "fwd3hPct": null,
+        "toClosePct": 0,
+        "maxUpPct": 0,
+        "maxDownPct": 0,
+        "verdict": "UNSCORABLE",
+        "signalVerdicts": []
+      }
     }
   ]
 }

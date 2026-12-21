@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-21T16:53:04.622Z",
+  "generatedAt": "2026-12-21T21:54:24.540Z",
   "yields": {
-    "US10Y": 4.99,
+    "US10Y": 4.98,
     "US2Y": 4.81,
-    "realYield10Y": 2.86,
-    "realYield5Y": 2.71,
-    "curve2s10s": 18,
+    "realYield10Y": 2.84,
+    "realYield5Y": 2.69,
+    "curve2s10s": 17,
     "breakeven10Y": 2.14,
     "breakeven5Y": 2.13,
     "forward5y5y": 2.15,
     "dayOverDay": {
-      "US10Y": 0.09,
-      "US2Y": 0.1,
-      "realYield10Y": 0.05
+      "US10Y": -0.01,
+      "US2Y": 0,
+      "realYield10Y": -0.02
     }
   },
   "fedExpectations": {
@@ -34,26 +34,26 @@
     "openInterestChange": 2186
   },
   "etfFlows": {
-    "gldTonnes": 1039.3,
-    "gldWoWChange": -0.1,
-    "trend3W": "FLAT"
+    "gldTonnes": 1041.8,
+    "gldWoWChange": 2.5,
+    "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3627.12,
-    "XAGUSD": 42.148,
-    "EURUSD": 1.06956,
-    "USDJPY": 161.6665,
-    "USDCHF": 0.86651,
-    "USDCNH": 6.71037,
-    "GBPUSD": 1.2773,
-    "USDCAD": 1.43916,
-    "USDSEK": 10.51522,
-    "US500": 7331.7,
-    "GER40": 25847.85,
-    "UK100": 10776.65,
+    "XAUUSD": 3618.425,
+    "XAGUSD": 42.071,
+    "EURUSD": 1.06987,
+    "USDJPY": 161.695,
+    "USDCHF": 0.86621,
+    "USDCNH": 6.70936,
+    "GBPUSD": 1.27724,
+    "USDCAD": 1.43715,
+    "USDSEK": 10.50741,
+    "US500": 7356.7,
+    "GER40": 25895.5,
+    "UK100": 10796.65,
     "ADR_14day": 93.1,
-    "ADR_usedToday": 77.6,
-    "goldSilverRatio": 86.1
+    "ADR_usedToday": 77.9,
+    "goldSilverRatio": 86
   },
   "dollarLiquidity": {
     "stlfsi": -0.2243,
@@ -66,16 +66,28 @@
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "Stocks post gains as investors weigh AI, inflation risks - Reuters",
+      "headline": "Wall Street higher as investors eye AI, inflation risks - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-21T12:36:19.000Z",
-      "hoursAgo": 4.3
+      "publishedAt": "2026-12-21T18:51:56.000Z",
+      "hoursAgo": 3
+    },
+    {
+      "headline": "OpenAI, Anthropic float selling access to unreleased models in multi-million dollar deals, Axios reports - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-21T13:51:23.000Z",
+      "hoursAgo": 8
+    },
+    {
+      "headline": "Gulf stocks mixed as attacks, US rate hike concerns weigh - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-21T13:25:09.000Z",
+      "hoursAgo": 8.5
     },
     {
       "headline": "Rwanda-backed rebels renew push towards strategic city in eastern Congo - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-21T12:18:42.000Z",
-      "hoursAgo": 4.6
+      "hoursAgo": 9.6
     }
   ],
   "briefing": null
