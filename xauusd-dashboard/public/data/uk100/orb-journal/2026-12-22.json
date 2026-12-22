@@ -50,6 +50,63 @@
         "adrUsedPct": 39
       },
       "outcome": null
+    },
+    {
+      "at": "2026-12-22T15:01:00.432Z",
+      "londonTime": "15:01 GMT",
+      "mode": "POST_ORB",
+      "price": 10812.25,
+      "stance": "MIXED",
+      "stanceLine": "No clean edge — mixed signals — The obvious draw (PDL 10674.5) sits beyond what's left of a typical day's range — targets past it are stretch-only today.",
+      "signals": [
+        {
+          "direction": "NEUTRAL",
+          "severity": "CAUTION",
+          "source": "RANGE",
+          "rule": "R7",
+          "text": "The obvious draw (PDL 10674.5) sits beyond what's left of a typical day's range — targets past it are stretch-only today."
+        },
+        {
+          "direction": "NEUTRAL",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "The European tape is split (Euro Stoxx and DAX disagree) — no clean cross-market lead; weight the tape less than usual."
+        },
+        {
+          "direction": "FAVOURS_SHORT",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R9",
+          "text": "Past 13:30 with US futures -0.66% — the 14:30 US handoff argues against holding longs into the US open."
+        },
+        {
+          "direction": "NEUTRAL",
+          "severity": "INFO",
+          "source": "EVENT",
+          "rule": "R13",
+          "text": "US PCE Price Index prints tomorrow 13:30 GMT — late-session moves today are as likely pre-event de-risking as conviction."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": -2,
+        "label": "NEUTRAL"
+      },
+      "orb": {
+        "orbHigh": 10837.1,
+        "orbLow": 10801.4,
+        "orbBrokenDirection": "DOWN",
+        "overnightHigh": 10837.1,
+        "overnightLow": 10787.5,
+        "priorDayHigh": 10801.7,
+        "priorDayLow": 10674.5,
+        "gapPct": 0.17,
+        "adr14": 137.9,
+        "adrUsedPct": 39
+      },
+      "outcome": null
     }
   ]
 }
