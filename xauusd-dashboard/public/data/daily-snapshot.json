@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T15:00:44.446Z",
+  "generatedAt": "2026-12-22T20:06:36.471Z",
   "yields": {
     "US10Y": 4.98,
     "US2Y": 4.81,
@@ -34,79 +34,36 @@
     "openInterestChange": 2186
   },
   "etfFlows": {
-    "gldTonnes": 1044.3,
-    "gldWoWChange": -9.7,
-    "trend3W": "OUTFLOW"
+    "gldTonnes": 1049.4,
+    "gldWoWChange": 5.1,
+    "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3609.66,
-    "XAGUSD": 41.492,
-    "EURUSD": 1.07096,
-    "USDJPY": 161.6035,
-    "USDCHF": 0.86272,
-    "USDCNH": 6.71169,
-    "GBPUSD": 1.27974,
-    "USDCAD": 1.43368,
-    "USDSEK": 10.50446,
+    "XAUUSD": 3592.155,
+    "XAGUSD": 41.299,
+    "EURUSD": 1.07028,
+    "USDJPY": 161.686,
+    "USDCHF": 0.86515,
+    "USDCNH": 6.71084,
+    "GBPUSD": 1.27927,
+    "USDCAD": 1.43514,
+    "USDSEK": 10.51191,
     "US500": 7313.6,
-    "GER40": 26002.15,
-    "UK100": 10814.05,
+    "GER40": 26074.35,
+    "UK100": 10831.55,
     "ADR_14day": 91.7,
     "ADR_usedToday": 62.4,
     "goldSilverRatio": 87
   },
   "dollarLiquidity": {
     "stlfsi": -0.2243,
-    "nfci": null
+    "nfci": -0.433
   },
   "geopoliticalRisk": {
     "gpr": 119,
     "gprDate": "2026-11"
   },
   "economicCalendar": [],
-  "newsItems": [
-    {
-      "headline": "Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-22T13:16:23.000Z",
-      "hoursAgo": 1.7
-    },
-    {
-      "headline": "Rupee logs worst drop in nearly three weeks troubled by outflows, dollar - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-22T10:10:07.000Z",
-      "hoursAgo": 4.8
-    },
-    {
-      "headline": "Euro finds small relief ahead of this week's US inflation print - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-22T09:54:40.000Z",
-      "hoursAgo": 5.1
-    },
-    {
-      "headline": "Gold extends losses on rate-hike bets; key US inflation in focus - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-22T09:08:17.000Z",
-      "hoursAgo": 5.9
-    },
-    {
-      "headline": "Australia's central bank says policy needs to stay restrictive for a time - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-22T04:38:18.000Z",
-      "hoursAgo": 10.4
-    },
-    {
-      "headline": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-22T04:21:34.000Z",
-      "hoursAgo": 10.6
-    },
-    {
-      "headline": "More than 30 gold miners killed by collapse in eastern Sudan - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-21T15:00:56.000Z",
-      "hoursAgo": 24
-    }
-  ],
+  "newsItems": [],
   "briefing": null
 }

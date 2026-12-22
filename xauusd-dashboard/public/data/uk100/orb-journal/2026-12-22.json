@@ -49,7 +49,25 @@
         "adr14": 137.9,
         "adrUsedPct": 39
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-22T20:06:45.195Z",
+        "fwd1hPct": 0.21,
+        "fwd3hPct": 0.27,
+        "toClosePct": 0.27,
+        "maxUpPct": 0.56,
+        "maxDownPct": 0,
+        "verdict": "WRONG",
+        "signalVerdicts": [
+          {
+            "rule": "R3",
+            "verdict": "WRONG"
+          },
+          {
+            "rule": "R8",
+            "verdict": "WRONG"
+          }
+        ]
+      }
     },
     {
       "at": "2026-12-22T15:01:00.432Z",
@@ -106,7 +124,87 @@
         "adr14": 137.9,
         "adrUsedPct": 39
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-22T20:06:45.377Z",
+        "fwd1hPct": 0.06,
+        "fwd3hPct": null,
+        "toClosePct": 0.06,
+        "maxUpPct": 0.24,
+        "maxDownPct": 0,
+        "verdict": null,
+        "signalVerdicts": [
+          {
+            "rule": "R9",
+            "verdict": "FLAT"
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-22T20:06:41.913Z",
+      "londonTime": "20:06 GMT",
+      "mode": "CLOSED",
+      "price": 10831.05,
+      "stance": "MIXED",
+      "stanceLine": "No clean edge — mixed signals — The obvious draw (PDL 10674.5) sits beyond what's left of a typical day's range — targets past it are stretch-only today.",
+      "signals": [
+        {
+          "direction": "NEUTRAL",
+          "severity": "CAUTION",
+          "source": "RANGE",
+          "rule": "R7",
+          "text": "The obvious draw (PDL 10674.5) sits beyond what's left of a typical day's range — targets past it are stretch-only today."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.23%) — the cross-market lean is up."
+        },
+        {
+          "direction": "FAVOURS_SHORT",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R9",
+          "text": "Past 13:30 with US futures -0.58% — the 14:30 US handoff argues against holding longs into the US open."
+        },
+        {
+          "direction": "NEUTRAL",
+          "severity": "INFO",
+          "source": "EVENT",
+          "rule": "R13",
+          "text": "US PCE Price Index prints tomorrow 13:30 GMT — late-session moves today are as likely pre-event de-risking as conviction."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": -1,
+        "label": "NEUTRAL"
+      },
+      "orb": {
+        "orbHigh": 10837.1,
+        "orbLow": 10801.4,
+        "orbBrokenDirection": "DOWN",
+        "overnightHigh": 10837.1,
+        "overnightLow": 10787.5,
+        "priorDayHigh": 10801.7,
+        "priorDayLow": 10674.5,
+        "gapPct": 0.35,
+        "adr14": 137.9,
+        "adrUsedPct": 48
+      },
+      "outcome": {
+        "resolvedAt": "2026-12-22T20:06:45.378Z",
+        "fwd1hPct": null,
+        "fwd3hPct": null,
+        "toClosePct": 0,
+        "maxUpPct": 0,
+        "maxDownPct": 0,
+        "verdict": "UNSCORABLE",
+        "signalVerdicts": []
+      }
     }
   ]
 }
