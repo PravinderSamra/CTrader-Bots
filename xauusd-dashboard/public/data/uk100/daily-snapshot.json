@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-23T19:24:39.333Z",
+  "generatedAt": "2026-12-23T23:55:09.128Z",
   "prices": {
-    "UK100": 10948.75,
-    "GBPUSD": 1.27493,
-    "GBPEUR": 1.19446,
-    "US500": 7363.9,
-    "NAS100": 27766.95,
-    "BRENT": 90.818,
-    "COPPER": 5.4885,
-    "VIX": 18.775,
-    "USDX": 106.41,
-    "XAUUSD": 3605.43,
-    "UK100_dayPct": 0.97
+    "UK100": 10951.05,
+    "GBPUSD": 1.27499,
+    "GBPEUR": 1.1946,
+    "US500": 7396.5,
+    "NAS100": 27934.15,
+    "BRENT": 90.823,
+    "COPPER": 5.5119,
+    "VIX": 18.59,
+    "USDX": 106.385,
+    "XAUUSD": 3617.84,
+    "UK100_dayPct": -0.02
   },
   "fx": {
-    "gbpUsdDayPct": -0.35,
+    "gbpUsdDayPct": -0.04,
     "gbpUsd20dPercentile": 16,
     "sterlingEri": 84.6008,
     "sterlingEriDayChange": 0.13,
@@ -36,47 +36,47 @@
     "daysToMpc": null
   },
   "usLinkage": {
-    "us500DayPct": 0.45,
-    "nas100DayPct": 0.53,
-    "vix": 18.775,
+    "us500DayPct": 0.02,
+    "nas100DayPct": -0.02,
+    "vix": 18.59,
     "vixRegime": "NORMAL",
     "us10y": 5.02,
-    "usdx": 106.41
+    "usdx": 106.385
   },
   "commodities": {
-    "brentDayPct": -3.52,
-    "copperDayPct": -0.08,
-    "goldDayPct": 0.17,
+    "brentDayPct": -3.51,
+    "copperDayPct": -0.13,
+    "goldDayPct": -0.21,
     "brent20dTrend": "DOWN"
   },
   "europeanTape": {
-    "eurostoxx50DayPct": 0.87,
-    "dax40DayPct": 1.11,
-    "eurUsdDayPct": -0.25,
+    "eurostoxx50DayPct": 0.95,
+    "dax40DayPct": 1.15,
+    "eurUsdDayPct": -0.02,
     "ftseDaxCorr20d": 0.91,
     "ftseSx5eCorr20d": 0.89,
     "tapeAgreement": "ALIGNED",
     "preOpenLead": "NONE"
   },
   "positioning": {
-    "gbpCotNetLong": -18743,
-    "gbpCotWoWChange": 5288,
-    "crowding": "BALANCED",
-    "reportDate": "2026-12-16T00:00:00.000",
-    "ftseReadthrough": "NEUTRAL"
+    "gbpCotNetLong": -30338,
+    "gbpCotWoWChange": -11595,
+    "crowding": "CROWDED_SHORT",
+    "reportDate": "2026-12-21T00:00:00.000",
+    "ftseReadthrough": "BEARISH"
   },
   "sectorPanel": [
     {
       "sector": "ENERGY",
       "weightNote": "Shell, BP — top-5 index weights",
-      "driver": "Brent -3.52%",
+      "driver": "Brent -3.51%",
       "read": "BEARISH",
       "detail": "Higher oil lifts the energy majors directly."
     },
     {
       "sector": "MINERS",
       "weightNote": "Rio, Glencore, Anglo, Antofagasta",
-      "driver": "Copper -0.08%",
+      "driver": "Copper -0.13%",
       "read": "NEUTRAL",
       "detail": "Copper is the fast proxy for China demand + global growth."
     },
@@ -114,77 +114,77 @@
   ],
   "newsItems": [
     {
+      "headline": "Wall Street, dollar higher after US inflation report - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
+      "hoursAgo": 5.6
+    },
+    {
       "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-      "hoursAgo": 1.6
+      "hoursAgo": 6.1
     },
     {
       "headline": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
       "source": "CNBC",
       "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-      "hoursAgo": 2.9
+      "hoursAgo": 7.4
     },
     {
       "headline": "Gold holds steady ahead of key US inflation data - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-      "hoursAgo": 6.6
+      "hoursAgo": 11.1
     },
     {
-      "headline": "Global shares rise ahead of US inflation data as AI doubts linger - Reuters",
+      "headline": "Lebanon inaugurates a second international airport - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-      "hoursAgo": 6.7
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZHVlNXhDNmV4X3ltb2Q1VHRuS003MUdhSU5fcEZYb0hyMkhCdFZkUVU3N25ubU5xUjNEZTBSXy1PYU5OSU9lNTFwaTdkNXpVQS1QOUZLV29jNEdrZTMyWDdtZElQMHA0eWRiQUVsbGxMX1BFR2xVZHYyb3VybWFoM3JrTXpqZVYwUWZLRkZoX1N0anAtaXY0ejY5TDY1Zw?oc=5",
+      "hoursAgo": 11.2
     },
     {
       "headline": "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
-      "hoursAgo": 7.1
-    },
-    {
-      "headline": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-      "hoursAgo": 23.7
+      "hoursAgo": 11.6
     }
   ],
   "riskTone": null,
   "bias": {
-    "score": 4,
-    "label": "BULLISH",
-    "conviction": "MEDIUM",
+    "score": -1,
+    "label": "NEUTRAL",
+    "conviction": "LOW",
     "drivers": [
       {
         "name": "GBP",
         "weight": 3,
         "impact": "NEUTRAL",
-        "detail": "GBP/USD -0.35% → FTSE tailwind (sign-flipped)"
+        "detail": "GBP/USD -0.04% → FTSE tailwind (sign-flipped)"
       },
       {
         "name": "US futures",
         "weight": 2.5,
-        "impact": "BULLISH",
-        "detail": "US500 +0.45% today"
+        "impact": "NEUTRAL",
+        "detail": "US500 +0.02% today"
       },
       {
         "name": "VIX regime",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "VIX 18.775 — NORMAL regime"
+        "detail": "VIX 18.59 — NORMAL regime"
       },
       {
         "name": "Brent",
         "weight": 1.5,
         "impact": "BEARISH",
-        "detail": "Brent -3.52% (energy majors)"
+        "detail": "Brent -3.51% (energy majors)"
       },
       {
         "name": "Copper (China proxy)",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "Copper -0.08% (miners/China)"
+        "detail": "Copper -0.13% (miners/China)"
       },
       {
         "name": "Gilts / rotation",
@@ -195,8 +195,8 @@
       {
         "name": "GBP COT (proxy, contrarian)",
         "weight": 1,
-        "impact": "NEUTRAL",
-        "detail": "GBP positioning: BALANCED"
+        "impact": "BEARISH",
+        "detail": "GBP positioning: CROWDED_SHORT"
       },
       {
         "name": "Risk tone",
@@ -208,24 +208,24 @@
         "name": "European tape (SX5E/DAX)",
         "weight": 1,
         "impact": "BULLISH",
-        "detail": "SX5E +0.87% / DAX +1.11%"
+        "detail": "SX5E +0.95% / DAX +1.15%"
       }
     ],
     "eventSuppressed": true
   },
   "orbContext": {
-    "computedAt": "2026-12-23T19:24:39.332Z",
+    "computedAt": "2026-12-23T23:55:09.127Z",
     "mode": "CLOSED",
     "cashOpenLondon": "08:00 GMT",
     "overnightHigh": 10883.5,
     "overnightLow": 10838.3,
-    "priorDayHigh": 10849.4,
-    "priorDayLow": 10783,
-    "priorClose": 10843.1,
+    "priorDayHigh": 10961.6,
+    "priorDayLow": 10838.3,
+    "priorClose": 10953.7,
     "prevWeekHigh": 10837.7,
     "prevWeekLow": 10483.3,
-    "gapPts": 105.6,
-    "gapPct": 0.97,
+    "gapPts": -2.7,
+    "gapPct": -0.02,
     "orbHigh": 10875.1,
     "orbLow": 10858.2,
     "orbBrokenDirection": "DOWN",
@@ -236,16 +236,16 @@
         "impact": "HIGH"
       }
     ],
-    "adr14": 130,
-    "adrUsedPct": 95,
+    "adr14": 132.2,
+    "adrUsedPct": 9,
     "expansionState": {
-      "label": "NORMAL",
-      "rangeSoFarPct": 95,
+      "label": "COMPRESSED",
+      "rangeSoFarPct": 9,
       "expectedRangePctByNow": 100,
-      "rangeVsTypical": 0.95,
+      "rangeVsTypical": 0.09,
       "expectedVolPctByNow": 100,
       "moveMostlyDone": true,
-      "note": "Range 95% of ADR vs ~100% typical by 16:00 BST (about the typical pace). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
+      "note": "Range 9% of ADR vs ~100% typical by 16:00 BST (below the typical pace (compressed/range)). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
     }
   },
   "orbIntel": {
@@ -261,13 +261,6 @@
       },
       {
         "direction": "BREAKOUT_SUSPECT",
-        "severity": "STRONG",
-        "source": "RANGE",
-        "rule": "R4",
-        "text": "95% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing."
-      },
-      {
-        "direction": "BREAKOUT_SUSPECT",
         "severity": "CAUTION",
         "source": "EVENT",
         "rule": "R13",
@@ -278,14 +271,14 @@
         "severity": "INFO",
         "source": "TAPE",
         "rule": "R8",
-        "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.87%) — the cross-market lean is up."
+        "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.95%) — the cross-market lean is up."
       },
       {
-        "direction": "FAVOURS_LONG",
+        "direction": "BREAKOUT_SUSPECT",
         "severity": "INFO",
-        "source": "TAPE",
-        "rule": "R9",
-        "text": "Past 13:30 with US futures +0.45% — the 14:30 US handoff argues for holding longs into the US open."
+        "source": "POSITIONING",
+        "rule": "R11b",
+        "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
       }
     ],
     "aiStanceLine": null,
