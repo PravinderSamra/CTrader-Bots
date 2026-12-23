@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T14:54:41.637Z",
+  "generatedAt": "2026-12-23T19:24:34.777Z",
   "yields": {
     "US10Y": 5.02,
     "US2Y": 4.86,
@@ -34,29 +34,29 @@
     "openInterestChange": 2186
   },
   "etfFlows": {
-    "gldTonnes": 1052.6,
-    "gldWoWChange": 5.4,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1045.5,
+    "gldWoWChange": -7.1,
+    "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3581.23,
-    "XAGUSD": 40.982,
-    "EURUSD": 1.06653,
-    "USDJPY": 161.903,
-    "USDCHF": 0.86731,
-    "USDCNH": 6.71199,
-    "GBPUSD": 1.27334,
-    "USDCAD": 1.44044,
-    "USDSEK": 10.53316,
-    "US500": 7341.2,
-    "GER40": 26416.65,
-    "UK100": 10953.05,
+    "XAUUSD": 3605.565,
+    "XAGUSD": 41.652,
+    "EURUSD": 1.06737,
+    "USDJPY": 161.823,
+    "USDCHF": 0.8658,
+    "USDCNH": 6.71022,
+    "GBPUSD": 1.27496,
+    "USDCAD": 1.4365,
+    "USDSEK": 10.51329,
+    "US500": 7363.9,
+    "GER40": 26390.05,
+    "UK100": 10949.25,
     "ADR_14day": 89.3,
-    "ADR_usedToday": 38.6,
-    "goldSilverRatio": 87.4
+    "ADR_usedToday": 45.7,
+    "goldSilverRatio": 86.6
   },
   "dollarLiquidity": {
-    "stlfsi": -0.2243,
+    "stlfsi": -0.2358,
     "nfci": -0.438
   },
   "geopoliticalRisk": {
@@ -64,6 +64,43 @@
     "gprDate": "2026-11"
   },
   "economicCalendar": [],
-  "newsItems": [],
+  "newsItems": [
+    {
+      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "source": "CNBC",
+      "publishedAt": "2026-12-23T17:48:13.000Z",
+      "hoursAgo": 1.6
+    },
+    {
+      "headline": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+      "source": "CNBC",
+      "publishedAt": "2026-12-23T16:30:04.000Z",
+      "hoursAgo": 2.9
+    },
+    {
+      "headline": "Gold holds steady ahead of key US inflation data - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-23T12:50:00.000Z",
+      "hoursAgo": 6.6
+    },
+    {
+      "headline": "Global shares rise ahead of US inflation data as AI doubts linger - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-23T12:40:06.000Z",
+      "hoursAgo": 6.7
+    },
+    {
+      "headline": "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-23T12:21:27.000Z",
+      "hoursAgo": 7.1
+    },
+    {
+      "headline": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-22T19:42:37.000Z",
+      "hoursAgo": 23.7
+    }
+  ],
   "briefing": null
 }

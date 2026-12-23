@@ -49,7 +49,29 @@
         "adr14": 130,
         "adrUsedPct": 61
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-23T19:24:42.299Z",
+        "fwd1hPct": 0.45,
+        "fwd3hPct": 0.24,
+        "toClosePct": 0.24,
+        "maxUpPct": 0.49,
+        "maxDownPct": 0.01,
+        "verdict": "RIGHT",
+        "signalVerdicts": [
+          {
+            "rule": "R1",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R13",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R8",
+            "verdict": "RIGHT"
+          }
+        ]
+      }
     },
     {
       "at": "2026-12-23T14:54:45.967Z",
@@ -106,7 +128,106 @@
         "adr14": 130,
         "adrUsedPct": 94
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-23T19:24:42.427Z",
+        "fwd1hPct": -0.17,
+        "fwd3hPct": null,
+        "toClosePct": -0.17,
+        "maxUpPct": 0.08,
+        "maxDownPct": -0.37,
+        "verdict": "WRONG",
+        "signalVerdicts": [
+          {
+            "rule": "R1",
+            "verdict": "WRONG"
+          },
+          {
+            "rule": "R4",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R13",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R8",
+            "verdict": "WRONG"
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-23T19:24:39.426Z",
+      "londonTime": "19:24 GMT",
+      "mode": "CLOSED",
+      "price": 10948.75,
+      "stance": "FADE_FAVOURED",
+      "stanceLine": "Fade day — the ORB break was a trap — ORB broke DOWN but price has fully reclaimed the range (back above 10875.1) — the break was a liquidity sweep; the reclaim direction is in control, don't trade the original break.",
+      "signals": [
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "STRONG",
+          "source": "STRUCTURE",
+          "rule": "R1",
+          "text": "ORB broke DOWN but price has fully reclaimed the range (back above 10875.1) — the break was a liquidity sweep; the reclaim direction is in control, don't trade the original break."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "STRONG",
+          "source": "RANGE",
+          "rule": "R4",
+          "text": "95% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "CAUTION",
+          "source": "EVENT",
+          "rule": "R13",
+          "text": "US PCE Price Index @ 13:30 GMT today — pre-release breaks are positioning, not conviction."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.87%) — the cross-market lean is up."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R9",
+          "text": "Past 13:30 with US futures +0.45% — the 14:30 US handoff argues for holding longs into the US open."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": 4,
+        "label": "BULLISH"
+      },
+      "orb": {
+        "orbHigh": 10875.1,
+        "orbLow": 10858.2,
+        "orbBrokenDirection": "DOWN",
+        "overnightHigh": 10883.5,
+        "overnightLow": 10838.3,
+        "priorDayHigh": 10849.4,
+        "priorDayLow": 10783,
+        "gapPct": 0.97,
+        "adr14": 130,
+        "adrUsedPct": 95
+      },
+      "outcome": {
+        "resolvedAt": "2026-12-23T19:24:42.427Z",
+        "fwd1hPct": null,
+        "fwd3hPct": null,
+        "toClosePct": 0,
+        "maxUpPct": 0,
+        "maxDownPct": 0,
+        "verdict": "UNSCORABLE",
+        "signalVerdicts": []
+      }
     }
   ]
 }
