@@ -1,60 +1,60 @@
 {
-  "generatedAt": "2026-12-22T20:06:41.803Z",
+  "generatedAt": "2026-12-23T12:54:18.135Z",
   "prices": {
-    "UK100": 10831.05,
-    "GBPUSD": 1.27927,
-    "GBPEUR": 1.19529,
-    "US500": 7313.1,
-    "NAS100": 27480.35,
-    "BRENT": 93.967,
-    "COPPER": 5.485,
-    "VIX": 19.115,
-    "USDX": 106.169,
-    "XAUUSD": 3591.8,
-    "UK100_dayPct": 0.35
+    "UK100": 10908.65,
+    "GBPUSD": 1.27602,
+    "GBPEUR": 1.19499,
+    "US500": 7337,
+    "NAS100": 27565.85,
+    "BRENT": 91.618,
+    "COPPER": 5.4653,
+    "VIX": 18.875,
+    "USDX": 106.385,
+    "XAUUSD": 3599.675,
+    "UK100_dayPct": 0.6
   },
   "fx": {
-    "gbpUsdDayPct": 0.16,
+    "gbpUsdDayPct": -0.26,
     "gbpUsd20dPercentile": 16,
-    "sterlingEri": 84.4736,
-    "sterlingEriDayChange": -0.15,
+    "sterlingEri": 84.6008,
+    "sterlingEriDayChange": 0.13,
     "ftseImpactFromGbp": "NEUTRAL"
   },
   "ukRates": {
     "bankRate": 4,
-    "sonia": 3.9863,
-    "soniaMinusBankRate": -0.01,
+    "sonia": 3.9842,
+    "soniaMinusBankRate": -0.02,
     "gilt5y": 4.6506,
     "gilt10y": 5.0402,
     "gilt20y": 5.6088,
     "gilt10yDayBp": 7,
     "gilt20yDayBp": 6,
     "slope5s20s": 0.96,
-    "giltUst10ySpread": 0.06,
+    "giltUst10ySpread": 0.02,
     "longEndStress": false,
     "nextMpcDate": null,
     "daysToMpc": null
   },
   "usLinkage": {
-    "us500DayPct": -0.58,
-    "nas100DayPct": -1.53,
-    "vix": 19.115,
+    "us500DayPct": 0.09,
+    "nas100DayPct": -0.2,
+    "vix": 18.875,
     "vixRegime": "NORMAL",
-    "us10y": 4.98,
-    "usdx": 106.169
+    "us10y": 5.02,
+    "usdx": 106.385
   },
   "commodities": {
-    "brentDayPct": 2.79,
-    "copperDayPct": -0.47,
-    "goldDayPct": -0.74,
+    "brentDayPct": -2.67,
+    "copperDayPct": -0.51,
+    "goldDayPct": 0.01,
     "brent20dTrend": "DOWN"
   },
   "europeanTape": {
-    "eurostoxx50DayPct": 0.23,
-    "dax40DayPct": 0.7,
-    "eurUsdDayPct": 0.04,
-    "ftseDaxCorr20d": 0.89,
-    "ftseSx5eCorr20d": 0.85,
+    "eurostoxx50DayPct": 0.64,
+    "dax40DayPct": 0.98,
+    "eurUsdDayPct": -0.21,
+    "ftseDaxCorr20d": 0.91,
+    "ftseSx5eCorr20d": 0.89,
     "tapeAgreement": "ALIGNED",
     "preOpenLead": "NONE"
   },
@@ -69,14 +69,14 @@
     {
       "sector": "ENERGY",
       "weightNote": "Shell, BP — top-5 index weights",
-      "driver": "Brent +2.79%",
-      "read": "BULLISH",
+      "driver": "Brent -2.67%",
+      "read": "BEARISH",
       "detail": "Higher oil lifts the energy majors directly."
     },
     {
       "sector": "MINERS",
       "weightNote": "Rio, Glencore, Anglo, Antofagasta",
-      "driver": "Copper -0.47%",
+      "driver": "Copper -0.51%",
       "read": "NEUTRAL",
       "detail": "Copper is the fast proxy for China demand + global growth."
     },
@@ -109,45 +109,82 @@
       "impact": "HIGH",
       "timeIso": "2026-12-23T13:30:00.000Z",
       "timeLondon": "13:30 GMT",
-      "daysFromToday": 1
+      "daysFromToday": 0
     }
   ],
-  "newsItems": [],
+  "newsItems": [
+    {
+      "headline": "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
+      "hoursAgo": 0.5
+    },
+    {
+      "headline": "Gold rises as softer oil offsets caution before key US inflation data - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
+      "hoursAgo": 1.7
+    },
+    {
+      "headline": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+      "hoursAgo": 17.2
+    },
+    {
+      "headline": "FTSE 100 rises for fourth day as energy and financials gain - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1Z1RGNEVlF2alRMeVZ1X045RHZ1MHd0M1pUc3MzOE8wbFBwWkpPSU1Db2tZYVF6ejQyYUZPZlVLMTBhZzBCNXkyTWJCR3FjSDZxUDJ6Ml9MSVl6RzRmaHUxdngxcGRCR0hWNU5PUnVmRDdBMVZkVXR5VXY0UUFWN1JpejJNSDZ5bEZCbEo3R1lHWThLelM0Wk94R2l5MDFodEl4UEtiNDQ?oc=5",
+      "hoursAgo": 19.6
+    },
+    {
+      "headline": "Supertanker rates likely to stay elevated after soaring in 2026 - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa1ZOWTFKMVVUcWpmRTNMWmx1ZTZjTXFrZjc0VlJfVTBTd3hVZWRERmZMYnpqQkdweHdodmV1VjBTNnl6YTZzZE9CaElMMDAyZjJEM1hGWmVWdTdDQ1Vndi02MnhxU3Q4NVoyUGM4bW5ob3dpNVBXckxKMERIUXZiRUNVVlYwXzQzQW9YUGNtNXBCQ25kZVJwX0Y4N04zN3daV2dvNlJnbVhHVW5ueWc?oc=5",
+      "hoursAgo": 22.1
+    },
+    {
+      "headline": "Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
+      "hoursAgo": 23.6
+    }
+  ],
   "riskTone": null,
   "bias": {
-    "score": -1,
-    "label": "NEUTRAL",
-    "conviction": "LOW",
+    "score": 3,
+    "label": "BULLISH",
+    "conviction": "MEDIUM",
     "drivers": [
       {
         "name": "GBP",
         "weight": 3,
         "impact": "NEUTRAL",
-        "detail": "GBP/USD +0.16% → FTSE headwind (sign-flipped)"
+        "detail": "GBP/USD -0.26% → FTSE tailwind (sign-flipped)"
       },
       {
         "name": "US futures",
         "weight": 2.5,
-        "impact": "BEARISH",
-        "detail": "US500 -0.58% today"
+        "impact": "NEUTRAL",
+        "detail": "US500 +0.09% today"
       },
       {
         "name": "VIX regime",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "VIX 19.115 — NORMAL regime"
+        "detail": "VIX 18.875 — NORMAL regime"
       },
       {
         "name": "Brent",
         "weight": 1.5,
-        "impact": "BULLISH",
-        "detail": "Brent +2.79% (energy majors)"
+        "impact": "BEARISH",
+        "detail": "Brent -2.67% (energy majors)"
       },
       {
         "name": "Copper (China proxy)",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "Copper -0.47% (miners/China)"
+        "detail": "Copper -0.51% (miners/China)"
       },
       {
         "name": "Gilts / rotation",
@@ -169,73 +206,72 @@
       },
       {
         "name": "European tape (SX5E/DAX)",
-        "weight": 1,
+        "weight": 2.5,
         "impact": "BULLISH",
-        "detail": "SX5E +0.23% / DAX +0.7%"
+        "detail": "SX5E +0.64% / DAX +0.98%"
       }
     ],
-    "eventSuppressed": false
+    "eventSuppressed": true
   },
   "orbContext": {
-    "computedAt": "2026-12-22T20:06:41.802Z",
-    "mode": "CLOSED",
+    "computedAt": "2026-12-23T12:54:18.135Z",
+    "mode": "POST_ORB",
     "cashOpenLondon": "08:00 GMT",
-    "overnightHigh": 10837.1,
-    "overnightLow": 10787.5,
-    "priorDayHigh": 10801.7,
-    "priorDayLow": 10674.5,
-    "priorClose": 10793.7,
+    "overnightHigh": 10883.5,
+    "overnightLow": 10838.3,
+    "priorDayHigh": 10849.4,
+    "priorDayLow": 10783,
+    "priorClose": 10843.1,
     "prevWeekHigh": 10837.7,
     "prevWeekLow": 10483.3,
-    "gapPts": 37.3,
-    "gapPct": 0.35,
-    "orbHigh": 10837.1,
-    "orbLow": 10801.4,
+    "gapPts": 65.5,
+    "gapPct": 0.6,
+    "orbHigh": 10875.1,
+    "orbLow": 10858.2,
     "orbBrokenDirection": "DOWN",
-    "eventWindows": [],
-    "adr14": 137.9,
-    "adrUsedPct": 48,
+    "eventWindows": [
+      {
+        "event": "US PCE Price Index",
+        "timeLondon": "13:30 GMT",
+        "impact": "HIGH"
+      }
+    ],
+    "adr14": 130,
+    "adrUsedPct": 61,
     "expansionState": {
-      "label": "COMPRESSED",
-      "rangeSoFarPct": 48,
-      "expectedRangePctByNow": 100,
-      "rangeVsTypical": 0.48,
-      "expectedVolPctByNow": 100,
-      "moveMostlyDone": true,
-      "note": "Range 48% of ADR vs ~100% typical by 16:00 BST (below the typical pace (compressed/range)). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
+      "label": "NORMAL",
+      "rangeSoFarPct": 61,
+      "expectedRangePctByNow": 77,
+      "rangeVsTypical": 0.79,
+      "expectedVolPctByNow": 62,
+      "moveMostlyDone": false,
+      "note": "Range 61% of ADR vs ~77% typical by 12:00 BST (about the typical pace). only ~62% of volume typically done by now — an afternoon expansion is still possible."
     }
   },
   "orbIntel": {
-    "stance": "MIXED",
-    "stanceLine": "No clean edge — mixed signals — The obvious draw (PDL 10674.5) sits beyond what's left of a typical day's range — targets past it are stretch-only today.",
+    "stance": "FADE_FAVOURED",
+    "stanceLine": "Fade day — the ORB break was a trap — ORB broke DOWN but price has fully reclaimed the range (back above 10875.1) — the break was a liquidity sweep; the reclaim direction is in control, don't trade the original break.",
     "signals": [
       {
-        "direction": "NEUTRAL",
+        "direction": "FAVOURS_LONG",
+        "severity": "STRONG",
+        "source": "STRUCTURE",
+        "rule": "R1",
+        "text": "ORB broke DOWN but price has fully reclaimed the range (back above 10875.1) — the break was a liquidity sweep; the reclaim direction is in control, don't trade the original break."
+      },
+      {
+        "direction": "BREAKOUT_SUSPECT",
         "severity": "CAUTION",
-        "source": "RANGE",
-        "rule": "R7",
-        "text": "The obvious draw (PDL 10674.5) sits beyond what's left of a typical day's range — targets past it are stretch-only today."
+        "source": "EVENT",
+        "rule": "R13",
+        "text": "US PCE Price Index @ 13:30 GMT today — pre-release breaks are positioning, not conviction."
       },
       {
         "direction": "FAVOURS_LONG",
         "severity": "INFO",
         "source": "TAPE",
         "rule": "R8",
-        "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.23%) — the cross-market lean is up."
-      },
-      {
-        "direction": "FAVOURS_SHORT",
-        "severity": "INFO",
-        "source": "TAPE",
-        "rule": "R9",
-        "text": "Past 13:30 with US futures -0.58% — the 14:30 US handoff argues against holding longs into the US open."
-      },
-      {
-        "direction": "NEUTRAL",
-        "severity": "INFO",
-        "source": "EVENT",
-        "rule": "R13",
-        "text": "US PCE Price Index prints tomorrow 13:30 GMT — late-session moves today are as likely pre-event de-risking as conviction."
+        "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.64%) — the cross-market lean is up."
       }
     ],
     "aiStanceLine": null,

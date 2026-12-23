@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-22T20:06:36.471Z",
+  "generatedAt": "2026-12-23T12:54:13.822Z",
   "yields": {
-    "US10Y": 4.98,
-    "US2Y": 4.81,
-    "realYield10Y": 2.84,
-    "realYield5Y": 2.69,
-    "curve2s10s": 17,
-    "breakeven10Y": 2.15,
-    "breakeven5Y": 2.13,
-    "forward5y5y": 2.17,
+    "US10Y": 5.02,
+    "US2Y": 4.86,
+    "realYield10Y": 2.87,
+    "realYield5Y": 2.73,
+    "curve2s10s": 16,
+    "breakeven10Y": 2.16,
+    "breakeven5Y": 2.16,
+    "forward5y5y": 2.16,
     "dayOverDay": {
-      "US10Y": -0.01,
-      "US2Y": 0,
-      "realYield10Y": -0.02
+      "US10Y": 0.04,
+      "US2Y": 0.05,
+      "realYield10Y": 0.03
     }
   },
   "fedExpectations": {
@@ -34,26 +34,26 @@
     "openInterestChange": 2186
   },
   "etfFlows": {
-    "gldTonnes": 1049.4,
-    "gldWoWChange": 5.1,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1047.2,
+    "gldWoWChange": -2.2,
+    "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3592.155,
-    "XAGUSD": 41.299,
-    "EURUSD": 1.07028,
-    "USDJPY": 161.686,
-    "USDCHF": 0.86515,
-    "USDCNH": 6.71084,
-    "GBPUSD": 1.27927,
-    "USDCAD": 1.43514,
-    "USDSEK": 10.51191,
-    "US500": 7313.6,
-    "GER40": 26074.35,
-    "UK100": 10831.55,
-    "ADR_14day": 91.7,
-    "ADR_usedToday": 62.4,
-    "goldSilverRatio": 87
+    "XAUUSD": 3599.73,
+    "XAGUSD": 41.325,
+    "EURUSD": 1.06784,
+    "USDJPY": 161.786,
+    "USDCHF": 0.86643,
+    "USDCNH": 6.70985,
+    "GBPUSD": 1.27608,
+    "USDCAD": 1.43785,
+    "USDSEK": 10.51467,
+    "US500": 7337.1,
+    "GER40": 26355.15,
+    "UK100": 10908.25,
+    "ADR_14day": 89.3,
+    "ADR_usedToday": 31,
+    "goldSilverRatio": 87.1
   },
   "dollarLiquidity": {
     "stlfsi": -0.2243,
@@ -64,6 +64,43 @@
     "gprDate": "2026-11"
   },
   "economicCalendar": [],
-  "newsItems": [],
+  "newsItems": [
+    {
+      "headline": "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-23T12:21:27.000Z",
+      "hoursAgo": 0.5
+    },
+    {
+      "headline": "Gold rises as softer oil offsets caution before key US inflation data - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-23T11:11:17.000Z",
+      "hoursAgo": 1.7
+    },
+    {
+      "headline": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-22T19:42:37.000Z",
+      "hoursAgo": 17.2
+    },
+    {
+      "headline": "Canadian dollar hits 11-day high as Middle East attacks boost oil prices - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-22T16:03:37.000Z",
+      "hoursAgo": 20.8
+    },
+    {
+      "headline": "Supertanker rates likely to stay elevated after soaring in 2026 - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-22T14:45:46.000Z",
+      "hoursAgo": 22.1
+    },
+    {
+      "headline": "Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-22T13:16:23.000Z",
+      "hoursAgo": 23.6
+    }
+  ],
   "briefing": null
 }

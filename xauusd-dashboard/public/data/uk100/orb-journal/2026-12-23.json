@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-23",
+  "entries": [
+    {
+      "at": "2026-12-23T12:54:18.262Z",
+      "londonTime": "12:54 GMT",
+      "mode": "POST_ORB",
+      "price": 10908.65,
+      "stance": "FADE_FAVOURED",
+      "stanceLine": "Fade day — the ORB break was a trap — ORB broke DOWN but price has fully reclaimed the range (back above 10875.1) — the break was a liquidity sweep; the reclaim direction is in control, don't trade the original break.",
+      "signals": [
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "STRONG",
+          "source": "STRUCTURE",
+          "rule": "R1",
+          "text": "ORB broke DOWN but price has fully reclaimed the range (back above 10875.1) — the break was a liquidity sweep; the reclaim direction is in control, don't trade the original break."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "CAUTION",
+          "source": "EVENT",
+          "rule": "R13",
+          "text": "US PCE Price Index @ 13:30 GMT today — pre-release breaks are positioning, not conviction."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.64%) — the cross-market lean is up."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": 3,
+        "label": "BULLISH"
+      },
+      "orb": {
+        "orbHigh": 10875.1,
+        "orbLow": 10858.2,
+        "orbBrokenDirection": "DOWN",
+        "overnightHigh": 10883.5,
+        "overnightLow": 10838.3,
+        "priorDayHigh": 10849.4,
+        "priorDayLow": 10783,
+        "gapPct": 0.6,
+        "adr14": 130,
+        "adrUsedPct": 61
+      },
+      "outcome": null
+    }
+  ]
+}
