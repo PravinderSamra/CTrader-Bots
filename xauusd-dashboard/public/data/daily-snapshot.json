@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:24:41.779Z",
+  "generatedAt": "2026-12-24T23:51:15.592Z",
   "yields": {
     "US10Y": 5.02,
     "US2Y": 4.85,
@@ -7,8 +7,8 @@
     "realYield5Y": 2.7,
     "curve2s10s": 17,
     "breakeven10Y": 2.17,
-    "breakeven5Y": 2.18,
-    "forward5y5y": 2.16,
+    "breakeven5Y": 2.16,
+    "forward5y5y": 2.18,
     "dayOverDay": {
       "US10Y": 0,
       "US2Y": -0.01,
@@ -35,23 +35,23 @@
   },
   "etfFlows": {
     "gldTonnes": 1036.6,
-    "gldWoWChange": -0.4,
+    "gldWoWChange": 0,
     "trend3W": "FLAT"
   },
   "snapshotPrices": {
     "XAUUSD": 3636.68,
     "XAGUSD": 42.629,
-    "EURUSD": 1.07058,
-    "USDJPY": 161.9145,
-    "USDCHF": 0.86236,
-    "USDCNH": 6.68163,
-    "GBPUSD": 1.27968,
-    "USDCAD": 1.43491,
-    "USDSEK": 10.48925,
+    "EURUSD": 1.07041,
+    "USDJPY": 161.9215,
+    "USDCHF": 0.86267,
+    "USDCNH": 6.68081,
+    "GBPUSD": 1.27902,
+    "USDCAD": 1.43498,
+    "USDSEK": 10.49216,
     "US500": 7432.5,
     "GER40": 26400.5,
     "UK100": 10958.55,
-    "ADR_14day": 87.8,
+    "ADR_14day": 91.6,
     "ADR_usedToday": 56.1,
     "goldSilverRatio": 85.3
   },
@@ -69,31 +69,13 @@
       "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-24T15:31:26.000Z",
-      "hoursAgo": 3.9
+      "hoursAgo": 8.3
     },
     {
-      "headline": "Wall Street gains, oil dips after US inflation report - Reuters",
+      "headline": "Japan moving to new phase in digital finance, BOJ executive says - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-23T21:43:38.000Z",
-      "hoursAgo": 21.7
-    },
-    {
-      "headline": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-      "source": "CNBC",
-      "publishedAt": "2026-12-23T20:23:56.000Z",
-      "hoursAgo": 23
-    },
-    {
-      "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-      "source": "CNBC",
-      "publishedAt": "2026-12-23T20:04:52.000Z",
-      "hoursAgo": 23.3
-    },
-    {
-      "headline": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-23T19:43:36.000Z",
-      "hoursAgo": 23.7
+      "publishedAt": "2026-12-24T03:35:03.000Z",
+      "hoursAgo": 20.3
     }
   ],
   "briefing": null
