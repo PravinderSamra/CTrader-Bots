@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-24",
+  "entries": [
+    {
+      "at": "2026-12-24T12:58:42.886Z",
+      "londonTime": "12:58 GMT",
+      "mode": "POST_ORB",
+      "price": 10958.55,
+      "stance": "LONG_FAVOURED",
+      "stanceLine": "Backdrop favours upside breaks — FTSE is tracking a firmer European tape (Euro Stoxx +0.95%) — the cross-market lean is up.",
+      "signals": [
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.95%) — the cross-market lean is up."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": 3,
+        "label": "BULLISH"
+      },
+      "orb": {
+        "orbHigh": 10970.8,
+        "orbLow": 10944.6,
+        "orbBrokenDirection": "NONE",
+        "overnightHigh": 10971.1,
+        "overnightLow": 10933.1,
+        "priorDayHigh": 10961.6,
+        "priorDayLow": 10838.3,
+        "gapPct": 0.04,
+        "adr14": 132.2,
+        "adrUsedPct": 29
+      },
+      "outcome": null
+    }
+  ]
+}

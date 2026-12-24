@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T23:54:58.455Z",
+  "generatedAt": "2026-12-24T12:58:38.482Z",
   "yields": {
     "US10Y": 5.02,
     "US2Y": 4.85,
@@ -34,26 +34,26 @@
     "openInterestChange": -1221
   },
   "etfFlows": {
-    "gldTonnes": 1041.7,
-    "gldWoWChange": -3.8,
+    "gldTonnes": 1036.7,
+    "gldWoWChange": -5,
     "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3618.67,
-    "XAGUSD": 41.978,
-    "EURUSD": 1.06729,
-    "USDJPY": 161.845,
-    "USDCHF": 0.8655,
-    "USDCNH": 6.70881,
-    "GBPUSD": 1.27504,
-    "USDCAD": 1.43684,
-    "USDSEK": 10.51261,
-    "US500": 7396.6,
+    "XAUUSD": 3636.23,
+    "XAGUSD": 42.396,
+    "EURUSD": 1.06932,
+    "USDJPY": 161.9635,
+    "USDCHF": 0.86481,
+    "USDCNH": 6.68288,
+    "GBPUSD": 1.27763,
+    "USDCAD": 1.43643,
+    "USDSEK": 10.5143,
+    "US500": 7401.8,
     "GER40": 26400.5,
-    "UK100": 10951.05,
+    "UK100": 10958.55,
     "ADR_14day": 87.8,
-    "ADR_usedToday": 11.5,
-    "goldSilverRatio": 86.2
+    "ADR_usedToday": 56.1,
+    "goldSilverRatio": 85.8
   },
   "dollarLiquidity": {
     "stlfsi": -0.2358,
@@ -66,52 +66,40 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "Wall Street gains, oil dips after US inflation report - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-23T21:43:38.000Z",
+      "hoursAgo": 15.2
+    },
+    {
       "headline": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
       "source": "CNBC",
       "publishedAt": "2026-12-23T20:23:56.000Z",
-      "hoursAgo": 3.5
+      "hoursAgo": 16.6
     },
     {
       "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
       "source": "CNBC",
       "publishedAt": "2026-12-23T20:04:52.000Z",
-      "hoursAgo": 3.8
+      "hoursAgo": 16.9
     },
     {
-      "headline": "Wall Street, dollar higher after US inflation report - Reuters",
+      "headline": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-23T18:16:30.000Z",
-      "hoursAgo": 5.6
+      "publishedAt": "2026-12-23T19:43:36.000Z",
+      "hoursAgo": 17.3
     },
     {
       "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
       "source": "CNBC",
       "publishedAt": "2026-12-23T17:48:13.000Z",
-      "hoursAgo": 6.1
+      "hoursAgo": 19.2
     },
     {
       "headline": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
       "source": "CNBC",
       "publishedAt": "2026-12-23T16:30:04.000Z",
-      "hoursAgo": 7.4
-    },
-    {
-      "headline": "Gold holds steady ahead of key US inflation data - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-23T12:50:00.000Z",
-      "hoursAgo": 11.1
-    },
-    {
-      "headline": "Lebanon inaugurates a second international airport - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-23T12:40:56.000Z",
-      "hoursAgo": 11.2
-    },
-    {
-      "headline": "Dollar sits near 21-month high before last US inflation data of the year - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-23T12:21:27.000Z",
-      "hoursAgo": 11.6
+      "hoursAgo": 20.5
     }
   ],
   "briefing": null
