@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-24T14:52:16.412Z",
+  "generatedAt": "2026-12-24T19:24:46.122Z",
   "prices": {
     "UK100": 10958.55,
-    "GBPUSD": 1.27952,
-    "GBPEUR": 1.19543,
-    "US500": 7421.5,
-    "NAS100": 28057.95,
-    "BRENT": 90.293,
-    "COPPER": 5.5425,
+    "GBPUSD": 1.27972,
+    "GBPEUR": 1.1953,
+    "US500": 7432.5,
+    "NAS100": 27991.95,
+    "BRENT": 90.433,
+    "COPPER": 5.5272,
     "VIX": 18.285,
-    "USDX": 106.151,
-    "XAUUSD": 3635.005,
+    "USDX": 106.108,
+    "XAUUSD": 3636.68,
     "UK100_dayPct": 0.04
   },
   "fx": {
-    "gbpUsdDayPct": 0.32,
+    "gbpUsdDayPct": 0.34,
     "gbpUsd20dPercentile": 16,
     "sterlingEri": 84.3917,
     "sterlingEriDayChange": -0.21,
@@ -36,23 +36,23 @@
     "daysToMpc": null
   },
   "usLinkage": {
-    "us500DayPct": 0.36,
-    "nas100DayPct": 0.43,
+    "us500DayPct": 0.5,
+    "nas100DayPct": 0.19,
     "vix": 18.285,
     "vixRegime": "NORMAL",
     "us10y": 5.02,
-    "usdx": 106.151
+    "usdx": 106.108
   },
   "commodities": {
-    "brentDayPct": -0.57,
-    "copperDayPct": 0.42,
-    "goldDayPct": 0.27,
+    "brentDayPct": -0.41,
+    "copperDayPct": 0.14,
+    "goldDayPct": 0.31,
     "brent20dTrend": "DOWN"
   },
   "europeanTape": {
     "eurostoxx50DayPct": 0.95,
     "dax40DayPct": 1.15,
-    "eurUsdDayPct": 0.27,
+    "eurUsdDayPct": 0.29,
     "ftseDaxCorr20d": 0.91,
     "ftseSx5eCorr20d": 0.89,
     "tapeAgreement": "ALIGNED",
@@ -69,14 +69,14 @@
     {
       "sector": "ENERGY",
       "weightNote": "Shell, BP — top-5 index weights",
-      "driver": "Brent -0.57%",
-      "read": "BEARISH",
+      "driver": "Brent -0.41%",
+      "read": "NEUTRAL",
       "detail": "Higher oil lifts the energy majors directly."
     },
     {
       "sector": "MINERS",
       "weightNote": "Rio, Glencore, Anglo, Antofagasta",
-      "driver": "Copper +0.42%",
+      "driver": "Copper +0.14%",
       "read": "NEUTRAL",
       "detail": "Copper is the fast proxy for China demand + global growth."
     },
@@ -108,25 +108,13 @@
       "headline": "Wall Street gains, oil dips after US inflation report - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5",
-      "hoursAgo": 17.1
+      "hoursAgo": 21.7
     },
     {
       "headline": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
-      "hoursAgo": 19.1
-    },
-    {
-      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-      "hoursAgo": 21.1
-    },
-    {
-      "headline": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
-      "hoursAgo": 22.4
+      "hoursAgo": 23.7
     }
   ],
   "riskTone": null,
@@ -139,13 +127,13 @@
         "name": "GBP",
         "weight": 3,
         "impact": "NEUTRAL",
-        "detail": "GBP/USD +0.32% → FTSE headwind (sign-flipped)"
+        "detail": "GBP/USD +0.34% → FTSE headwind (sign-flipped)"
       },
       {
         "name": "US futures",
         "weight": 2.5,
         "impact": "BULLISH",
-        "detail": "US500 +0.36% today"
+        "detail": "US500 +0.5% today"
       },
       {
         "name": "VIX regime",
@@ -157,13 +145,13 @@
         "name": "Brent",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "Brent -0.57% (energy majors)"
+        "detail": "Brent -0.41% (energy majors)"
       },
       {
         "name": "Copper (China proxy)",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "Copper +0.42% (miners/China)"
+        "detail": "Copper +0.14% (miners/China)"
       },
       {
         "name": "Gilts / rotation",
@@ -185,7 +173,7 @@
       },
       {
         "name": "European tape (SX5E/DAX)",
-        "weight": 1.95,
+        "weight": 1,
         "impact": "BULLISH",
         "detail": "SX5E +0.95% / DAX +1.15%"
       }
@@ -193,8 +181,8 @@
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2026-12-24T14:52:16.411Z",
-    "mode": "POST_ORB",
+    "computedAt": "2026-12-24T19:24:46.121Z",
+    "mode": "CLOSED",
     "cashOpenLondon": "08:00 GMT",
     "overnightHigh": 10971.1,
     "overnightLow": 10933.1,
@@ -214,11 +202,11 @@
     "expansionState": {
       "label": "COMPRESSED",
       "rangeSoFarPct": 29,
-      "expectedRangePctByNow": 94,
-      "rangeVsTypical": 0.31,
-      "expectedVolPctByNow": 88,
+      "expectedRangePctByNow": 100,
+      "rangeVsTypical": 0.29,
+      "expectedVolPctByNow": 100,
       "moveMostlyDone": true,
-      "note": "Range 29% of ADR vs ~94% typical by 14:00 BST (below the typical pace (compressed/range)). ~88% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
+      "note": "Range 29% of ADR vs ~100% typical by 16:00 BST (below the typical pace (compressed/range)). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
     }
   },
   "orbIntel": {
@@ -237,7 +225,7 @@
         "severity": "INFO",
         "source": "TAPE",
         "rule": "R9",
-        "text": "Past 13:30 with US futures +0.36% — the 14:30 US handoff argues for holding longs into the US open."
+        "text": "Past 13:30 with US futures +0.5% — the 14:30 US handoff argues for holding longs into the US open."
       },
       {
         "direction": "BREAKOUT_SUSPECT",

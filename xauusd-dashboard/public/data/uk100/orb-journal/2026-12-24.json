@@ -42,7 +42,25 @@
         "adr14": 132.2,
         "adrUsedPct": 29
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-24T19:24:49.177Z",
+        "fwd1hPct": -0.01,
+        "fwd3hPct": -0.01,
+        "toClosePct": -0.01,
+        "maxUpPct": 0.03,
+        "maxDownPct": -0.08,
+        "verdict": "FLAT",
+        "signalVerdicts": [
+          {
+            "rule": "R8",
+            "verdict": "FLAT"
+          },
+          {
+            "rule": "R11b",
+            "verdict": "RIGHT"
+          }
+        ]
+      }
     },
     {
       "at": "2026-12-24T14:52:16.569Z",
@@ -93,6 +111,65 @@
         "adrUsedPct": 29
       },
       "outcome": null
+    },
+    {
+      "at": "2026-12-24T19:24:46.259Z",
+      "londonTime": "19:24 GMT",
+      "mode": "CLOSED",
+      "price": 10958.55,
+      "stance": "LONG_FAVOURED",
+      "stanceLine": "Backdrop favours upside breaks — FTSE is tracking a firmer European tape (Euro Stoxx +0.95%) — the cross-market lean is up.",
+      "signals": [
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R8",
+          "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.95%) — the cross-market lean is up."
+        },
+        {
+          "direction": "FAVOURS_LONG",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R9",
+          "text": "Past 13:30 with US futures +0.5% — the 14:30 US handoff argues for holding longs into the US open."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": 3,
+        "label": "BULLISH"
+      },
+      "orb": {
+        "orbHigh": 10970.8,
+        "orbLow": 10944.6,
+        "orbBrokenDirection": "NONE",
+        "overnightHigh": 10971.1,
+        "overnightLow": 10933.1,
+        "priorDayHigh": 10961.6,
+        "priorDayLow": 10838.3,
+        "gapPct": 0.04,
+        "adr14": 132.2,
+        "adrUsedPct": 29
+      },
+      "outcome": {
+        "resolvedAt": "2026-12-24T19:24:49.292Z",
+        "fwd1hPct": null,
+        "fwd3hPct": null,
+        "toClosePct": 0,
+        "maxUpPct": 0,
+        "maxDownPct": 0,
+        "verdict": "UNSCORABLE",
+        "signalVerdicts": []
+      }
     }
   ]
 }
