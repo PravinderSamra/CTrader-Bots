@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:51:20.575Z",
+  "generatedAt": "2026-12-25T12:51:22.814Z",
   "prices": {
     "UK100": 10958.55,
     "GBPUSD": 1.27902,
@@ -105,15 +105,21 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+      "hoursAgo": 17.9
+    },
+    {
       "headline": "Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFFyMF9Vbkw4U1Y5dmdWQ0VuMzdTMmZ6Y01TR21ha0ZvMzd0Vi1hSHJMdk9rcjJJVWF4N3EzSXNqZTJqb2ROTWpQRllESjRsZ2hZQngyZjdraFp0NEVuc24tdGtYdTllaGI2U19jdlhWREZKcFpra3pCbEJoRElFSEdaczg1WV93VUxUMW4ybUtTOTNsdzZwSGM0VnFzTVpmRFhhTXhPZXFWcDhrb3FEVTlKZkxiU05yQ1E?oc=5",
-      "hoursAgo": 7.4
+      "hoursAgo": 20.4
     }
   ],
   "riskTone": null,
   "bias": {
-    "score": 3,
+    "score": 5,
     "label": "BULLISH",
     "conviction": "MEDIUM",
     "drivers": [
@@ -167,7 +173,7 @@
       },
       {
         "name": "European tape (SX5E/DAX)",
-        "weight": 1,
+        "weight": 2.5,
         "impact": "BULLISH",
         "detail": "SX5E +0.95% / DAX +1.15%"
       }
@@ -175,11 +181,11 @@
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2026-12-24T23:51:20.575Z",
-    "mode": "CLOSED",
+    "computedAt": "2026-12-25T12:51:22.814Z",
+    "mode": "POST_ORB",
     "cashOpenLondon": "08:00 GMT",
-    "overnightHigh": 10971.1,
-    "overnightLow": 10933.1,
+    "overnightHigh": null,
+    "overnightLow": null,
     "priorDayHigh": 10961.6,
     "priorDayLow": 10838.3,
     "priorClose": 10953.7,
@@ -187,20 +193,20 @@
     "prevWeekLow": 10483.3,
     "gapPts": 4.8,
     "gapPct": 0.04,
-    "orbHigh": 10970.8,
-    "orbLow": 10944.6,
-    "orbBrokenDirection": "NONE",
+    "orbHigh": null,
+    "orbLow": null,
+    "orbBrokenDirection": null,
     "eventWindows": [],
     "adr14": 132.2,
     "adrUsedPct": 29,
     "expansionState": {
       "label": "COMPRESSED",
       "rangeSoFarPct": 29,
-      "expectedRangePctByNow": 100,
-      "rangeVsTypical": 0.29,
-      "expectedVolPctByNow": 100,
-      "moveMostlyDone": true,
-      "note": "Range 29% of ADR vs ~100% typical by 16:00 BST (below the typical pace (compressed/range)). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
+      "expectedRangePctByNow": 78,
+      "rangeVsTypical": 0.37,
+      "expectedVolPctByNow": 63,
+      "moveMostlyDone": false,
+      "note": "Range 29% of ADR vs ~78% typical by 12:00 BST (below the typical pace (compressed/range)). only ~63% of volume typically done by now — an afternoon expansion is still possible."
     }
   },
   "orbIntel": {
@@ -213,13 +219,6 @@
         "source": "TAPE",
         "rule": "R8",
         "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.95%) — the cross-market lean is up."
-      },
-      {
-        "direction": "FAVOURS_LONG",
-        "severity": "INFO",
-        "source": "TAPE",
-        "rule": "R9",
-        "text": "Past 13:30 with US futures +0.5% — the 14:30 US handoff argues for holding longs into the US open."
       },
       {
         "direction": "BREAKOUT_SUSPECT",

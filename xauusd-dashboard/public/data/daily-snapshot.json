@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T23:51:15.592Z",
+  "generatedAt": "2026-12-25T12:51:19.304Z",
   "yields": {
     "US10Y": 5.02,
     "US2Y": 4.85,
@@ -66,16 +66,16 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-24T18:56:25.000Z",
+      "hoursAgo": 17.9
+    },
+    {
       "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-24T15:31:26.000Z",
-      "hoursAgo": 8.3
-    },
-    {
-      "headline": "Japan moving to new phase in digital finance, BOJ executive says - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-24T03:35:03.000Z",
-      "hoursAgo": 20.3
+      "hoursAgo": 21.3
     }
   ],
   "briefing": null
