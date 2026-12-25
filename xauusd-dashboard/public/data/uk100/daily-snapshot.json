@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:48:07.640Z",
+  "generatedAt": "2026-12-25T19:08:19.703Z",
   "prices": {
     "UK100": 10958.55,
     "GBPUSD": 1.27902,
@@ -103,23 +103,10 @@
     }
   ],
   "economicCalendar": [],
-  "newsItems": [
-    {
-      "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-      "hoursAgo": 19.9
-    },
-    {
-      "headline": "Canada's budget deficit over first seven months of 2026/27 at C$10.97 billion - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNFFyMF9Vbkw4U1Y5dmdWQ0VuMzdTMmZ6Y01TR21ha0ZvMzd0Vi1hSHJMdk9rcjJJVWF4N3EzSXNqZTJqb2ROTWpQRllESjRsZ2hZQngyZjdraFp0NEVuc24tdGtYdTllaGI2U19jdlhWREZKcFpra3pCbEJoRElFSEdaczg1WV93VUxUMW4ybUtTOTNsdzZwSGM0VnFzTVpmRFhhTXhPZXFWcDhrb3FEVTlKZkxiU05yQ1E?oc=5",
-      "hoursAgo": 22.3
-    }
-  ],
+  "newsItems": [],
   "riskTone": null,
   "bias": {
-    "score": 4,
+    "score": 3,
     "label": "BULLISH",
     "conviction": "MEDIUM",
     "drivers": [
@@ -173,7 +160,7 @@
       },
       {
         "name": "European tape (SX5E/DAX)",
-        "weight": 2.05,
+        "weight": 1,
         "impact": "BULLISH",
         "detail": "SX5E +0.95% / DAX +1.15%"
       }
@@ -181,8 +168,8 @@
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2026-12-25T14:48:07.639Z",
-    "mode": "POST_ORB",
+    "computedAt": "2026-12-25T19:08:19.702Z",
+    "mode": "CLOSED",
     "cashOpenLondon": "08:00 GMT",
     "overnightHigh": null,
     "overnightLow": null,
@@ -202,11 +189,11 @@
     "expansionState": {
       "label": "COMPRESSED",
       "rangeSoFarPct": 29,
-      "expectedRangePctByNow": 94,
-      "rangeVsTypical": 0.31,
-      "expectedVolPctByNow": 88,
+      "expectedRangePctByNow": 100,
+      "rangeVsTypical": 0.29,
+      "expectedVolPctByNow": 100,
       "moveMostlyDone": true,
-      "note": "Range 29% of ADR vs ~94% typical by 14:00 BST (below the typical pace (compressed/range)). ~88% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
+      "note": "Range 29% of ADR vs ~100% typical by 16:00 BST (below the typical pace (compressed/range)). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
     }
   },
   "orbIntel": {

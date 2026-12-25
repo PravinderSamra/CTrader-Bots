@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T14:48:03.725Z",
+  "generatedAt": "2026-12-25T19:08:14.687Z",
   "yields": {
     "US10Y": 5.02,
     "US2Y": 4.85,
@@ -69,19 +69,7 @@
       "headline": "China's central bank vows to maintain financial market stability - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-25T11:06:20.000Z",
-      "hoursAgo": 3.7
-    },
-    {
-      "headline": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-24T18:56:25.000Z",
-      "hoursAgo": 19.9
-    },
-    {
-      "headline": "Stocks get Christmas boost from US-China trade truce, dollar firm - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-24T15:31:26.000Z",
-      "hoursAgo": 23.3
+      "hoursAgo": 8
     }
   ],
   "briefing": null
