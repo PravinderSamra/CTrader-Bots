@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:08:14.687Z",
+  "generatedAt": "2026-12-25T23:38:18.985Z",
   "yields": {
     "US10Y": 5.02,
     "US2Y": 4.85,
@@ -51,7 +51,7 @@
     "US500": 7432.5,
     "GER40": 26400.5,
     "UK100": 10958.55,
-    "ADR_14day": 91.6,
+    "ADR_14day": 87.1,
     "ADR_usedToday": 56.1,
     "goldSilverRatio": 85.3
   },
@@ -69,7 +69,7 @@
       "headline": "China's central bank vows to maintain financial market stability - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-25T11:06:20.000Z",
-      "hoursAgo": 8
+      "hoursAgo": 12.5
     }
   ],
   "briefing": null

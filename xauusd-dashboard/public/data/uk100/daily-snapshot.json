@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T19:08:19.703Z",
+  "generatedAt": "2026-12-25T23:38:22.669Z",
   "prices": {
     "UK100": 10958.55,
     "GBPUSD": 1.27902,
@@ -53,8 +53,8 @@
     "eurostoxx50DayPct": 0.95,
     "dax40DayPct": 1.15,
     "eurUsdDayPct": 0.28,
-    "ftseDaxCorr20d": 0.91,
-    "ftseSx5eCorr20d": 0.89,
+    "ftseDaxCorr20d": 0.92,
+    "ftseSx5eCorr20d": 0.9,
     "tapeAgreement": "ALIGNED",
     "preOpenLead": "NONE"
   },
@@ -168,7 +168,7 @@
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2026-12-25T19:08:19.702Z",
+    "computedAt": "2026-12-25T23:38:22.668Z",
     "mode": "CLOSED",
     "cashOpenLondon": "08:00 GMT",
     "overnightHigh": null,
