@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-28T15:09:26.436Z",
+  "generatedAt": "2026-12-28T17:51:32.434Z",
   "prices": {
     "UK100": 10958.55,
-    "GBPUSD": 1.2774,
-    "GBPEUR": 1.19738,
-    "US500": 7398.7,
-    "NAS100": 27797.35,
-    "BRENT": 89.819,
-    "COPPER": 5.463,
-    "VIX": 18.275,
-    "USDX": 106.456,
-    "XAUUSD": 3590.71,
+    "GBPUSD": 1.27578,
+    "GBPEUR": 1.19599,
+    "US500": 7410.8,
+    "NAS100": 27811.15,
+    "BRENT": 89.674,
+    "COPPER": 5.4693,
+    "VIX": 17.98,
+    "USDX": 106.521,
+    "XAUUSD": 3589.34,
     "UK100_dayPct": 0.04
   },
   "fx": {
-    "gbpUsdDayPct": -0.12,
+    "gbpUsdDayPct": -0.25,
     "gbpUsd20dPercentile": 16,
     "sterlingEri": 84.3917,
     "sterlingEriDayChange": -0.21,
@@ -36,23 +36,23 @@
     "daysToMpc": null
   },
   "usLinkage": {
-    "us500DayPct": -0.45,
-    "nas100DayPct": -0.69,
-    "vix": 18.275,
+    "us500DayPct": -0.29,
+    "nas100DayPct": -0.64,
+    "vix": 17.98,
     "vixRegime": "NORMAL",
     "us10y": 5.02,
-    "usdx": 106.456
+    "usdx": 106.521
   },
   "commodities": {
-    "brentDayPct": -0.66,
-    "copperDayPct": -1.13,
-    "goldDayPct": -1.26,
+    "brentDayPct": -0.82,
+    "copperDayPct": -1.02,
+    "goldDayPct": -1.29,
     "brent20dTrend": "DOWN"
   },
   "europeanTape": {
-    "eurostoxx50DayPct": 0.44,
-    "dax40DayPct": 0.32,
-    "eurUsdDayPct": -0.33,
+    "eurostoxx50DayPct": 0.55,
+    "dax40DayPct": 0.44,
+    "eurUsdDayPct": -0.34,
     "ftseDaxCorr20d": 0.92,
     "ftseSx5eCorr20d": 0.9,
     "tapeAgreement": "ALIGNED",
@@ -69,14 +69,14 @@
     {
       "sector": "ENERGY",
       "weightNote": "Shell, BP — top-5 index weights",
-      "driver": "Brent -0.66%",
+      "driver": "Brent -0.82%",
       "read": "BEARISH",
       "detail": "Higher oil lifts the energy majors directly."
     },
     {
       "sector": "MINERS",
       "weightNote": "Rio, Glencore, Anglo, Antofagasta",
-      "driver": "Copper -1.13%",
+      "driver": "Copper -1.02%",
       "read": "BEARISH",
       "detail": "Copper is the fast proxy for China demand + global growth."
     },
@@ -108,44 +108,44 @@
       "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
       "source": "CNBC",
       "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-      "hoursAgo": 2.1
+      "hoursAgo": 4.8
     }
   ],
   "riskTone": null,
   "bias": {
-    "score": -3,
-    "label": "BEARISH",
-    "conviction": "MEDIUM",
+    "score": -2,
+    "label": "NEUTRAL",
+    "conviction": "LOW",
     "drivers": [
       {
         "name": "GBP",
         "weight": 3,
-        "impact": "NEUTRAL",
-        "detail": "GBP/USD -0.12% → FTSE tailwind (sign-flipped)"
+        "impact": "BULLISH",
+        "detail": "GBP/USD -0.25% → FTSE tailwind (sign-flipped)"
       },
       {
         "name": "US futures",
         "weight": 2.5,
         "impact": "BEARISH",
-        "detail": "US500 -0.45% today"
+        "detail": "US500 -0.29% today"
       },
       {
         "name": "VIX regime",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "VIX 18.275 — NORMAL regime"
+        "detail": "VIX 17.98 — NORMAL regime"
       },
       {
         "name": "Brent",
         "weight": 1.5,
         "impact": "BEARISH",
-        "detail": "Brent -0.66% (energy majors)"
+        "detail": "Brent -0.82% (energy majors)"
       },
       {
         "name": "Copper (China proxy)",
         "weight": 1.5,
         "impact": "BEARISH",
-        "detail": "Copper -1.13% (miners/China)"
+        "detail": "Copper -1.02% (miners/China)"
       },
       {
         "name": "Gilts / rotation",
@@ -167,16 +167,16 @@
       },
       {
         "name": "European tape (SX5E/DAX)",
-        "weight": 1.52,
+        "weight": 1,
         "impact": "BULLISH",
-        "detail": "SX5E +0.44% / DAX +0.32%"
+        "detail": "SX5E +0.55% / DAX +0.44%"
       }
     ],
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2026-12-28T15:09:26.436Z",
-    "mode": "POST_ORB",
+    "computedAt": "2026-12-28T17:51:32.433Z",
+    "mode": "CLOSED",
     "cashOpenLondon": "08:00 GMT",
     "overnightHigh": null,
     "overnightLow": null,
@@ -200,12 +200,12 @@
       "rangeVsTypical": 0.29,
       "expectedVolPctByNow": 100,
       "moveMostlyDone": true,
-      "note": "Range 29% of ADR vs ~100% typical by 15:00 BST (below the typical pace (compressed/range)). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
+      "note": "Range 29% of ADR vs ~100% typical by 16:00 BST (below the typical pace (compressed/range)). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
     }
   },
   "orbIntel": {
-    "stance": "SHORT_FAVOURED",
-    "stanceLine": "Backdrop favours downside breaks — The obvious draw (PDL 10838.3) sits beyond what's left of a typical day's range — targets past it are stretch-only today.",
+    "stance": "MIXED",
+    "stanceLine": "No clean edge — mixed signals — The obvious draw (PDL 10838.3) sits beyond what's left of a typical day's range — targets past it are stretch-only today.",
     "signals": [
       {
         "direction": "NEUTRAL",
@@ -219,14 +219,7 @@
         "severity": "INFO",
         "source": "TAPE",
         "rule": "R8",
-        "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.44%) — the cross-market lean is up."
-      },
-      {
-        "direction": "FAVOURS_SHORT",
-        "severity": "INFO",
-        "source": "TAPE",
-        "rule": "R9",
-        "text": "Past 13:30 with US futures -0.45% — the 14:30 US handoff argues against holding longs into the US open."
+        "text": "FTSE is tracking a firmer European tape (Euro Stoxx +0.55%) — the cross-market lean is up."
       },
       {
         "direction": "BREAKOUT_SUSPECT",

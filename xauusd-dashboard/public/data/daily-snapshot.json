@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:09:22.362Z",
+  "generatedAt": "2026-12-28T17:51:26.787Z",
   "yields": {
     "US10Y": 5.02,
     "US2Y": 4.85,
@@ -34,26 +34,26 @@
     "openInterestChange": -1221
   },
   "etfFlows": {
-    "gldTonnes": 1049.9,
-    "gldWoWChange": 13.3,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1050.3,
+    "gldWoWChange": 0.4,
+    "trend3W": "FLAT"
   },
   "snapshotPrices": {
-    "XAUUSD": 3590.73,
-    "XAGUSD": 41.746,
-    "EURUSD": 1.06683,
-    "USDJPY": 162.599,
-    "USDCHF": 0.86431,
-    "USDCNH": 6.683,
-    "GBPUSD": 1.2774,
-    "USDCAD": 1.43499,
-    "USDSEK": 10.51579,
-    "US500": 7398.6,
-    "GER40": 26484.15,
+    "XAUUSD": 3589.35,
+    "XAGUSD": 41.686,
+    "EURUSD": 1.0667,
+    "USDJPY": 162.6755,
+    "USDCHF": 0.86516,
+    "USDCNH": 6.68288,
+    "GBPUSD": 1.27577,
+    "USDCAD": 1.43725,
+    "USDSEK": 10.51808,
+    "US500": 7411.1,
+    "GER40": 26516.85,
     "UK100": 10958.55,
     "ADR_14day": 74.1,
     "ADR_usedToday": 61.8,
-    "goldSilverRatio": 86
+    "goldSilverRatio": 86.1
   },
   "dollarLiquidity": {
     "stlfsi": -0.2358,
@@ -66,40 +66,40 @@
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "Stocks dip on chip worries; US attack on Cuba boosts dollar - Reuters",
+      "headline": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-28T13:06:53.000Z",
-      "hoursAgo": 2
+      "publishedAt": "2026-12-28T16:06:43.000Z",
+      "hoursAgo": 1.7
     },
     {
       "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
       "source": "CNBC",
       "publishedAt": "2026-12-28T13:00:41.000Z",
-      "hoursAgo": 2.1
+      "hoursAgo": 4.8
     },
     {
       "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-28T11:22:35.000Z",
-      "hoursAgo": 3.8
+      "hoursAgo": 6.5
     },
     {
       "headline": "Upbeat dollar drags rupee to one-month low, forward premiums slide - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-28T10:06:34.000Z",
-      "hoursAgo": 5
+      "hoursAgo": 7.7
     },
     {
       "headline": "South African rand starts year's final week softer as dollar firms, gold slips - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-28T06:54:39.000Z",
-      "hoursAgo": 8.2
+      "hoursAgo": 10.9
     },
     {
       "headline": "Israel central bank chief to step down nearly two years early - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-28T01:24:04.000Z",
-      "hoursAgo": 13.8
+      "hoursAgo": 16.5
     }
   ],
   "briefing": null
