@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T15:47:56.500Z",
+  "generatedAt": "2026-12-29T21:40:08.078Z",
   "yields": {
     "US10Y": 5.04,
     "US2Y": 4.85,
@@ -10,16 +10,16 @@
     "breakeven5Y": 2.17,
     "forward5y5y": 2.17,
     "dayOverDay": {
-      "US10Y": 0.01,
-      "US2Y": -0.01,
-      "realYield10Y": 0.01
+      "US10Y": 0,
+      "US2Y": 0,
+      "realYield10Y": 0
     }
   },
   "fedExpectations": {
     "nextMeeting": "2027-01-27",
     "probCut": 0,
-    "probHold": 60,
-    "probHike": 40
+    "probHold": 56,
+    "probHike": 44
   },
   "marketVolatility": {
     "GVZ": 26.65,
@@ -34,26 +34,26 @@
     "openInterestChange": -1221
   },
   "etfFlows": {
-    "gldTonnes": 1058.1,
-    "gldWoWChange": 8,
+    "gldTonnes": 1064.2,
+    "gldWoWChange": 6.1,
     "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3562.695,
-    "XAGUSD": 41.76,
-    "EURUSD": 1.06733,
-    "USDJPY": 162.6765,
-    "USDCHF": 0.86604,
-    "USDCNH": 6.67176,
-    "GBPUSD": 1.27982,
-    "USDCAD": 1.43881,
-    "USDSEK": 10.52543,
-    "US500": 7409.9,
-    "GER40": 26585.25,
-    "UK100": 10949.95,
+    "XAUUSD": 3542.375,
+    "XAGUSD": 41.171,
+    "EURUSD": 1.06255,
+    "USDJPY": 162.7465,
+    "USDCHF": 0.86851,
+    "USDCNH": 6.67077,
+    "GBPUSD": 1.27306,
+    "USDCAD": 1.44117,
+    "USDSEK": 10.56189,
+    "US500": 7399.3,
+    "GER40": 26538.2,
+    "UK100": 10974.55,
     "ADR_14day": 72.8,
-    "ADR_usedToday": 64.3,
-    "goldSilverRatio": 85.3
+    "ADR_usedToday": 86.7,
+    "goldSilverRatio": 86
   },
   "dollarLiquidity": {
     "stlfsi": -0.2358,
@@ -66,22 +66,22 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "German police suspect deliberate blast after deadly building collapse - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-29T16:24:05.000Z",
+      "hoursAgo": 5.3
+    },
+    {
       "headline": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
       "source": "CNBC",
       "publishedAt": "2026-12-29T14:12:06.000Z",
-      "hoursAgo": 1.6
+      "hoursAgo": 7.5
     },
     {
       "headline": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-29T12:33:54.000Z",
-      "hoursAgo": 3.2
-    },
-    {
-      "headline": "Israel central bank chief to step down nearly two years early - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-28T16:35:12.000Z",
-      "hoursAgo": 23.2
+      "hoursAgo": 9.1
     }
   ],
   "briefing": null
