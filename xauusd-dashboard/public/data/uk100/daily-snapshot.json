@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-29T14:15:52.391Z",
+  "generatedAt": "2026-12-29T15:48:02.626Z",
   "prices": {
-    "UK100": 10955.45,
-    "GBPUSD": 1.27971,
-    "GBPEUR": 1.19815,
-    "US500": 7424.9,
-    "NAS100": 27899.25,
-    "BRENT": 90.03,
-    "COPPER": 5.4996,
-    "VIX": 17.585,
-    "USDX": 106.427,
-    "XAUUSD": 3589.65,
-    "UK100_dayPct": -0.02
+    "UK100": 10949.45,
+    "GBPUSD": 1.27982,
+    "GBPEUR": 1.19911,
+    "US500": 7409.9,
+    "NAS100": 27945.85,
+    "BRENT": 90.395,
+    "COPPER": 5.4824,
+    "VIX": 17.635,
+    "USDX": 106.482,
+    "XAUUSD": 3562.51,
+    "UK100_dayPct": -0.08
   },
   "fx": {
-    "gbpUsdDayPct": 0.19,
+    "gbpUsdDayPct": 0.2,
     "gbpUsd20dPercentile": 35,
     "sterlingEri": 84.5734,
     "sterlingEriDayChange": 0.18,
@@ -36,24 +36,24 @@
     "daysToMpc": null
   },
   "usLinkage": {
-    "us500DayPct": -0.04,
-    "nas100DayPct": -0.23,
-    "vix": 17.585,
+    "us500DayPct": -0.24,
+    "nas100DayPct": -0.06,
+    "vix": 17.635,
     "vixRegime": "NORMAL",
     "us10y": 5.04,
-    "usdx": 106.427
+    "usdx": 106.482
   },
   "commodities": {
-    "brentDayPct": -0.13,
-    "copperDayPct": 0.11,
-    "goldDayPct": -0.13,
+    "brentDayPct": 0.27,
+    "copperDayPct": -0.2,
+    "goldDayPct": -0.89,
     "brent20dTrend": "DOWN"
   },
   "europeanTape": {
-    "eurostoxx50DayPct": -0.08,
-    "dax40DayPct": -0.06,
-    "eurUsdDayPct": 0.12,
-    "ftseDaxCorr20d": 0.92,
+    "eurostoxx50DayPct": 0.03,
+    "dax40DayPct": 0.16,
+    "eurUsdDayPct": 0.05,
+    "ftseDaxCorr20d": 0.91,
     "ftseSx5eCorr20d": 0.9,
     "tapeAgreement": "ALIGNED",
     "preOpenLead": "NONE"
@@ -69,14 +69,14 @@
     {
       "sector": "ENERGY",
       "weightNote": "Shell, BP — top-5 index weights",
-      "driver": "Brent -0.13%",
+      "driver": "Brent +0.27%",
       "read": "NEUTRAL",
       "detail": "Higher oil lifts the energy majors directly."
     },
     {
       "sector": "MINERS",
       "weightNote": "Rio, Glencore, Anglo, Antofagasta",
-      "driver": "Copper +0.11%",
+      "driver": "Copper -0.2%",
       "read": "NEUTRAL",
       "detail": "Copper is the fast proxy for China demand + global growth."
     },
@@ -103,7 +103,14 @@
     }
   ],
   "economicCalendar": [],
-  "newsItems": [],
+  "newsItems": [
+    {
+      "headline": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/29/executives-passed-178-billion-to-heirs-tax-free-using-trusts-new-study.html",
+      "hoursAgo": 1.6
+    }
+  ],
   "riskTone": null,
   "bias": {
     "score": -3,
@@ -113,32 +120,32 @@
       {
         "name": "GBP",
         "weight": 3,
-        "impact": "NEUTRAL",
-        "detail": "GBP/USD +0.19% → FTSE headwind (sign-flipped)"
+        "impact": "BEARISH",
+        "detail": "GBP/USD +0.2% → FTSE headwind (sign-flipped)"
       },
       {
         "name": "US futures",
         "weight": 2.5,
-        "impact": "NEUTRAL",
-        "detail": "US500 -0.04% today"
+        "impact": "BEARISH",
+        "detail": "US500 -0.24% today"
       },
       {
         "name": "VIX regime",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "VIX 17.585 — NORMAL regime"
+        "detail": "VIX 17.635 — NORMAL regime"
       },
       {
         "name": "Brent",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "Brent -0.13% (energy majors)"
+        "detail": "Brent +0.27% (energy majors)"
       },
       {
         "name": "Copper (China proxy)",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "Copper +0.11% (miners/China)"
+        "detail": "Copper -0.2% (miners/China)"
       },
       {
         "name": "Gilts / rotation",
@@ -160,15 +167,15 @@
       },
       {
         "name": "European tape (SX5E/DAX)",
-        "weight": 2.5,
+        "weight": 1,
         "impact": "NEUTRAL",
-        "detail": "SX5E -0.08% / DAX -0.06%"
+        "detail": "SX5E +0.03% / DAX +0.16%"
       }
     ],
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2026-12-29T14:15:52.390Z",
+    "computedAt": "2026-12-29T15:48:02.625Z",
     "mode": "POST_ORB",
     "cashOpenLondon": "08:00 GMT",
     "overnightHigh": 11018.8,
@@ -178,22 +185,22 @@
     "priorClose": 10957.9,
     "prevWeekHigh": 10971.3,
     "prevWeekLow": 10674.5,
-    "gapPts": -2.4,
-    "gapPct": -0.02,
+    "gapPts": -8.4,
+    "gapPct": -0.08,
     "orbHigh": 10993.8,
     "orbLow": 10980.9,
     "orbBrokenDirection": "DOWN",
     "eventWindows": [],
     "adr14": 128.3,
-    "adrUsedPct": 58,
+    "adrUsedPct": 63,
     "expansionState": {
       "label": "COMPRESSED",
-      "rangeSoFarPct": 58,
-      "expectedRangePctByNow": 94,
-      "rangeVsTypical": 0.62,
-      "expectedVolPctByNow": 88,
+      "rangeSoFarPct": 63,
+      "expectedRangePctByNow": 100,
+      "rangeVsTypical": 0.63,
+      "expectedVolPctByNow": 100,
       "moveMostlyDone": true,
-      "note": "Range 58% of ADR vs ~94% typical by 14:00 BST (below the typical pace (compressed/range)). ~88% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
+      "note": "Range 63% of ADR vs ~100% typical by 15:00 BST (below the typical pace (compressed/range)). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
     }
   },
   "orbIntel": {

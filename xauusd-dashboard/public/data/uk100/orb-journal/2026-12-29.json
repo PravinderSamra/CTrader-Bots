@@ -100,6 +100,49 @@
         "adrUsedPct": 58
       },
       "outcome": null
+    },
+    {
+      "at": "2026-12-29T15:48:02.774Z",
+      "londonTime": "15:48 GMT",
+      "mode": "POST_ORB",
+      "price": 10949.45,
+      "stance": "SHORT_FAVOURED",
+      "stanceLine": "Backdrop favours downside breaks — ORB break DOWN is aligned with the BEARISH macro bias (-3) — continuation has the backdrop behind it.",
+      "signals": [
+        {
+          "direction": "FAVOURS_SHORT",
+          "severity": "INFO",
+          "source": "STRUCTURE",
+          "rule": "R3",
+          "text": "ORB break DOWN is aligned with the BEARISH macro bias (-3) — continuation has the backdrop behind it."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": -3,
+        "label": "BEARISH"
+      },
+      "orb": {
+        "orbHigh": 10993.8,
+        "orbLow": 10980.9,
+        "orbBrokenDirection": "DOWN",
+        "overnightHigh": 11018.8,
+        "overnightLow": 10962.9,
+        "priorDayHigh": 10971.3,
+        "priorDayLow": 10933.1,
+        "gapPct": -0.08,
+        "adr14": 128.3,
+        "adrUsedPct": 63
+      },
+      "outcome": null
     }
   ]
 }

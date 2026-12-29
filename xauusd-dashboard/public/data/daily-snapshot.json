@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:15:47.159Z",
+  "generatedAt": "2026-12-29T15:47:56.500Z",
   "yields": {
     "US10Y": 5.04,
     "US2Y": 4.85,
@@ -22,8 +22,8 @@
     "probHike": 40
   },
   "marketVolatility": {
-    "GVZ": 25.59,
-    "VIX": 14.82
+    "GVZ": 26.65,
+    "VIX": 15.43
   },
   "positioning": {
     "cotNetLong": 169492,
@@ -34,26 +34,26 @@
     "openInterestChange": -1221
   },
   "etfFlows": {
-    "gldTonnes": 1050.1,
-    "gldWoWChange": 3.8,
+    "gldTonnes": 1058.1,
+    "gldWoWChange": 8,
     "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3589.925,
-    "XAGUSD": 42.258,
-    "EURUSD": 1.06804,
-    "USDJPY": 162.7105,
-    "USDCHF": 0.86515,
-    "USDCNH": 6.67276,
-    "GBPUSD": 1.27971,
-    "USDCAD": 1.437,
-    "USDSEK": 10.52021,
-    "US500": 7424.9,
-    "GER40": 26524.05,
-    "UK100": 10955.45,
+    "XAUUSD": 3562.695,
+    "XAGUSD": 41.76,
+    "EURUSD": 1.06733,
+    "USDJPY": 162.6765,
+    "USDCHF": 0.86604,
+    "USDCNH": 6.67176,
+    "GBPUSD": 1.27982,
+    "USDCAD": 1.43881,
+    "USDSEK": 10.52543,
+    "US500": 7409.9,
+    "GER40": 26585.25,
+    "UK100": 10949.95,
     "ADR_14day": 72.8,
-    "ADR_usedToday": 40.1,
-    "goldSilverRatio": 85
+    "ADR_usedToday": 64.3,
+    "goldSilverRatio": 85.3
   },
   "dollarLiquidity": {
     "stlfsi": -0.2358,
@@ -66,28 +66,22 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
+      "source": "CNBC",
+      "publishedAt": "2026-12-29T14:12:06.000Z",
+      "hoursAgo": 1.6
+    },
+    {
       "headline": "Dollar pauses after rally as investors take Cuba strike in stride - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-29T12:33:54.000Z",
-      "hoursAgo": 1.7
-    },
-    {
-      "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-29T04:28:28.000Z",
-      "hoursAgo": 9.8
-    },
-    {
-      "headline": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-28T21:58:25.000Z",
-      "hoursAgo": 16.3
+      "hoursAgo": 3.2
     },
     {
       "headline": "Israel central bank chief to step down nearly two years early - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-28T16:35:12.000Z",
-      "hoursAgo": 21.7
+      "hoursAgo": 23.2
     }
   ],
   "briefing": null
