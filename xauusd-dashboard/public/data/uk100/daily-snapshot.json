@@ -1,29 +1,29 @@
 {
-  "generatedAt": "2026-12-29T00:22:22.949Z",
+  "generatedAt": "2026-12-29T14:15:52.391Z",
   "prices": {
-    "UK100": 10958.55,
-    "GBPUSD": 1.27764,
-    "GBPEUR": 1.197,
-    "US500": 7423.4,
-    "NAS100": 27957.45,
-    "BRENT": 90.164,
-    "COPPER": 5.4969,
-    "VIX": 17.635,
-    "USDX": 106.491,
-    "XAUUSD": 3602.84,
-    "UK100_dayPct": 0.04
+    "UK100": 10955.45,
+    "GBPUSD": 1.27971,
+    "GBPEUR": 1.19815,
+    "US500": 7424.9,
+    "NAS100": 27899.25,
+    "BRENT": 90.03,
+    "COPPER": 5.4996,
+    "VIX": 17.585,
+    "USDX": 106.427,
+    "XAUUSD": 3589.65,
+    "UK100_dayPct": -0.02
   },
   "fx": {
-    "gbpUsdDayPct": 0.03,
+    "gbpUsdDayPct": 0.19,
     "gbpUsd20dPercentile": 35,
-    "sterlingEri": 84.3917,
-    "sterlingEriDayChange": -0.21,
+    "sterlingEri": 84.5734,
+    "sterlingEriDayChange": 0.18,
     "ftseImpactFromGbp": "NEUTRAL"
   },
   "ukRates": {
     "bankRate": 4,
-    "sonia": 3.9848,
-    "soniaMinusBankRate": -0.02,
+    "sonia": 3.9855,
+    "soniaMinusBankRate": -0.01,
     "gilt5y": 4.6506,
     "gilt10y": 5.0402,
     "gilt20y": 5.6088,
@@ -36,23 +36,23 @@
     "daysToMpc": null
   },
   "usLinkage": {
-    "us500DayPct": -0.06,
-    "nas100DayPct": -0.02,
-    "vix": 17.635,
+    "us500DayPct": -0.04,
+    "nas100DayPct": -0.23,
+    "vix": 17.585,
     "vixRegime": "NORMAL",
     "us10y": 5.04,
-    "usdx": 106.491
+    "usdx": 106.427
   },
   "commodities": {
-    "brentDayPct": -0.28,
-    "copperDayPct": 0.06,
-    "goldDayPct": 0.24,
+    "brentDayPct": -0.13,
+    "copperDayPct": 0.11,
+    "goldDayPct": -0.13,
     "brent20dTrend": "DOWN"
   },
   "europeanTape": {
-    "eurostoxx50DayPct": 0.05,
-    "dax40DayPct": 0.01,
-    "eurUsdDayPct": 0.05,
+    "eurostoxx50DayPct": -0.08,
+    "dax40DayPct": -0.06,
+    "eurUsdDayPct": 0.12,
     "ftseDaxCorr20d": 0.92,
     "ftseSx5eCorr20d": 0.9,
     "tapeAgreement": "ALIGNED",
@@ -69,14 +69,14 @@
     {
       "sector": "ENERGY",
       "weightNote": "Shell, BP — top-5 index weights",
-      "driver": "Brent -0.28%",
+      "driver": "Brent -0.13%",
       "read": "NEUTRAL",
       "detail": "Higher oil lifts the energy majors directly."
     },
     {
       "sector": "MINERS",
       "weightNote": "Rio, Glencore, Anglo, Antofagasta",
-      "driver": "Copper +0.06%",
+      "driver": "Copper +0.11%",
       "read": "NEUTRAL",
       "detail": "Copper is the fast proxy for China demand + global growth."
     },
@@ -103,49 +103,42 @@
     }
   ],
   "economicCalendar": [],
-  "newsItems": [
-    {
-      "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-      "hoursAgo": 11.4
-    }
-  ],
+  "newsItems": [],
   "riskTone": null,
   "bias": {
-    "score": -1,
-    "label": "NEUTRAL",
-    "conviction": "LOW",
+    "score": -3,
+    "label": "BEARISH",
+    "conviction": "MEDIUM",
     "drivers": [
       {
         "name": "GBP",
         "weight": 3,
         "impact": "NEUTRAL",
-        "detail": "GBP/USD +0.03% → FTSE headwind (sign-flipped)"
+        "detail": "GBP/USD +0.19% → FTSE headwind (sign-flipped)"
       },
       {
         "name": "US futures",
         "weight": 2.5,
         "impact": "NEUTRAL",
-        "detail": "US500 -0.06% today"
+        "detail": "US500 -0.04% today"
       },
       {
         "name": "VIX regime",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "VIX 17.635 — NORMAL regime"
+        "detail": "VIX 17.585 — NORMAL regime"
       },
       {
         "name": "Brent",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "Brent -0.28% (energy majors)"
+        "detail": "Brent -0.13% (energy majors)"
       },
       {
         "name": "Copper (China proxy)",
         "weight": 1.5,
         "impact": "NEUTRAL",
-        "detail": "Copper +0.06% (miners/China)"
+        "detail": "Copper +0.11% (miners/China)"
       },
       {
         "name": "Gilts / rotation",
@@ -169,50 +162,50 @@
         "name": "European tape (SX5E/DAX)",
         "weight": 2.5,
         "impact": "NEUTRAL",
-        "detail": "SX5E +0.05% / DAX +0.01%"
+        "detail": "SX5E -0.08% / DAX -0.06%"
       }
     ],
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2026-12-29T00:22:22.948Z",
-    "mode": "PRE_OPEN",
+    "computedAt": "2026-12-29T14:15:52.390Z",
+    "mode": "POST_ORB",
     "cashOpenLondon": "08:00 GMT",
-    "overnightHigh": null,
-    "overnightLow": null,
-    "priorDayHigh": 10961.6,
-    "priorDayLow": 10838.3,
-    "priorClose": 10953.7,
+    "overnightHigh": 11018.8,
+    "overnightLow": 10962.9,
+    "priorDayHigh": 10971.3,
+    "priorDayLow": 10933.1,
+    "priorClose": 10957.9,
     "prevWeekHigh": 10971.3,
     "prevWeekLow": 10674.5,
-    "gapPts": 4.8,
-    "gapPct": 0.04,
-    "orbHigh": null,
-    "orbLow": null,
-    "orbBrokenDirection": null,
+    "gapPts": -2.4,
+    "gapPct": -0.02,
+    "orbHigh": 10993.8,
+    "orbLow": 10980.9,
+    "orbBrokenDirection": "DOWN",
     "eventWindows": [],
-    "adr14": 132.2,
-    "adrUsedPct": 29,
+    "adr14": 128.3,
+    "adrUsedPct": 58,
     "expansionState": {
-      "label": "UNKNOWN",
-      "rangeSoFarPct": 29,
-      "expectedRangePctByNow": null,
-      "rangeVsTypical": null,
-      "expectedVolPctByNow": null,
-      "moveMostlyDone": false,
-      "note": "Pre-open — session range has not started."
+      "label": "COMPRESSED",
+      "rangeSoFarPct": 58,
+      "expectedRangePctByNow": 94,
+      "rangeVsTypical": 0.62,
+      "expectedVolPctByNow": 88,
+      "moveMostlyDone": true,
+      "note": "Range 58% of ADR vs ~94% typical by 14:00 BST (below the typical pace (compressed/range)). ~88% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
     }
   },
   "orbIntel": {
-    "stance": "MIXED",
-    "stanceLine": "No clean edge — mixed signals — The obvious draw (PDL 10838.3) sits beyond what's left of a typical day's range — targets past it are stretch-only today.",
+    "stance": "SHORT_FAVOURED",
+    "stanceLine": "Backdrop favours downside breaks — ORB break DOWN is aligned with the BEARISH macro bias (-3) — continuation has the backdrop behind it.",
     "signals": [
       {
-        "direction": "NEUTRAL",
-        "severity": "CAUTION",
-        "source": "RANGE",
-        "rule": "R7",
-        "text": "The obvious draw (PDL 10838.3) sits beyond what's left of a typical day's range — targets past it are stretch-only today."
+        "direction": "FAVOURS_SHORT",
+        "severity": "INFO",
+        "source": "STRUCTURE",
+        "rule": "R3",
+        "text": "ORB break DOWN is aligned with the BEARISH macro bias (-3) — continuation has the backdrop behind it."
       },
       {
         "direction": "BREAKOUT_SUSPECT",
