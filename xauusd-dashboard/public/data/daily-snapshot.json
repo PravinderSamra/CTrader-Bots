@@ -1,25 +1,25 @@
 {
-  "generatedAt": "2026-12-28T17:51:26.787Z",
+  "generatedAt": "2026-12-29T00:22:16.294Z",
   "yields": {
-    "US10Y": 5.02,
+    "US10Y": 5.04,
     "US2Y": 4.85,
-    "realYield10Y": 2.86,
+    "realYield10Y": 2.87,
     "realYield5Y": 2.7,
-    "curve2s10s": 17,
+    "curve2s10s": 19,
     "breakeven10Y": 2.17,
-    "breakeven5Y": 2.16,
-    "forward5y5y": 2.18,
+    "breakeven5Y": 2.17,
+    "forward5y5y": 2.17,
     "dayOverDay": {
-      "US10Y": 0,
+      "US10Y": 0.01,
       "US2Y": -0.01,
-      "realYield10Y": -0.01
+      "realYield10Y": 0.01
     }
   },
   "fedExpectations": {
     "nextMeeting": "2027-01-27",
     "probCut": 0,
-    "probHold": 64,
-    "probHike": 36
+    "probHold": 60,
+    "probHike": 40
   },
   "marketVolatility": {
     "GVZ": 25.59,
@@ -34,26 +34,26 @@
     "openInterestChange": -1221
   },
   "etfFlows": {
-    "gldTonnes": 1050.3,
-    "gldWoWChange": 0.4,
-    "trend3W": "FLAT"
+    "gldTonnes": 1046.3,
+    "gldWoWChange": -4,
+    "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3589.35,
-    "XAGUSD": 41.686,
-    "EURUSD": 1.0667,
-    "USDJPY": 162.6755,
-    "USDCHF": 0.86516,
-    "USDCNH": 6.68288,
-    "GBPUSD": 1.27577,
-    "USDCAD": 1.43725,
-    "USDSEK": 10.51808,
-    "US500": 7411.1,
-    "GER40": 26516.85,
+    "XAUUSD": 3602.86,
+    "XAGUSD": 42.077,
+    "EURUSD": 1.06736,
+    "USDJPY": 162.6135,
+    "USDCHF": 0.86445,
+    "USDCNH": 6.68099,
+    "GBPUSD": 1.27764,
+    "USDCAD": 1.43435,
+    "USDSEK": 10.50415,
+    "US500": 7423.4,
+    "GER40": 26543.7,
     "UK100": 10958.55,
-    "ADR_14day": 74.1,
-    "ADR_usedToday": 61.8,
-    "goldSilverRatio": 86.1
+    "ADR_14day": 72.8,
+    "ADR_usedToday": 19.2,
+    "goldSilverRatio": 85.6
   },
   "dollarLiquidity": {
     "stlfsi": -0.2358,
@@ -66,40 +66,34 @@
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "US attack on Cuba pressures world stocks, lifts dollar - Reuters",
+      "headline": "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-28T16:06:43.000Z",
-      "hoursAgo": 1.7
+      "publishedAt": "2026-12-28T21:58:25.000Z",
+      "hoursAgo": 2.4
     },
     {
       "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
       "source": "CNBC",
       "publishedAt": "2026-12-28T13:00:41.000Z",
-      "hoursAgo": 4.8
+      "hoursAgo": 11.4
     },
     {
       "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-28T11:22:35.000Z",
-      "hoursAgo": 6.5
+      "hoursAgo": 13
     },
     {
       "headline": "Upbeat dollar drags rupee to one-month low, forward premiums slide - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-28T10:06:34.000Z",
-      "hoursAgo": 7.7
+      "hoursAgo": 14.3
     },
     {
       "headline": "South African rand starts year's final week softer as dollar firms, gold slips - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-28T06:54:39.000Z",
-      "hoursAgo": 10.9
-    },
-    {
-      "headline": "Israel central bank chief to step down nearly two years early - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-28T01:24:04.000Z",
-      "hoursAgo": 16.5
+      "hoursAgo": 17.5
     }
   ],
   "briefing": null
