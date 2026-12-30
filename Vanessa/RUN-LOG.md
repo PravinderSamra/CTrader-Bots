@@ -58,9 +58,24 @@ another question the answer to which was scattered.
 
 | Bot | Switch-off rule | Where it is written |
 |---|---|---|
-| Daily mean reversion (DSY-D) | back to demo if the win rate over the last 50 trades drops below 62%, or drawdown passes ~7% | `Cbots/Daily Systems/` |
+| Daily mean reversion (DSY-D) | back to demo if the win rate over the last 50 trades drops below 62%, or the drawdown passes about 7% | **confirmed** — `Cbots/Daily Systems/SETTINGS-AND-RESTORE.txt`, lines 20–22 |
 | NAS100 breakout | *to be filled in — note its backtested day win rate is 36%, so a win-rate floor has to be set against that, not against a higher number* | |
 | Bollinger dip | *to be filled in* | |
 | Pre-FOMC drift | *to be filled in* | |
+
+## Live results against the backtests
+
+Full breakdown: [`../Vanessa Algo Bots/live/LIVE_REVIEW_2026-12-30.md`](../Vanessa%20Algo%20Bots/live/LIVE_REVIEW_2026-12-30.md)
+
+| Date run | Bot / idea | Period | Trades | Net | Win rate | Notes |
+|---|---|---|---|---|---|---|
+| 2026-12-30 | Daily mean reversion | 2026-09-30 → 12-24 live | 20 | −$2,978 | 60% | vs 73% backtested. Four disaster stops in two days, 19–20 Nov, on correlated index positions. Below the 62% rule but on ~20 trades, not the 50 the rule specifies |
+| 2026-12-30 | NASbot | 2026-09-30 → 12-24 live | 40 | −$1,460 | 25% of days | vs 36% backtested. 9-day losing streak against a backtest max of 11. Risk ladder de-risking correctly, 6.66 → 4.16 lots |
+| 2026-12-30 | Bollinger dip | 2026-09-30 → 12-24 live | 11 | +$421 | 73% | matches backtest |
+| 2026-12-30 | Pre-FOMC drift | 2026-09-30 → 12-24 live | 4 | +$173 | 75% | matches backtest |
+| 2026-12-30 | NASbot | 2021-01 → 2026-10 backtest | 646 days | — | 36% of days | cold-start drawdown study: median start date reaches −5.2R below its opening balance, 21% reach −10R, 4.6% reach −17.6R, worst ever −27R |
+
+Account: $100,000 → **$92,975.89**. Peak $99,992.99 on 15 November. No bot has
+breached a written rule.
 
 A bot that breaks its rule goes back to demo, not in the bin.
