@@ -50,6 +50,13 @@ strategy. Check this table before running anything.
 Rows marked "not recorded" were reconstructed from the research summary on
 30 December 2026. Everything from here down gets filled in properly.
 
+Daily Systems' full rules, backtest record and known gaps are now written up in
+[`../Vanessa Algo Bots/research/DAILY_SYSTEMS_TEST_PLAN.md`](../Vanessa%20Algo%20Bots/research/DAILY_SYSTEMS_TEST_PLAN.md),
+which two other documents had been citing for months without it existing. It
+carries one pre-registered test that has not been run: a cap on simultaneous
+correlated positions, with November and December 2026 excluded because they
+generated the hypothesis.
+
 ## Live off-switch rules
 
 Written before each bot went live, so the decision is not made during a bad week.
