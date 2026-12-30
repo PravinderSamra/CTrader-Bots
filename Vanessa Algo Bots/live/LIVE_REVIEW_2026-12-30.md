@@ -56,16 +56,37 @@ The research established this bot has almost no correlation with the NASbot
 US500, UK100, US100 — which fall together. A market that drops for several days
 running takes every position at the same time.
 
-This is a real gap in the stress testing, not a bug in the bot. It buys dips in
-an uptrend, holds about five days, and has only a 10×ATR disaster stop, so a
-sustained multi-day fall is its worst case by construction. It just had not
-happened on live money before.
+**Every one of those stops performed to specification.** The strategy one-pager
+(`Cbots/Daily Systems/Daily-Systems-strategy-and-backtest.pdf`) sets the
+emergency stop at 3× the average daily range of the last 20 days, roughly 4–6%
+below entry, and predicts an emergency stop costs **−$500 to −$800** at $13,000
+notional. The six live ones came in at −$586, −$790, −$651, −$688, −$705 and
+−$600. Nothing malfunctioned.
 
-**Not yet a rule breach.** The written rule is back to demo below a 62% win rate
-over the last 50 trades, or drawdown past ~7%. Live is **60% over about 20
-trades** — below the threshold but well short of the sample the rule specifies,
-and 60% against a backtested 73% is about 1.3 standard errors on 20 trades, so
-not yet evidence of anything. Watch, do not act.
+The same holds at day level. The backtest's worst day was **−$2,009**, hit by
+the $2,000 daily guard. The mean reversion bot's worst live day, 20 November,
+was **−$1,993** — just under the guard, and within $16 of the worst day the
+backtest ever produced.
+
+So the gap is not magnitude, which was modelled correctly and is capped daily.
+It is **consecutive days**. The daily guard stops one bad session; nothing stops
+the next one. 19 and 20 November were −$651 and −$1,993 back to back, and the
+size cap could not help: it allows total open positions up to 1.5× the balance,
+about eleven positions at $13,000 each, so with five open it was never close to
+binding. The cap limits size, not sameness.
+
+**Not a rule breach.** The written rule is back to demo below a 62% win rate
+over the last 50 trades, or drawdown past ~7%.
+
+- **Win rate:** DSY-D alone is **56% over 16 trades** against 73% backtested —
+  about 1.5 standard errors, and well short of the 50-trade sample the rule
+  specifies.
+- **Drawdown:** the ~7% is account-level. The one-pager quotes the backtest's
+  worst drawdown as 5.25% of a $100,000 account, so 7% was set just above it:
+  about **$7,000**. DSY-D is down **$2,954, roughly 3%** — not breached, and not
+  close.
+
+Watch, do not act.
 
 ## Finding 2 — the NASbot is inside its historical range
 

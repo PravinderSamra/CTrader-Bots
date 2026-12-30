@@ -58,7 +58,7 @@ another question the answer to which was scattered.
 
 | Bot | Switch-off rule | Where it is written |
 |---|---|---|
-| Daily mean reversion (DSY-D) | back to demo if the win rate over the last 50 trades drops below 62%, or the drawdown passes about 7% | **confirmed** — `Cbots/Daily Systems/SETTINGS-AND-RESTORE.txt`, lines 20–22 |
+| Daily mean reversion (DSY-D) | back to demo if the win rate over the last 50 trades drops below 62%, or the drawdown passes about 7% **of the account** (≈$7,000; the backtest's worst was 5.25%, so 7% was set just above it). Reviewed monthly | **confirmed in two places** — `Cbots/Daily Systems/SETTINGS-AND-RESTORE.txt` lines 20–22, and `Cbots/Daily Systems/Daily-Systems-strategy-and-backtest.pdf` p3 |
 | NAS100 breakout | *to be filled in — note its backtested day win rate is 36%, so a win-rate floor has to be set against that, not against a higher number* | |
 | Bollinger dip | *to be filled in* | |
 | Pre-FOMC drift | *to be filled in* | |
