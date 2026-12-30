@@ -49,7 +49,29 @@
         "adr14": 127.9,
         "adrUsedPct": 35
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-30T20:30:21.949Z",
+        "fwd1hPct": 0.04,
+        "fwd3hPct": -0.13,
+        "toClosePct": -0.13,
+        "maxUpPct": 0.16,
+        "maxDownPct": -0.14,
+        "verdict": "FLAT",
+        "signalVerdicts": [
+          {
+            "rule": "R2",
+            "verdict": "RIGHT"
+          },
+          {
+            "rule": "R8",
+            "verdict": "FLAT"
+          },
+          {
+            "rule": "R11b",
+            "verdict": "RIGHT"
+          }
+        ]
+      }
     },
     {
       "at": "2026-12-30T15:12:54.556Z",
@@ -92,7 +114,77 @@
         "adr14": 127.9,
         "adrUsedPct": 35
       },
-      "outcome": null
+      "outcome": {
+        "resolvedAt": "2026-12-30T20:30:22.107Z",
+        "fwd1hPct": -0.16,
+        "fwd3hPct": null,
+        "toClosePct": -0.16,
+        "maxUpPct": -0.03,
+        "maxDownPct": -0.16,
+        "verdict": null,
+        "signalVerdicts": [
+          {
+            "rule": "R8",
+            "verdict": "WRONG"
+          },
+          {
+            "rule": "R11b",
+            "verdict": "RIGHT"
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-30T20:30:18.552Z",
+      "londonTime": "20:30 GMT",
+      "mode": "CLOSED",
+      "price": 10945.75,
+      "stance": "SHORT_FAVOURED",
+      "stanceLine": "Backdrop favours downside breaks — Past 13:30 with US futures -0.94% — the 14:30 US handoff argues against holding longs into the US open.",
+      "signals": [
+        {
+          "direction": "FAVOURS_SHORT",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R9",
+          "text": "Past 13:30 with US futures -0.94% — the 14:30 US handoff argues against holding longs into the US open."
+        },
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "INFO",
+          "source": "POSITIONING",
+          "rule": "R11b",
+          "text": "GBP is a crowded short — a short-squeeze higher in sterling is a latent slap for upside breaks (strong GBP weighs on FTSE)."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": -3,
+        "label": "BEARISH"
+      },
+      "orb": {
+        "orbHigh": 11004.5,
+        "orbLow": 10987.8,
+        "orbBrokenDirection": "DOWN",
+        "overnightHigh": 11004.5,
+        "overnightLow": 10959.8,
+        "priorDayHigh": 11018.8,
+        "priorDayLow": 10937.6,
+        "gapPct": -0.23,
+        "adr14": 127.9,
+        "adrUsedPct": 58
+      },
+      "outcome": {
+        "resolvedAt": "2026-12-30T20:30:22.107Z",
+        "fwd1hPct": null,
+        "fwd3hPct": null,
+        "toClosePct": 0,
+        "maxUpPct": 0,
+        "maxDownPct": 0,
+        "verdict": "UNSCORABLE",
+        "signalVerdicts": []
+      }
     }
   ]
 }
