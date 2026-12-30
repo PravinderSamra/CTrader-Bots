@@ -59,9 +59,9 @@ another question the answer to which was scattered.
 | Bot | Switch-off rule | Where it is written |
 |---|---|---|
 | Daily mean reversion (DSY-D) | back to demo if the win rate over the last 50 trades drops below 62%, or the drawdown passes about 7% **of the account** (≈$7,000; the backtest's worst was 5.25%, so 7% was set just above it). Reviewed monthly | **confirmed in two places** — `Cbots/Daily Systems/SETTINGS-AND-RESTORE.txt` lines 20–22, and `Cbots/Daily Systems/Daily-Systems-strategy-and-backtest.pdf` p3 |
-| NAS100 breakout | *to be filled in — note its backtested day win rate is 36%, so a win-rate floor has to be set against that, not against a higher number* | |
-| Bollinger dip | *to be filled in* | |
-| Pre-FOMC drift | *to be filled in* | |
+| NAS100 breakout | **no written off-switch found.** What exists instead is an automatic risk ladder: $104k+ → $500, $98k+ → $400, $95k+ → $300, below $95k → $200, dropping one level after 4 losing days in a row until the next winning day. At $92,975 it is on the bottom rung, $200. Note the backtested day win rate is 36%, so any win-rate floor must be set against that, not a higher number | ladder confirmed in `Vanessa Algo Bots/research/results/NAS100_AddToWinner_Results_trigger0.7_v2.pdf`, §4 |
+| Bollinger dip | *none found in the repo* | |
+| Pre-FOMC drift | *none found in the repo* | |
 
 ## Live results against the backtests
 
