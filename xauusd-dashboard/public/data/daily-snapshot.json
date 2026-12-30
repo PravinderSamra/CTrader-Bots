@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:26:08.646Z",
+  "generatedAt": "2026-12-30T15:12:48.856Z",
   "yields": {
     "US10Y": 5.04,
     "US2Y": 4.85,
@@ -22,8 +22,8 @@
     "probHike": 44
   },
   "marketVolatility": {
-    "GVZ": 26.65,
-    "VIX": 15.43
+    "GVZ": 27,
+    "VIX": 15.55
   },
   "positioning": {
     "cotNetLong": 169492,
@@ -34,30 +34,30 @@
     "openInterestChange": -1221
   },
   "etfFlows": {
-    "gldTonnes": 1069.7,
-    "gldWoWChange": 5.5,
-    "trend3W": "INFLOW"
+    "gldTonnes": 1061.5,
+    "gldWoWChange": -8.2,
+    "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3523.965,
-    "XAGUSD": 40.645,
-    "EURUSD": 1.06013,
-    "USDJPY": 162.538,
-    "USDCHF": 0.86881,
-    "USDCNH": 6.6608,
-    "GBPUSD": 1.27049,
-    "USDCAD": 1.444,
-    "USDSEK": 10.59295,
-    "US500": 7410.5,
-    "GER40": 26645.05,
-    "UK100": 10973.25,
+    "XAUUSD": 3551.215,
+    "XAGUSD": 41.119,
+    "EURUSD": 1.06122,
+    "USDJPY": 162.3645,
+    "USDCHF": 0.86738,
+    "USDCNH": 6.66198,
+    "GBPUSD": 1.27162,
+    "USDCAD": 1.44117,
+    "USDSEK": 10.58343,
+    "US500": 7397.2,
+    "GER40": 26694.35,
+    "UK100": 10975.75,
     "ADR_14day": 74.1,
     "ADR_usedToday": 51.6,
-    "goldSilverRatio": 86.7
+    "goldSilverRatio": 86.4
   },
   "dollarLiquidity": {
     "stlfsi": -0.2358,
-    "nfci": -0.438
+    "nfci": -0.458
   },
   "geopoliticalRisk": {
     "gpr": 119,
@@ -69,43 +69,37 @@
       "headline": "Gold steadies as firm dollar limits upside - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-30T11:29:05.000Z",
-      "hoursAgo": 2
+      "hoursAgo": 3.7
     },
     {
       "headline": "World stocks, dollar steady ahead of Fed minutes - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-30T10:28:09.000Z",
-      "hoursAgo": 3
+      "hoursAgo": 4.7
     },
     {
       "headline": "Dollar climbs, hovers near 22-month high ahead of Fed minutes; yen firms - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-30T10:26:54.000Z",
-      "hoursAgo": 3
+      "hoursAgo": 4.8
     },
     {
       "headline": "German police suspect blast that killed eight was deliberate - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-30T07:34:04.000Z",
-      "hoursAgo": 5.9
+      "hoursAgo": 7.6
     },
     {
       "headline": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-29T23:30:25.000Z",
-      "hoursAgo": 13.9
+      "hoursAgo": 15.7
     },
     {
       "headline": "German police suspect deliberate blast after deadly building collapse - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-29T15:40:13.000Z",
-      "hoursAgo": 21.8
-    },
-    {
-      "headline": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-      "source": "CNBC",
-      "publishedAt": "2026-12-29T14:12:06.000Z",
-      "hoursAgo": 23.2
+      "hoursAgo": 23.5
     }
   ],
   "briefing": null
