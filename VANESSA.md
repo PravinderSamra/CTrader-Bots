@@ -12,6 +12,15 @@ Two separate tracks, deliberately kept apart:
 
 ---
 
+## [`Vanessa/RUN-LOG.md`](Vanessa/RUN-LOG.md) — every backtest, in one place
+
+Which periods are spent, which are still clean, and what each run actually
+produced. Check it before running anything: a period is spent the moment a
+decision is made while looking at it. Also holds each live bot's written
+switch-off rule.
+
+---
+
 ## Futures and order flow — the current focus
 
 ### [`Carmine-SD/`](Carmine-SD/) — the syllabus
