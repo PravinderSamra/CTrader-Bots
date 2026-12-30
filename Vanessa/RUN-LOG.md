@@ -53,9 +53,14 @@ Rows marked "not recorded" were reconstructed from the research summary on
 Daily Systems' full rules, backtest record and known gaps are now written up in
 [`../Vanessa Algo Bots/research/DAILY_SYSTEMS_TEST_PLAN.md`](../Vanessa%20Algo%20Bots/research/DAILY_SYSTEMS_TEST_PLAN.md),
 which two other documents had been citing for months without it existing. It
-carries one pre-registered test that has not been run: a cap on simultaneous
-correlated positions, with November and December 2026 excluded because they
-generated the hypothesis.
+carries one pre-registered test that is on hold.
+
+**Open decision with a deadline — 30 June 2027.** Emergency stops were measured
+across 15.4 years of S&P closes: 13 of them, 0.85/year on average, but nine of
+sixteen years had none and 2018 alone had five. Episodes cluster roughly every
+two years. On that basis no position cap was added. If two or more emergency
+stops land within any rolling two trading days before 30 June 2027, the estimate
+was wrong and the cap test runs. See section 7 of the test plan.
 
 ## Live off-switch rules
 
