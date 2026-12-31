@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:18:34.904Z",
+  "generatedAt": "2026-12-31T20:44:50.547Z",
   "yields": {
     "US10Y": 5.07,
     "US2Y": 4.85,
@@ -34,26 +34,26 @@
     "openInterestChange": -30124
   },
   "etfFlows": {
-    "gldTonnes": 1052.1,
-    "gldWoWChange": -6.1,
-    "trend3W": "OUTFLOW"
+    "gldTonnes": 1055.1,
+    "gldWoWChange": 3,
+    "trend3W": "INFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3583.14,
-    "XAGUSD": 42.744,
-    "EURUSD": 1.05715,
-    "USDJPY": 162.7925,
-    "USDCHF": 0.87152,
-    "USDCNH": 6.66734,
-    "GBPUSD": 1.26907,
-    "USDCAD": 1.44342,
-    "USDSEK": 10.6316,
-    "US500": 7295.4,
+    "XAUUSD": 3572.895,
+    "XAGUSD": 42.305,
+    "EURUSD": 1.05442,
+    "USDJPY": 162.936,
+    "USDCHF": 0.87433,
+    "USDCNH": 6.66845,
+    "GBPUSD": 1.26738,
+    "USDCAD": 1.44602,
+    "USDSEK": 10.6556,
+    "US500": 7261.6,
     "GER40": 26560.7,
     "UK100": 10957.65,
     "ADR_14day": 71,
     "ADR_usedToday": 84.9,
-    "goldSilverRatio": 83.8
+    "goldSilverRatio": 84.5
   },
   "dollarLiquidity": {
     "stlfsi": -0.7245,
@@ -66,52 +66,52 @@
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "Fed tightening sets gold for worst year since 2013 - Reuters",
+      "headline": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
       "source": "Reuters",
-      "publishedAt": "2026-12-31T12:43:16.000Z",
-      "hoursAgo": 2.6
+      "publishedAt": "2026-12-31T17:40:49.000Z",
+      "hoursAgo": 3.1
+    },
+    {
+      "headline": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31T17:38:19.000Z",
+      "hoursAgo": 3.1
+    },
+    {
+      "headline": "Wall St set for weakest year since 2022 as AI jitters, rate hikes weigh - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31T17:14:43.000Z",
+      "hoursAgo": 3.5
+    },
+    {
+      "headline": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+      "source": "CNBC",
+      "publishedAt": "2026-12-31T15:27:24.000Z",
+      "hoursAgo": 5.3
     },
     {
       "headline": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-31T12:37:44.000Z",
-      "hoursAgo": 2.7
-    },
-    {
-      "headline": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-31T12:16:31.000Z",
-      "hoursAgo": 3
+      "hoursAgo": 8.1
     },
     {
       "headline": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-31T10:34:08.000Z",
-      "hoursAgo": 4.7
-    },
-    {
-      "headline": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-31T08:23:09.000Z",
-      "hoursAgo": 6.9
+      "hoursAgo": 10.2
     },
     {
       "headline": "Reaction to US imposing import tariffs on refined copper - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-31T08:13:11.000Z",
-      "hoursAgo": 7.1
-    },
-    {
-      "headline": "Indian rupee set for worst month since March as dollar, oil harden - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-31T06:30:22.000Z",
-      "hoursAgo": 8.8
+      "hoursAgo": 12.5
     },
     {
       "headline": "From Gucci to Abercrombie, corporate bosses' remarks that backfired - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-31T06:23:19.000Z",
-      "hoursAgo": 8.9
+      "hoursAgo": 14.4
     }
   ],
   "briefing": null
