@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:41:54.018Z",
+  "generatedAt": "2026-12-31T15:18:34.904Z",
   "yields": {
     "US10Y": 5.07,
     "US2Y": 4.85,
@@ -22,8 +22,8 @@
     "probHike": 36
   },
   "marketVolatility": {
-    "GVZ": 27,
-    "VIX": 15.55
+    "GVZ": 27.18,
+    "VIX": 16.82
   },
   "positioning": {
     "cotNetLong": 166203,
@@ -34,26 +34,26 @@
     "openInterestChange": -30124
   },
   "etfFlows": {
-    "gldTonnes": 1058.2,
-    "gldWoWChange": -11.1,
+    "gldTonnes": 1052.1,
+    "gldWoWChange": -6.1,
     "trend3W": "OUTFLOW"
   },
   "snapshotPrices": {
-    "XAUUSD": 3562.31,
-    "XAGUSD": 42.35,
-    "EURUSD": 1.05742,
-    "USDJPY": 162.6985,
-    "USDCHF": 0.87104,
-    "USDCNH": 6.66906,
-    "GBPUSD": 1.26934,
-    "USDCAD": 1.44419,
-    "USDSEK": 10.62211,
-    "US500": 7300.7,
+    "XAUUSD": 3583.14,
+    "XAGUSD": 42.744,
+    "EURUSD": 1.05715,
+    "USDJPY": 162.7925,
+    "USDCHF": 0.87152,
+    "USDCNH": 6.66734,
+    "GBPUSD": 1.26907,
+    "USDCAD": 1.44342,
+    "USDSEK": 10.6316,
+    "US500": 7295.4,
     "GER40": 26560.7,
     "UK100": 10957.65,
     "ADR_14day": 71,
-    "ADR_usedToday": 70.5,
-    "goldSilverRatio": 84.1
+    "ADR_usedToday": 84.9,
+    "goldSilverRatio": 83.8
   },
   "dollarLiquidity": {
     "stlfsi": -0.7245,
@@ -64,6 +64,55 @@
     "gprDate": "2026-11"
   },
   "economicCalendar": [],
-  "newsItems": [],
+  "newsItems": [
+    {
+      "headline": "Fed tightening sets gold for worst year since 2013 - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31T12:43:16.000Z",
+      "hoursAgo": 2.6
+    },
+    {
+      "headline": "PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31T12:37:44.000Z",
+      "hoursAgo": 2.7
+    },
+    {
+      "headline": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31T12:16:31.000Z",
+      "hoursAgo": 3
+    },
+    {
+      "headline": "Copper miners rise as Trump announces tariffs on refined copper imports - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31T10:34:08.000Z",
+      "hoursAgo": 4.7
+    },
+    {
+      "headline": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31T08:23:09.000Z",
+      "hoursAgo": 6.9
+    },
+    {
+      "headline": "Reaction to US imposing import tariffs on refined copper - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31T08:13:11.000Z",
+      "hoursAgo": 7.1
+    },
+    {
+      "headline": "Indian rupee set for worst month since March as dollar, oil harden - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31T06:30:22.000Z",
+      "hoursAgo": 8.8
+    },
+    {
+      "headline": "From Gucci to Abercrombie, corporate bosses' remarks that backfired - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31T06:23:19.000Z",
+      "hoursAgo": 8.9
+    }
+  ],
   "briefing": null
 }
