@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-31",
+  "entries": [
+    {
+      "at": "2026-12-31T13:42:18.941Z",
+      "londonTime": "13:42 GMT",
+      "mode": "POST_ORB",
+      "price": 10957.65,
+      "stance": "MIXED",
+      "stanceLine": "No clean edge — mixed signals — 81% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing.",
+      "signals": [
+        {
+          "direction": "BREAKOUT_SUSPECT",
+          "severity": "CAUTION",
+          "source": "RANGE",
+          "rule": "R4",
+          "text": "81% of a typical day's range is already spent — fresh breakouts have little fuel; favour fades back into the range over chasing."
+        },
+        {
+          "direction": "NEUTRAL",
+          "severity": "CAUTION",
+          "source": "RANGE",
+          "rule": "R7",
+          "text": "The obvious draw (PDH 11004.5) sits beyond what's left of a typical day's range — targets past it are stretch-only today."
+        },
+        {
+          "direction": "FAVOURS_SHORT",
+          "severity": "INFO",
+          "source": "TAPE",
+          "rule": "R9",
+          "text": "Past 13:30 with US futures -0.43% — the 14:30 US handoff argues against holding longs into the US open."
+        }
+      ],
+      "aiStanceLine": null,
+      "aiBullets": [],
+      "bias": {
+        "score": 2,
+        "label": "NEUTRAL"
+      },
+      "orb": {
+        "orbHigh": 10997.9,
+        "orbLow": 10951.7,
+        "orbBrokenDirection": "DOWN",
+        "overnightHigh": 10997.9,
+        "overnightLow": 10896.2,
+        "priorDayHigh": 11004.5,
+        "priorDayLow": 10927.8,
+        "gapPct": 0.25,
+        "adr14": 126.1,
+        "adrUsedPct": 81
+      },
+      "outcome": null
+    }
+  ]
+}

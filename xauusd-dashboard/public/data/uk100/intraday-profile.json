@@ -1,36 +1,36 @@
 {
-  "generatedAt": "2026-12-23T23:55:05.579Z",
+  "generatedAt": "2026-12-31T13:42:02.698Z",
   "instrument": "UK100",
   "daysSampled": 45,
-  "avgSessionRangePts": 99.6,
+  "avgSessionRangePts": 96.4,
   "byHourLondon": {
     "8": {
-      "cumRangePct": 54,
-      "cumVolPct": 21
+      "cumRangePct": 56,
+      "cumVolPct": 22
     },
     "9": {
-      "cumRangePct": 62,
-      "cumVolPct": 33
+      "cumRangePct": 63,
+      "cumVolPct": 34
     },
     "10": {
-      "cumRangePct": 68,
-      "cumVolPct": 43
+      "cumRangePct": 69,
+      "cumVolPct": 44
     },
     "11": {
-      "cumRangePct": 72,
-      "cumVolPct": 52
+      "cumRangePct": 74,
+      "cumVolPct": 53
     },
     "12": {
-      "cumRangePct": 78,
-      "cumVolPct": 63
+      "cumRangePct": 79,
+      "cumVolPct": 64
     },
     "13": {
-      "cumRangePct": 84,
-      "cumVolPct": 74
+      "cumRangePct": 85,
+      "cumVolPct": 75
     },
     "14": {
       "cumRangePct": 94,
-      "cumVolPct": 88
+      "cumVolPct": 89
     },
     "15": {
       "cumRangePct": 100,
