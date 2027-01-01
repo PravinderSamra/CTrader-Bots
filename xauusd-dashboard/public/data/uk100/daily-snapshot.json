@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:12:52.576Z",
+  "generatedAt": "2027-01-01T15:50:42.978Z",
   "prices": {
     "UK100": 10957.65,
     "GBPUSD": 1.26674,
@@ -108,24 +108,24 @@
       "headline": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-      "hoursAgo": 18.9
+      "hoursAgo": 20.5
     },
     {
       "headline": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-      "hoursAgo": 20.6
+      "hoursAgo": 22.2
     },
     {
-      "headline": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/31/2027-housing-market-forecast-mortgage-rates-home-prices-and-ai.html",
-      "hoursAgo": 22.8
+      "headline": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
+      "hoursAgo": 23.3
     }
   ],
   "riskTone": null,
   "bias": {
-    "score": 3,
+    "score": 4,
     "label": "BULLISH",
     "conviction": "MEDIUM",
     "drivers": [
@@ -179,7 +179,7 @@
       },
       {
         "name": "European tape (SX5E/DAX)",
-        "weight": 2.5,
+        "weight": 1,
         "impact": "NEUTRAL",
         "detail": "SX5E -0.04% / DAX +0.1%"
       }
@@ -187,7 +187,7 @@
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2027-01-01T14:12:52.575Z",
+    "computedAt": "2027-01-01T15:50:42.977Z",
     "mode": "POST_ORB",
     "cashOpenLondon": "08:00 GMT",
     "overnightHigh": null,
@@ -208,11 +208,11 @@
     "expansionState": {
       "label": "NORMAL",
       "rangeSoFarPct": 81,
-      "expectedRangePctByNow": 94,
-      "rangeVsTypical": 0.86,
-      "expectedVolPctByNow": 89,
+      "expectedRangePctByNow": 100,
+      "rangeVsTypical": 0.81,
+      "expectedVolPctByNow": 100,
       "moveMostlyDone": true,
-      "note": "Range 81% of ADR vs ~94% typical by 14:00 BST (about the typical pace). ~89% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
+      "note": "Range 81% of ADR vs ~100% typical by 15:00 BST (about the typical pace). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
     }
   },
   "orbIntel": {

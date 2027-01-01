@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:12:47.636Z",
+  "generatedAt": "2027-01-01T15:50:38.660Z",
   "yields": {
     "US10Y": 5.06,
     "US2Y": 4.83,
@@ -35,7 +35,7 @@
   },
   "etfFlows": {
     "gldTonnes": 1055.5,
-    "gldWoWChange": 0.4,
+    "gldWoWChange": 0,
     "trend3W": "FLAT"
   },
   "snapshotPrices": {
@@ -69,49 +69,49 @@
       "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
       "source": "Reuters",
       "publishedAt": "2027-01-01T10:28:34.000Z",
-      "hoursAgo": 3.7
+      "hoursAgo": 5.4
     },
     {
       "headline": "Rupee starts 2027 on the defensive, slips on oil and dollar worries - Reuters",
       "source": "Reuters",
       "publishedAt": "2027-01-01T10:05:23.000Z",
-      "hoursAgo": 4.1
+      "hoursAgo": 5.8
     },
     {
       "headline": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-31T22:05:40.000Z",
-      "hoursAgo": 16.1
+      "hoursAgo": 17.7
     },
     {
       "headline": "Dollar posts best year in a decade - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-31T19:52:41.000Z",
-      "hoursAgo": 18.3
+      "hoursAgo": 20
     },
     {
       "headline": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-31T19:20:48.000Z",
-      "hoursAgo": 18.9
+      "hoursAgo": 20.5
     },
     {
       "headline": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-31T17:40:49.000Z",
-      "hoursAgo": 20.5
+      "hoursAgo": 22.2
     },
     {
       "headline": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-31T17:38:19.000Z",
-      "hoursAgo": 20.6
+      "hoursAgo": 22.2
     },
     {
-      "headline": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-      "source": "CNBC",
-      "publishedAt": "2026-12-31T15:27:24.000Z",
-      "hoursAgo": 22.8
+      "headline": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2026-12-31T16:31:59.000Z",
+      "hoursAgo": 23.3
     }
   ],
   "briefing": null
