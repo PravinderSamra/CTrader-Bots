@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:50:42.978Z",
+  "generatedAt": "2027-01-01T21:31:27.948Z",
   "prices": {
     "UK100": 10957.65,
     "GBPUSD": 1.26674,
@@ -105,22 +105,10 @@
   "economicCalendar": [],
   "newsItems": [
     {
-      "headline": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+      "headline": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
-      "hoursAgo": 20.5
-    },
-    {
-      "headline": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-      "hoursAgo": 22.2
-    },
-    {
-      "headline": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa3p3Y0wzY29XWTRCY1A5dWZTX19lNmw2WXhuUk5tN2hRNlB1R1lLVTExMlR5ZnhvTzhYNXNOMVhVdWxPbEN4WmdiU0NJZVJkbUE1RG5oN2drNkZhVjctcnYteVgyeVNQc1RNUUZyY3FKd29DeU1lbXB5bXJwZG5VanNiSXZWZDlEVnhQb0daVTZCOXB1Uy15R2ZzbUVUTnRHR2Fpd1gzcGRvRF9oVkJ1OVNZODJBRDlZQkVJd2hn?oc=5",
-      "hoursAgo": 23.3
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+      "hoursAgo": 5.9
     }
   ],
   "riskTone": null,
@@ -187,8 +175,8 @@
     "eventSuppressed": false
   },
   "orbContext": {
-    "computedAt": "2027-01-01T15:50:42.977Z",
-    "mode": "POST_ORB",
+    "computedAt": "2027-01-01T21:31:27.947Z",
+    "mode": "CLOSED",
     "cashOpenLondon": "08:00 GMT",
     "overnightHigh": null,
     "overnightLow": null,
@@ -212,7 +200,7 @@
       "rangeVsTypical": 0.81,
       "expectedVolPctByNow": 100,
       "moveMostlyDone": true,
-      "note": "Range 81% of ADR vs ~100% typical by 15:00 BST (about the typical pace). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
+      "note": "Range 81% of ADR vs ~100% typical by 16:00 BST (about the typical pace). ~100% of a typical day's volume already done — expect a rangebound remainder, tighten targets."
     }
   },
   "orbIntel": {

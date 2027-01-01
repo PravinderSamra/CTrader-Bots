@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:50:38.660Z",
+  "generatedAt": "2027-01-01T21:31:23.522Z",
   "yields": {
     "US10Y": 5.06,
     "US2Y": 4.83,
@@ -66,52 +66,34 @@
   "economicCalendar": [],
   "newsItems": [
     {
+      "headline": "PODCAST: British tobacco ban, Canada tariffs and AI hacking - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2027-01-01T15:39:31.000Z",
+      "hoursAgo": 5.9
+    },
+    {
       "headline": "Indian shares end the week little changed; oil, Fed dent risk appetite - Reuters",
       "source": "Reuters",
       "publishedAt": "2027-01-01T10:28:34.000Z",
-      "hoursAgo": 5.4
+      "hoursAgo": 11
     },
     {
       "headline": "Rupee starts 2027 on the defensive, slips on oil and dollar worries - Reuters",
       "source": "Reuters",
       "publishedAt": "2027-01-01T10:05:23.000Z",
-      "hoursAgo": 5.8
+      "hoursAgo": 11.4
+    },
+    {
+      "headline": "Trump urges federal probes using Cold War-era law that outlawed Communist Party - Reuters",
+      "source": "Reuters",
+      "publishedAt": "2027-01-01T02:16:00.000Z",
+      "hoursAgo": 19.3
     },
     {
       "headline": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports - Reuters",
       "source": "Reuters",
       "publishedAt": "2026-12-31T22:05:40.000Z",
-      "hoursAgo": 17.7
-    },
-    {
-      "headline": "Dollar posts best year in a decade - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-31T19:52:41.000Z",
-      "hoursAgo": 20
-    },
-    {
-      "headline": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-31T19:20:48.000Z",
-      "hoursAgo": 20.5
-    },
-    {
-      "headline": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-31T17:40:49.000Z",
-      "hoursAgo": 22.2
-    },
-    {
-      "headline": "Oil and copper jump as Trump imposes tariffs, US stocks pull back - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-31T17:38:19.000Z",
-      "hoursAgo": 22.2
-    },
-    {
-      "headline": "Pakistan says 45 militants, 23 soldiers killed in two separate clashes - Reuters",
-      "source": "Reuters",
-      "publishedAt": "2026-12-31T16:31:59.000Z",
-      "hoursAgo": 23.3
+      "hoursAgo": 23.4
     }
   ],
   "briefing": null
